@@ -4,7 +4,7 @@ Levure is an application development framework for LiveCode. The primary goals o
 The framework provides a solid foundation to build your application upon. It provides the underlying infrastructure you need to create professional-grade applications on Mac, Windows, iOS, and Android platforms. It allows you to focus on making your application unique and valuable instead of spending time working on features common to many applications. Using the framework saves you time and makes you more productive. 
 
 ### Github-friendly
-The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
+The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script only stack files are used for scripts and YAML (.yml) files are used for configuration.
 
 The only place that traditional LiveCode binary stack files (which are unreadable by Github) are used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the stack script is attached as a behavior. Behaviors are stored as script only stacks in a behaviors folder alongside the binary stack. A reference to the name and path for the script only behavior stack is assigned to the stackfiles property of the binary stack. This enables the behavior to be automatically attached when the binary stack is opened.
 
