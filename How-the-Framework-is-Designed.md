@@ -3,9 +3,7 @@ The Levure Application Framework is the foundation that your application is buil
 ## Basic folder and file structure
 
 * :file_folder: **framework**
-
 * :file_folder: **packager**
-
 * :open_file_folder: sample_app
   - **app.livecodescript**
   - **app.yml**
