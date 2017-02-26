@@ -6,4 +6,4 @@ You can get LiveCode at [livecode.com](http://www.livecode.com). Levure works wi
 
 ### Where to get Levure
 
-You can get the Levure Framework here: [https://github.com/trevordevore/levure](https://github.com/trevordevore/levure).
+You can get the Levure Framework at [https://github.com/trevordevore/levure](https://github.com/trevordevore/levure).
