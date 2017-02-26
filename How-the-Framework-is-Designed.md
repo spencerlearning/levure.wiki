@@ -13,9 +13,13 @@ The Levure Application Framework is the foundation that your application is buil
   - **standalone.livecode**
 
   - :open_file_folder: **components**
+
     - :open_file_folder: **myapp**
+
       - myapp.livecode
+
       - :open_file_folder: **behaviors**
+
         - myapp_view.livecodescript
 
 Any application based on the framework will have at least 4 different stack files on disk. They are:
