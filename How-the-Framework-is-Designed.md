@@ -2,7 +2,7 @@ The Levure Application Framework is the foundation that your application is buil
 
 ## Basic folder and file structure
 
-* ![Open folder icon][folder open] Levure
+* :file_folder: Levure
 
 Any application based on the framework will have at least 4 different stack files on disk. They are:
 
@@ -21,5 +21,3 @@ glxapp_framework.dat (glxApplicationFramework): This stack has all of the glxapp
 application.dat (application): The ApplicationObject group of this stack is where the framework stores all of the information about your application. You should not modify anything in this group manually but rather use the API calls to manipulate it. It is appropriate to store any library stacks as substacks of this stack. It is also appropriate to add any buttons used as front/backscripts to this stack's card.
 
 program.dat (program): This stack contains the UI of your application. You can store palettes, dialogs and other stacks related to your UI as substacks of this stack.
-
-[folder open]: https://github.com/spencerlearning/Font-Awesome-SVG-PNG/blob/master/black/png/24/folder-open-o.png "Open folder icon"
