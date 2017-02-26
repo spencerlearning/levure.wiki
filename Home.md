@@ -1,6 +1,6 @@
 Levure is an application development framework for LiveCode. The primary goals of Levure are the following:
 
-### A solid foundation
+### A solid foundation for your cross-platform application
 The framework provides a solid foundation to build your application upon. It provides the underlying infrastructure you need to create professional-grade applications on Mac, Windows, iOS, and Android platforms. It allows you to focus on making your application unique and valuable instead of spending time working on features common to many applications. Using the framework saves you time and makes you more productive. 
 
 ### Github-friendly
