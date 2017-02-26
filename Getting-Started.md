@@ -18,7 +18,7 @@ The `MyApp` stack shows how to use behaviors for the stack scripts. The app also
 
 ## Include levure as a git project submodule (optional)
 
-If you are familiar with git and are using git to manage your application then you can include the `levure` project as a submodule.
+If you are using git to manage your application then you can include the `levure` project as a submodule.
 ```
 git submodule add https://github.com/trevordevore/levure.git levure
 ```
