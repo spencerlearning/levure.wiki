@@ -2,7 +2,11 @@ The Levure Application Framework is the foundation that your application is buil
 
 ## Basic folder and file structure
 
-* :file_folder: Levure
+* :file_folder: framework
+
+* :file_folder: packager
+
+* :open_file_folder: sample_app
 
 Any application based on the framework will have at least 4 different stack files on disk. They are:
 
