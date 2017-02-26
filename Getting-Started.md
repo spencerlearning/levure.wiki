@@ -16,7 +16,7 @@ You can get the Levure Framework at [https://github.com/trevordevore/levure](htt
 
 The `MyApp` stack shows how to use behaviors for the stack scripts. The app also loads a library that the stack uses.
 
-## Include levure as a git project submodule
+## Include levure as a git project submodule (optional)
 
 If you are familiar with git and are using git to manage your application then you can include the `levure` project as a submodule.
 ```
