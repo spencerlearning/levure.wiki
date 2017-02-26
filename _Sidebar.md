@@ -1,3 +1,3 @@
 # Getting Started
 
-This is not a link
+[What is the Levure framework?](https://github.com/spencerlearning/levure/wiki)
