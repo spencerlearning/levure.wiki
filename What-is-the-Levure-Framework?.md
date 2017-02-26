@@ -6,9 +6,9 @@ The framework provides a solid foundation to build your application upon. It pro
 ### Github-friendly
 The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script only stack files are used for scripts and YAML (.yml) files are used for configuration.
 
-The only place that traditional LiveCode binary stack files (which are unreadable by Github) are used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the stack script is attached as a behavior. Behaviors are stored as script only stacks in a behaviors folder alongside the binary stack. A reference to the name and path for the script only behavior stack is assigned to the stackfiles property of the binary stack. This enables the behavior to be automatically attached when the binary stack is opened.
+The only place that traditional LiveCode binary stack files (which are unreadable by Github) are used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the stack script is attached as a behavior. Behaviors are stored as script only stacks in a behaviors folder alongside the binary stack. A reference to the name and path for the script only behavior stack is assigned to the stackfiles property of the binary stack. This enables the behavior to be automatically used when the binary stack is opened.
 
-If the LiveCode engine supports a version control friendly version of stacks with UI in the future then the framework will seamlessly support it.
+The framework allows you to easily use Github to develop your own application, and to take advantage of the version control, collaboration, and documentation features that Github provides.
 
 ### Lightweight and extensible
 The framework has a minimal amount of code for loading, managing, and packaging your application. Common functionality is added flexibly via libraries and helpers.
