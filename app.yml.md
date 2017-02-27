@@ -1,1 +1,1 @@
-Your app is configured using the `app.yml` YAML file. This file normally sits alongside the standalone.livecode stack file or it can be directly within a folder that resides alongside the `standalone.livecode` stack file.
+Your app is configured using the `app.yml` YAML file. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
