@@ -27,7 +27,7 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
 
 ## The `my_app` folder
 
-:open_file_folder: my_app
+- :open_file_folder: **my_app**
   - **standalone.livecode**
   - **app.livecodescript**
   - **app.yml**
@@ -35,7 +35,7 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
     - :open_file_folder: **my_app_UI**
       - **my_app_UI.livecode**
       - :open_file_folder: **behaviors**
-        - - **my_app_UI_behavior.livecodescript**
+        - **my_app_UI_behavior.livecodescript**
   - :file_folder: **helpers**
   - :file_folder: **libraries**
   - :file_folder: **behaviors**
