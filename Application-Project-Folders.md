@@ -1,14 +1,12 @@
 The Levure Application Framework is the foundation that your application is built upon. Understanding how this foundation is designed will be helpful when working on your application.
 
-## Application project folder structure
-
 Any application project based on the framework will have at least 3 different folders in the root. They are:
 
 - :file_folder: **framework**
 - :file_folder: **packager**
 - :file_folder: **your_app**
 
-### The `framework` folder
+## The `framework` folder
 
 - :open_file_folder: **framework**
   - **levure.livecodescript**
@@ -20,14 +18,14 @@ When your application starts up, the `levure.livecodescript` stack script is aut
 
 The `framework` folder also contains a `helpers` folder which adds additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
 
-### The `packager` folder
+## The `packager` folder
 
 - :open_file_folder: **packager**
   - **packager.livecodescript**
 
 The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-### The `your_app` folder
+## The `your_app` folder
 
 :open_file_folder: your_app
   - **standalone.livecode**
