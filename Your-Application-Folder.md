@@ -19,6 +19,7 @@ Your `my_app` application folder structure will look similar to this:
   - :file_folder: **backscripts**
   - :file_folder: **frontscripts**
 
+
 ## `standalone.livecode`
 
 This is the binary "stub" stack that you will attach the LiveCode engine to, or in other words, build as a standalone. You will set the standalone settings of this stack using the LiveCode development environment, as described [here](http://lessons.livecode.com/m/4603/l/44282-building-standalone-applications).
