@@ -5,7 +5,7 @@ You can use the `sample_app` folder in the Levure project folder as a starting t
 Your `my_app` application folder structure will look similar to this:
 
 - :open_file_folder: **my_app**
-  - **standalone.livecode**
+  - **[standalone.livecode](#)**
   - **app.livecodescript**
   - **app.yml**
   - :open_file_folder: **components**
