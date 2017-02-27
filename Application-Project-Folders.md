@@ -42,6 +42,9 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
   - :file_folder: **backscripts**
   - :file_folder: **frontscripts**
 
+You should replace `my_app` with the name of your application, but for discussion purposes we will use the application name `my_app`. The `my_app` folder is where your application-specific stacks, scripts, and resources are stored. This folder is where you will do almost all of the work for your application.
+
+Next: [Your Application Folder]
 
 launcher.rev (glxappLauncher): This is the "stub" stack that you will attach the Revolution engine to, or in other words, build as a standalone. This stack contains enough logic to load the glxapp_framework.dat stack. You should not have to modify any code in this stack.
 
