@@ -20,9 +20,6 @@ Your `my_app` application folder structure will look similar to this:
   - :file_folder: **frontscripts**
 
 
-## `app.livecodescript`
-
-application.dat (application): The ApplicationObject group of this stack is where the framework stores all of the information about your application. You should not modify anything in this group manually but rather use the API calls to manipulate it. It is appropriate to store any library stacks as substacks of this stack. It is also appropriate to add any buttons used as front/backscripts to this stack's card.
 
 ## `app.yml`
 
