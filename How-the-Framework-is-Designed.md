@@ -10,7 +10,9 @@ Any application project based on the framework will have at least 3 different fo
 
 ### The `framework` folder
 
-The `framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the levure library handlers and provides the primary framework functionality. When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are accessible throughout your application.
+The `framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the levure library handlers and provides the primary framework functionality.
+
+When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are accessible throughout your application.
 
 Code in this library will take care of loading your application stacks and externals into memory and dispatching the appropriate messages to the application stack. You should not have to modify any code in this stack.
 
