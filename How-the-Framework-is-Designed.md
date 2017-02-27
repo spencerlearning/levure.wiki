@@ -18,7 +18,7 @@ The `framework` folder contains the `levure.livecodescript` script-only LiveCode
 
 When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
 
-The `framework` folder also contains a `helpers` folder which add additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
+The `framework` folder also contains a `helpers` folder which adds additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
 
 ### The `packager` folder
 
