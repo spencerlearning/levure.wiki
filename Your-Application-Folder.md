@@ -12,7 +12,9 @@ Your `my_app` application folder structure will look similar to this:
     - :open_file_folder: **my_app_UI**
       - **my_app_UI.livecode**
       - :open_file_folder: **behaviors**
-        - **my_app_UI_behavior.livecodescript**
+        - **my_app_UI_stack_behavior.livecodescript**
+        - **my_app_UI_card_behavior.livecodescript**
+        - **my_app_UI_group_behavior.livecodescript**
   - :file_folder: **helpers**
   - :file_folder: **libraries**
   - :file_folder: **behaviors**
