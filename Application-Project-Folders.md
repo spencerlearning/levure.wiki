@@ -1,6 +1,6 @@
 The Levure Application Framework is the foundation that your application is built upon. Understanding how this foundation is designed will be helpful when working on your application.
 
-Any application project based on the framework will have at least three different folders in the root. They are:
+Any application project based on the framework will have at least three different folders in the root of your project folder. They are:
 
 - :file_folder: **framework**
 - :file_folder: **packager**
