@@ -25,13 +25,17 @@ The `framework` folder also contains a `helpers` folder which adds additional fu
 
 The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-## The `your_app` folder
+## The `my_app` folder
 
-:open_file_folder: your_app
+:open_file_folder: my_app
   - **standalone.livecode**
   - **app.livecodescript**
   - **app.yml**
-  - :file_folder: **components**
+  - :open_file_folder: **components**
+    - :open_file_folder: **my_app_UI**
+      - **my_app_UI.livecode**
+      - :open_file_folder: **behaviors**
+        - - **my_app_UI_behavior.livecodescript**
   - :file_folder: **helpers**
   - :file_folder: **libraries**
   - :file_folder: **behaviors**
