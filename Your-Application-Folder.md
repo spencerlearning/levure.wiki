@@ -31,7 +31,7 @@ To properly load `framework/levure.livecodescript` as a behavior, two properties
 1. The behavior property must be set to `stack "levureFramework"`
 2. The stackFiles property must be set to `levureFramework,../framework/levure.livecodescript`
 
-   If you are using the `sample_app/standalone.livecode` stack as your starting point, these properties already set.
+   If you are using the `sample_app/standalone.livecode` stack as your starting point, these properties are already set.
 
 ## `app.livecodescript`
 
