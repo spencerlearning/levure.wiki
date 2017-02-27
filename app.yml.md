@@ -1,1 +1,1 @@
-fefrgggr
+Your app is configured using the `app.yml` YAML file. This file normally sits alongside the standalone.livecode stack file or it can be directly within a folder that resides alongside the `standalone.livecode` stack file.
