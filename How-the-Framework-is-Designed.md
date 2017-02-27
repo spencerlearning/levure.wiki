@@ -16,11 +16,15 @@ Any application project based on the framework will have at least 3 different fo
 
 The `framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the levure library handlers and provides the primary framework functionality. You should not modify any code in this stack or in the supporting `framework/helpers` folder.
 
-When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are accessible throughout your application.
+When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
 
-The `framework` folder also contains a `helpers` folder
-Code in this library will take care of loading your application stacks and externals into memory and dispatching the appropriate messages to the application stack.
+The `framework` folder also contains a `helpers` folder which add additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
 
+### The `myapp` folder
+
+The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
+
+### The `packager` folder
 
 :open_file_folder: sample_app
   - **app.livecodescript**
