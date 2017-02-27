@@ -5,9 +5,9 @@ You can use the `sample_app` folder in the Levure project folder as a starting t
 Your `my_app` application folder structure will look similar to this:
 
 - :open_file_folder: **my_app**
-  - **[standalone.livecode](#standalonelivecode)**
-  - **[app.livecodescript](#applivecodescript)**
-  - **[app.yml](#appyml)**
+  - **[standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)**
+  - **[app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)**
+  - **[app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)**
   - :open_file_folder: **components**
     - :open_file_folder: **my_app_UI**
       - **my_app_UI.livecode**
@@ -18,9 +18,3 @@ Your `my_app` application folder structure will look similar to this:
   - :file_folder: **behaviors**
   - :file_folder: **backscripts**
   - :file_folder: **frontscripts**
-
-
-
-## `app.yml`
-
-program.dat (program): This stack contains the UI of your application. You can store palettes, dialogs and other stacks related to your UI as substacks of this stack.
