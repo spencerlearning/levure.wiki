@@ -1,8 +1,6 @@
-Your app is configured using the `app.yml` YAML file. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
+The `app.yml` file is a YAML file that defines the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
 
-In the `app.yml` file you can load components, libraries, backscripts, frontscripts, and helpers from any location on your computer, even the LiveCode User Extensions folder. When your application is packaged up all of the necessary resources will be brought together to build the final application.
-
-The `app.yml` file is a YAML file that describes your application. The framework will use these settings when loading your application into the IDE as well as when packaging your application for distribution.
+The framework uses the configuration settings in `app.yml` when loading your application into the LiveCode IDE as well as when packaging your application for distribution. In the `app.yml` file you can load components, libraries, helpers, backscripts, and frontscripts from any location on your computer, even the LiveCode User Extensions folder. When your application is packaged up all of the necessary resources are brought together to build the final application.
 
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
 
