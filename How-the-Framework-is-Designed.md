@@ -27,31 +27,21 @@ The `framework` folder also contains a `helpers` folder which adds additional fu
 
 The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-### The `myapp` folder
+### The `your_app` folder
 
-:open_file_folder: sample_app
+:open_file_folder: your_app
+  - **standalone.livecode**
   - **app.livecodescript**
   - **app.yml**
-  - **standalone.livecode**
-  - :open_file_folder: **components**
-    - :open_file_folder: **myapp**
-      - myapp.livecode
-      - :open_file_folder: **behaviors**
-        - myapp_view.livecodescript
+  - :file_folder: **components**
+  - :file_folder: **helpers**
+  - :file_folder: **libraries**
+  - :file_folder: **behaviors**
+  - :file_folder: **backscripts**
+  - :file_folder: **frontscripts**
 
-Any application based on the framework will have at least 4 different stack files on disk. They are:
-
-1) launcher.rev (named glxappLauncher in memory)
-
-2) glxapp_framework.dat (named glxApplicationFramework in memory)
-
-3) application.dat (named application in memory)
-
-4) program.dat (named program in memory)
 
 launcher.rev (glxappLauncher): This is the "stub" stack that you will attach the Revolution engine to, or in other words, build as a standalone. This stack contains enough logic to load the glxapp_framework.dat stack. You should not have to modify any code in this stack.
-
-
 
 application.dat (application): The ApplicationObject group of this stack is where the framework stores all of the information about your application. You should not modify anything in this group manually but rather use the API calls to manipulate it. It is appropriate to store any library stacks as substacks of this stack. It is also appropriate to add any buttons used as front/backscripts to this stack's card.
 
