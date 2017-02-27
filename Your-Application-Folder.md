@@ -6,8 +6,8 @@ Your `my_app` application folder structure will look similar to this:
 
 - :open_file_folder: **my_app**
   - **[standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)**
-  - **[app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)**
   - **[app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)**
+  - **[app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)**
   - :open_file_folder: **components**
     - :open_file_folder: **my_app_UI**
       - **my_app_UI.livecode**
