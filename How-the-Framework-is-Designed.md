@@ -20,11 +20,11 @@ When your application starts up, the `levure.livecodescript` stack script is aut
 
 The `framework` folder also contains a `helpers` folder which add additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
 
-### The `myapp` folder
+### The `packager` folder
 
 The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-### The `packager` folder
+### The `myapp` folder
 
 :open_file_folder: sample_app
   - **app.livecodescript**
