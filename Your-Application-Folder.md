@@ -22,9 +22,9 @@ Your `my_app` application folder structure will look similar to this:
 
 ## `standalone.livecode`
 
-This is the binary "stub" stack that you will attach the LiveCode engine to, or in other words, build as a standalone. You will set the standalone settings of this stack using the LiveCode development environment, as described [here](http://lessons.livecode.com/m/4603/l/44282-building-standalone-applications).
+This is the binary "stub" stack that you will attach the LiveCode engine to, or in other words, build as an executable standalone. You will set the standalone settings of this stack using the LiveCode development environment, as described [here](http://lessons.livecode.com/m/4603/l/44282-building-standalone-applications).
 
-The `standalone.livecode` does not have any scripts or user interface objects. It is a bare launcher stack whose sole purpose is to provide an executable that loads `framework/levure.livecodescript` as its behavior.
+The `standalone.livecode` does not have any scripts or user interface objects. It is a bare launcher stack whose sole purpose is to provide an executable that loads `framework/levure.livecodescript` as its behavior. Once the framework is loaded it handles the startup from there.
 
 To properly load `framework/levure.livecodescript` as a behavior, two properties must be set on the `standalone.livecode` stack:
 
