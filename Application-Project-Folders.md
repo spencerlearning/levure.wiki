@@ -42,7 +42,7 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
   - :file_folder: **backscripts**
   - :file_folder: **frontscripts**
 
-You should replace `my_app` with the name of your application, but for discussion purposes we will use the application name `my_app`. The `my_app` folder is where your application-specific stacks, scripts, and resources are stored. This folder is where you will do almost all of the work for your application.
+You should replace `my_app` with the name of your application, but for discussion purposes we will use `my_app` for the application name. The `my_app` folder is where your application-specific stacks, scripts, and resources are stored. This folder is where you will do almost all of the work for your application.
 
 Next: [Your Application Folder]
 
