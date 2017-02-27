@@ -7,7 +7,7 @@ Your `my_app` application folder structure will look similar to this:
 - :open_file_folder: **my_app**
   - **[standalone.livecode](#standalonelivecode)**
   - **[app.livecodescript](#applivecodescript)**
-  - **app.yml**
+  - **[app.yml](#appyml)**
   - :open_file_folder: **components**
     - :open_file_folder: **my_app_UI**
       - **my_app_UI.livecode**
