@@ -4,3 +4,4 @@
 * [Your Application Folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder)
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
+  - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
