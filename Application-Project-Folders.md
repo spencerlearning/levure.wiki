@@ -8,7 +8,7 @@ Any application project based on the framework will have at least three differen
 
 ## The `framework` folder
 
-- :open_file_folder: **framework**
+:open_file_folder: **framework**
   - **levure.livecodescript**
   - :file_folder: **helpers**
 
