@@ -6,7 +6,7 @@ The framework provides a solid foundation to build your application upon. It pro
 ### Github-friendly
 The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
 
-The only place that traditional LiveCode binary stack files (which are unreadable by Github) are used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the scripts for the stack are attached as behaviors. Behaviors are stored as script-only stack files in a behaviors folder alongside the binary stack. References to the behavior stacks are assigned to the stackFiles property of the binary stack. This makes the script-only stack files available for use as behaviors when the binary stack is opened.
+The only place that traditional LiveCode binary stack files (which are unreadable by Github) are used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the scripts for the stack and its objects are attached as behaviors. Behaviors are stored as script-only stack files in a behaviors folder alongside the binary stack. References to the behavior stacks are assigned to the stackFiles property of the binary stack. This makes the script-only stack files available for use as behaviors when the binary stack is opened.
 
 The framework enables you to easily use Github to develop your own application, and to take advantage of the version control, collaboration, and documentation features that Github provides.
 
