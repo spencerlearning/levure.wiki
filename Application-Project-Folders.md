@@ -10,9 +10,9 @@ Any application project based on the framework will have at least three differen
 
 ## The `framework` folder
 
-- :open_file_folder: **framework**
-  - **levure.livecodescript**
-  - :file_folder: **helpers**
+- :open_file_folder: framework
+  - levure.livecodescript
+  - :file_folder: helpers
 
 The `framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the levure library handlers and provides the primary framework functionality. You should not modify any code in this stack or in the supporting `framework/helpers` folder.
 
@@ -22,27 +22,27 @@ The `framework` folder also contains a `helpers` folder which adds additional fu
 
 ## The `packager` folder
 
-- :open_file_folder: **packager**
-  - **packager.livecodescript**
+- :open_file_folder: packager
+  - packager.livecodescript
 
 The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
 ## The `my_app` folder
 
-- :open_file_folder: **my_app**
-  - **standalone.livecode**
-  - **app.livecodescript**
-  - **app.yml**
-  - :open_file_folder: **components**
-    - :open_file_folder: **my_app_UI**
-      - **my_app_UI.livecode**
-      - :open_file_folder: **behaviors**
-        - **my_app_UI_behavior.livecodescript**
-  - :file_folder: **helpers**
-  - :file_folder: **libraries**
-  - :file_folder: **behaviors**
-  - :file_folder: **backscripts**
-  - :file_folder: **frontscripts**
+- :open_file_folder: **my_app
+  - standalone.livecode
+  - app.livecodescript
+  - app.yml
+  - :open_file_folder: components
+    - :open_file_folder: my_app_UI
+      - my_app_UI.livecode
+      - :open_file_folder: behaviors
+        - my_app_UI_behavior.livecodescript
+  - :file_folder: helpers
+  - :file_folder: libraries
+  - :file_folder: behaviors
+  - :file_folder: backscripts
+  - :file_folder: frontscripts
 
 You should replace `my_app` with the name of your application, but for discussion purposes we will use `my_app` for the application name. The `my_app` application folder is where your application-specific stacks, scripts, and resources are stored. This folder is where you will do most of the work for your application.
 
