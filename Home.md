@@ -8,7 +8,7 @@ The framework provides a solid foundation to build your application upon. It pro
 
 The framework has a minimal amount of code for loading, managing, and packaging your application. Common functionality is added flexibly via libraries and helpers.
 
-### Works with Github
+### Works with Github and other version control
 
 The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
 
