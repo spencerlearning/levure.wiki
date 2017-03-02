@@ -1,0 +1,88 @@
+## Contents
+* Overview
+* Get Sublime Text
+* Install LiveCode language package
+* Configure Sublime Text user settings
+* Install LiveCode linter
+* Notifying LiveCode of script-only stack updates in Sublime Text
+
+
+## Overview
+With the introduction of text based script-only stacks in LiveCode, and the ability to use them for object behaviors as well as libraries, it is now practical to write, edit, and manage all LiveCode scripts with a text editor such as Sublime Text. This article describes how to set up Sublime Text as a LiveCode script editor.
+
+
+## Get Sublime Text
+
+If you don't already have it, you can get Sublime Text [here](https://www.sublimetext.com/).
+
+If you are setting up Sublime Text for the first time, you should also [install Package Control](https://packagecontrol.io/installation).
+
+
+## Install LiveCode language package
+
+The LiveCode package for Sublime Text adds syntax highlighting for LiveCode script files. It is intended for editing script-only stacks.
+
+The package includes a number of snippets that provide auto-completion when creating new handlers, if-then statements, try/catch blocks, etc. Auto-complete is also provided for all keywords, properties, functions, and commands.
+
+To install the LiveCode package in Sublime Text, use [Package Control](https://packagecontrol.io/installation). This ensures the plugin will be updated when new versions are available.
+
+To install via Package Control, do the following:
+
+1. Within Sublime Text, bring up the [Command Palette](http://docs.sublimetext.info/en/sublime-text-3/extensibility/command_palette.html) and type `install`. Among the commands you should see `Package Control: Install Package`. If that command is not highlighted, use the keyboard or mouse to select it. There will be a pause of a few seconds while Package Control fetches the list of available plugins.
+
+2. When the plugin list appears, type `livecode`. Among the entries you should see `LiveCode`. If that entry is not highlighted, use the keyboard or mouse to select it.
+
+
+## Configure Sublime Text user settings
+
+### Screencast
+
+This screencast by Trevor DeVore shows you some settings you can change in your Sublime Text user preferences to improve your experience while editing and managing your LiveCode script files in a version control system such as git.
+
+[Configuring Sublime Text User Settings when Working with LiveCode](https://www.youtube.com/watch?v=RkhrHdah0zY)
+
+
+## Install LiveCode Linter
+
+This linter plugin for SublimeLinter provides an interface for checking syntax for LiveCode scripts in Sublime Text. The linter will be used with files that are using the “LiveCode” syntax in Sublime Text.
+
+You can get the LiveCode linter and installation instruction here:
+
+[LiveCode linter for Sublime Text](https://github.com/trevordevore/sublimelinter-contrib-livecodelint)
+
+
+## Notifying LiveCode of script only stack updates
+
+To send requests to a specified server and port whenever LiveCode files are saved, create a Sublime Text project for your folder tree. Once you have done that, edit the `.sublime-project file`. Here is an example. You will need to modify "MyProject" and possibly the port number that you are using.
+
+```
+{
+    "folders":
+    [
+        {
+            "folder_exclude_patterns":
+            [
+                "_builds"
+            ],
+            "path": ".",
+            "name": "MyProject",
+        }
+    ],
+    "livecode":
+    {
+        "notify_on_save": true,
+        "notify_server":
+        {
+            "host": "localhost",
+            "port": 61373,
+            "debug": false
+        }
+    }
+}
+```
+
+### Screencast
+
+This screencast by Trevor DeVore shows you how to configure a Sublime Text project to send a notification to a Levure application running in the LiveCode IDE every time you save a .livecodescript file.
+
+[Connecting a Sublime Text project to a Levure application running in the LiveCode IDE](https://www.youtube.com/watch?v=gkVo35Tb3ck)
