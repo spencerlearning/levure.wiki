@@ -24,4 +24,6 @@ Because Levure uses text based script-only stack files, text editors such as Sub
 * A LiveCode linter
 * Integration of Sublime Text with LiveCode
 
-You can learn more about using Sublime Text with Levure [here](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure).
+You can learn more about using Sublime Text with Levure here:
+
+* [Using Sublime Text with Levure](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
