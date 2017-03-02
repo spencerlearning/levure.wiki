@@ -1,5 +1,5 @@
 ## Contents
-* Overview
+* [Overview](#overview)
 * Get Sublime Text
 * Install LiveCode language package
 * Configure Sublime Text user settings
