@@ -4,6 +4,10 @@ Levure is an application development framework for LiveCode. The primary goals o
 
 The framework provides a solid foundation to build your application upon. It provides the underlying infrastructure you need to create professional-grade applications on Mac, Windows, iOS, and Android platforms. It allows you to focus on making your application unique and valuable instead of spending time working on features common to many applications. Using the framework saves you time and makes you more productive. 
 
+### Lightweight and extensible
+
+The framework has a minimal amount of code for loading, managing, and packaging your application. Common functionality is added flexibly via libraries and helpers.
+
 ### Works with Github
 
 The framework is designed for use with version control systems such as Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
@@ -21,7 +25,3 @@ Because Levure uses text based script-only stack files, text editors such as Sub
 * Integration of Sublime Text with LiveCode
 
 You can learn more about using Sublime Text with Levure [here](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure).
-
-### Lightweight and extensible
-
-The framework has a minimal amount of code for loading, managing, and packaging your application. Common functionality is added flexibly via libraries and helpers.
