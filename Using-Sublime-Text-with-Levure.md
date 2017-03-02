@@ -15,7 +15,6 @@ If you don't already have it, you can get Sublime Text [here](https://www.sublim
 
 If you are setting up Sublime Text for the first time, you should also [install Package Control](https://packagecontrol.io/installation).
 
-
 ## Install LiveCode language package
 
 The LiveCode package for Sublime Text adds syntax highlighting for LiveCode script files. It is intended for editing script-only stacks.
@@ -30,7 +29,6 @@ To install via Package Control, do the following:
 
 2. When the plugin list appears, type `livecode`. Among the entries you should see `LiveCode`. If that entry is not highlighted, use the keyboard or mouse to select it.
 
-
 ## Configure Sublime Text user settings
 
 ### Screencast
@@ -39,15 +37,13 @@ This screencast by Trevor DeVore shows you some settings you can change in your 
 
 [Configuring Sublime Text User Settings when Working with LiveCode](https://www.youtube.com/watch?v=RkhrHdah0zY)
 
-
 ## Install LiveCode Linter
 
-This linter plugin for SublimeLinter provides an interface for checking syntax for LiveCode scripts in Sublime Text. The linter will be used with files that are using the “LiveCode” syntax in Sublime Text.
+The linter plugin for SublimeLinter provides an interface for checking syntax for LiveCode scripts in Sublime Text. The linter will be used with files that are using the “LiveCode” syntax in Sublime Text.
 
 You can get the LiveCode linter and installation instruction here:
 
 [LiveCode linter for Sublime Text](https://github.com/trevordevore/sublimelinter-contrib-livecodelint)
-
 
 ## Notifying LiveCode of script only stack updates
 
