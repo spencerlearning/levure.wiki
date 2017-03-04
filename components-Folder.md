@@ -14,7 +14,7 @@ A component's binary stack will typically contain few or no scripts. Instead of 
 
 ## Set up a component
 
-Let's set up a hypothetical component named `application_ui` which is the main user interface stack for an application. In the components folder it might look something like this:
+Let's set up a hypothetical component named `application_ui` which is the user interface stack for an application. In the components folder it might look something like this:
 
 * :open_file_folder: components
   - :open_file_folder: application_ui
