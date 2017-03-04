@@ -30,7 +30,7 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
 
 ## The `my_app` folder
 
-- :open_file_folder: **my_app
+- :open_file_folder: my_app
   - standalone.livecode
   - app.livecodescript
   - app.yml
