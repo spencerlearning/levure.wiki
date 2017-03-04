@@ -7,3 +7,4 @@
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
+  - [components Folder](https://github.com/spencerlearning/levure/wiki/components-Folder)
