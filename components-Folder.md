@@ -2,8 +2,9 @@ Alongside the `app.yml` file you will typically have a `components` folder. The 
 
 ## What is a component?
 
-A **component** in Levure is a LiveCode binary stack along with its associated script-only stack behaviors. Components are used for the visual user interface of your application. The scripts for the component's binary stack and its objects (cards, groups, buttons, etc.) are separated out into script-only stacks and used as behaviors. When the component's binary stack is opened, the scripts are attached to their respective objects as behaviors.
+A **component** in Levure is a LiveCode binary stack along with its associated script-only stack behaviors. Components are used for the visual user interface of your application. The scripts for the component's binary stack and its objects (cards, groups, buttons, etc.) are separated out into script-only stacks and employed as behaviors. When the component's binary stack is opened, the scripts are attached to their respective objects as behaviors.
 
+Most Levure applications will have at least one component which serves as the user interface for the application. 
 Component behaviors are script-only stacks stored in a `components/component_name/behaviors` folder alongside the component  binary stack.
 
 ## Component structure
@@ -19,11 +20,19 @@ To understand how components are structured in Levure, let's look at a hypotheti
       - application_ui_group_behavior.livecodescript
       - application_ui_button_behavior.livecodescript
 
-We see that the component is contained in a folder named `components/application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the main UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
+We see that the component is in a folder named `components/application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the main UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
 
 Each UI stack consists of at least one stack file that is the stack for the UI. If you are using version control with your application then it is recommended that you place a behaviors folder alongside the stack file. Create a script only stack for each script in your stack and place the scripts in this folder. Assign each script only stack file to the stackfiles property of the UI stack so that the behavior stacks will be loaded automatically when the stack is opened.
 
-## Edit `components` section in `app.yml`
+## Set behavior and stackScripts properties
+
+For the script-only stacks in the component's `behaviors` folder to load properly, there are two conditions:
+
+1. The `behavior` property must be set correctly in the binary stack and any of its objects that require scripts.
+
+2. The `stackFiles` property of the binary stack must be set to include references to all of the component's script-only behavior stacks.
+
+## Update `components` section in `app.yml`
 ```
 # app.yml
 ...
