@@ -4,7 +4,7 @@ Alongside the `app.yml` file sits a `components` folder. The `components` folder
 * [What is a component?](#what-is-a-component)
 * [Component structure](#component-structure)
 * [Set behavior and stackScripts properties](set-behavior-and-stackscripts-properties)
-* [Update components section in `app.yml`](update-components-section-in-appyml)
+* [Update components section in app.yml](update-components-section-in-appyml)
 
 ## What is a component?
 
