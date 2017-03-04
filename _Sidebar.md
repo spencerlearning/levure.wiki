@@ -1,7 +1,7 @@
 * [Home](https://github.com/spencerlearning/levure/wiki)
 * [Get Started](https://github.com/spencerlearning/levure/wiki/Get-Started)
   - [Using Sublime Text](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
-* [Set Up your Project Folder](https://github.com/spencerlearning/levure/wiki/Set-Up-a-Project-Folder)
+* [Set Up Your Project Folder](https://github.com/spencerlearning/levure/wiki/Set-Up-a-Project-Folder)
 * [Application Project Folders](https://github.com/spencerlearning/levure/wiki/Application-Project-Folders)
 * [Your Application Folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder)
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
