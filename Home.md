@@ -16,7 +16,7 @@ The only place that traditional LiveCode binary stack files (which are unreadabl
 
 Behaviors are stored as script-only stack files in a behaviors folder alongside the binary stack. References to the behavior stacks are assigned to the stackFiles property of the binary stack. This makes the script-only stack files automatically available for use as behaviors when the binary stack is opened.
 
-The framework enables you to easily use Github to develop your own application, and to take advantage of the version control, collaboration, and documentation features that Github provides.
+The Levure framework enables you to easily use Github to develop your application, and to take advantage of the version control, collaboration, and documentation features that Github provides.
 
 ### Works with Sublime Text
 
