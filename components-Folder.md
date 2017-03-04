@@ -6,8 +6,6 @@ A **component** in Levure is a LiveCode binary stack along with its associated s
 
 A component's binary stack will typically contain few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the component's binary stack is opened, the scripts are attached to their respective objects (stack, cards, groups, buttons, etc.) as behaviors.
 
-Component behaviors are script-only stacks stored in a `components/component_name/behaviors` folder alongside the component  binary stack.
-
 ## Component structure
 
 To understand how components are structured in Levure, let's look at a hypothetical component named `application_ui` which is the main user interface stack for an application. In the components folder it might look something like this:
