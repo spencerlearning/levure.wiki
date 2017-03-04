@@ -1,5 +1,11 @@
 Alongside the `app.yml` file sits a `components` folder. The `components` folder is where you will store the LiveCode binary stacks for your user interface along with their behaviors.
 
+## Contents
+[What is a component?](#what-is-a-component)
+[Component structure](#component-structure)
+[Set `behavior` and `stackScripts` properties](set-behavior-and-stackscripts-properties)
+[Update `components` section in `app.yml`](update-components-section-in-appyml)
+
 ## What is a component?
 
 A component in Levure is a LiveCode binary stack along with its associated script-only stack behaviors. Most Levure applications will have at least one component which serves as the user interface for the application.
