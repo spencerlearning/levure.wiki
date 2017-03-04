@@ -2,7 +2,7 @@ Alongside the `app.yml` file sits a `components` folder. The `components` folder
 
 ## Contents
 * [What is a component?](#what-is-a-component)
-* [Component structure](#component-structure)
+* [Set up a component](#set-up-a-component)
 * [Set behavior and stackScripts properties](set-behavior-and-stackscripts-properties)
 * [Update components section in app.yml](update-components-section-in-appyml)
 
@@ -12,9 +12,9 @@ A component in Levure is a LiveCode binary stack along with its associated scrip
 
 A component's binary stack will typically contain few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the component's binary stack is opened, the scripts are attached to their respective objects (stack, cards, groups, buttons, etc.) as behaviors.
 
-## Component structure
+## Set up a component
 
-To understand how components are structured in Levure, let's look at a hypothetical component named `application_ui` which is the main user interface stack for an application. In the components folder it might look something like this:
+Let's set up a hypothetical component named `application_ui` which is the main user interface stack for an application. In the components folder it might look something like this:
 
 * :open_file_folder: components
   - :open_file_folder: application_ui
