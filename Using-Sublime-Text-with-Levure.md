@@ -27,7 +27,7 @@ To install via Package Control, do the following:
 
 1. Within Sublime Text, bring up the [Command Palette](http://docs.sublimetext.info/en/sublime-text-3/extensibility/command_palette.html) and type `install`. Among the commands you should see `Package Control: Install Package`. If that command is not highlighted, use the keyboard or mouse to select it. There will be a pause of a few seconds while Package Control fetches the list of available packages.
 
-2. When the packages list appears, type `livecode`. Among the entries you should see `LiveCode`. If that entry is not highlighted, use the keyboard or mouse to select it. The LiveCode language package will be installed.
+2. When the packages list appears, type `livecode`. Among the entries you should see one starting with `LiveCode`. Click on the `LiveCode` entry or select it and press `Enter` with your keyboard to install the language package.
 
 ## Configure Sublime Text user settings
 
