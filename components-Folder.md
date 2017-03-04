@@ -2,6 +2,19 @@ Alongside the `app.yml` file you will typically have a `components` folder. The 
 
 ## What is a component?
 
+A **component** in Levure is a LiveCode binary stack along with its associated script-only stack behaviors. Typically you use components for the visual user interface of your application. All or most of your scripts for the binary stack and its objects (cards, groups, buttons, etc.) will be separated out into script-only stacks and used as behaviors. When the binary stack is opened, the scripts are attached as behaviors.
+
+Component behaviors are stored in a `components
+
+* :open_file_folder: components
+  - application_ui
+    - application_ui_binary_stack.livecode
+    - :open_file_folder: behaviors
+      - application_ui_binary_stack_behavior.livecodescript
+      - application_ui_binary_card_behavior.livecodescript
+      - application_ui_binary_group_behavior.livecodescript
+      - application_ui_binary_control_behavior.livecodescript
+
 Each UI stack consists of at least one stack file that is the stack for the UI. If you are using version control with your application then it is recommended that you place a behaviors folder alongside the stack file. Create a script only stack for each script in your stack and place the scripts in this folder. Assign each script only stack file to the stackfiles property of the UI stack so that the behavior stacks will be loaded automatically when the stack is opened.
 
 ## Edit `components` section in `app.yml`
