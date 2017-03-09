@@ -1,4 +1,4 @@
-Alongside the `app.yml` file sits a `components` folder. The `components` folder is where you will store the LiveCode binary stacks for your user interface along with their behaviors.
+The `components` folder sits alongside the `app.yml` file. The `components` folder is where you will store the LiveCode binary stacks for your user interface along with their behaviors.
 
 ## Contents
 * [What is a component?](#what-is-a-component)
@@ -29,7 +29,7 @@ We see that the component is in a folder named `components/application_ui`. In t
 
 Each UI stack consists of at least one stack file that is the stack for the UI. If you are using version control with your application then it is recommended that you place a behaviors folder alongside the stack file. Create a script only stack for each script in your stack and place the scripts in this folder. Assign each script only stack file to the stackfiles property of the UI stack so that the behavior stacks will be loaded automatically when the stack is opened.
 
-## Set `behavior` and `stackScripts` properties
+## Set behavior and stackScripts properties
 
 For the script-only stacks in the component's `behaviors` folder to load properly, there are two conditions:
 
@@ -37,7 +37,10 @@ For the script-only stacks in the component's `behaviors` folder to load properl
 
 2. The `stackFiles` property of the binary stack must be set to include references to all of the component's script-only behavior stacks.
 
-## Update `components` section in `app.yml`
+## Update components section in app.yml
+
+Whenever you add a component to Levure, be sure to update the `components` section of the `app.yml` file. This is necessary for the framework to properly load your component at startup.
+
 ```
 # app.yml
 ...
