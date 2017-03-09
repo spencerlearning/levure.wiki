@@ -4,7 +4,7 @@
 * [Install LiveCode language package](#install-livecode-language-package)
 * [Configure Sublime Text user settings](#configure-sublime-text-user-settings)
 * [Install LiveCode linter](#install-livecode-linter)
-* [Notifying LiveCode of script-only stack updates in Sublime Text](#notifying-liveCode-of-script-only-stack-updates-in-sublime-text)
+* [Notifying LiveCode of script-only stack updates in Sublime Text](#notifying-liveCode-of-script-only-stack-updates)
 
 ## Overview
 With the introduction of text based script-only stacks in LiveCode, and the ability to use them for object behaviors as well as libraries, it is now practical to write, edit, and manage all LiveCode scripts with a text editor such as Sublime Text. This article describes how to set up Sublime Text as a LiveCode script editor.
