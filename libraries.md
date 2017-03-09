@@ -1,6 +1,6 @@
 The libraries folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup and placed into the message path with `start using`.
 
-## Update `libraries` section in `app.yml`
+## Update **libraries** section in **app.yml**
 
 Whenever you add a library stack to Levure, be sure to update the `libraries` section of `app.yml`. This is necessary for the framework to properly load your library stack at startup.
 
