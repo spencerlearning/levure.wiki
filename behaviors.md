@@ -1,4 +1,4 @@
-The `behaviors` folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup so the stacks are loaded in memory and available globally.
+The `behaviors` folder sits alongside the `app.yml` file. It holds script-only stack files that will be opened on application startup so they are loaded in memory and available globally for use as behaviors.
 
 After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior.
 
@@ -6,7 +6,7 @@ Behaviors can be loaded individually or in bulk. If you specify a folder then ev
 
 ## Update behaviors section in app.yml
 
-Whenever you add or remove library stacks be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
+Whenever you add or remove behavior stacks be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
 
 ```
 # app.yml
