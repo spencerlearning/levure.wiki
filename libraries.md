@@ -4,7 +4,7 @@ Libraries can be loaded individually or in bulk. If you specify a folder then ev
 
 ## Update libraries section in app.yml
 
-Whenever you add library stacks to Levure, be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stacks at startup.
+Whenever you add or remove library stacks be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stacks at startup.
 
 ```
 # app.yml
