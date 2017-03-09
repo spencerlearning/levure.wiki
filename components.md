@@ -39,7 +39,7 @@ For the script-only stacks in the component's `behaviors` folder to load properl
 
 ## Update components section in app.yml
 
-Whenever you add a component to Levure, be sure to update the `components` section of the `app.yml` file. This is necessary for the framework to properly load your component at startup.
+Whenever you add a component to Levure, be sure to update the `components` section of the `app.yml` file. This enables the framework to properly load your component at startup.
 
 ```
 # app.yml
