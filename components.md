@@ -27,7 +27,7 @@ Let's set up a hypothetical component named `application_ui` which is the user i
 
 We see that the component is in a folder named `components/application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the main UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
 
-Each UI stack consists of at least one stack file that is the stack for the UI. If you are using version control with your application then it is recommended that you place a behaviors folder alongside the stack file. Create a script only stack for each script in your stack and place the scripts in this folder. Assign each script only stack file to the stackfiles property of the UI stack so that the behavior stacks will be loaded automatically when the stack is opened.
+When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their associated objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
 
 ## Set behavior and stackScripts properties
 
