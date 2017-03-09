@@ -4,18 +4,18 @@ You can use the `sample_app` folder in the Levure project folder as a starting t
 
 Your application folder structure will look similar to this:
 
-- :open_file_folder: my_app
+- :open_file_folder: your_app
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
   - :open_file_folder: [components](https://github.com/spencerlearning/levure/wiki/components)
-    - :open_file_folder: my_app_UI
-      - my_app_UI.livecode
+    - :open_file_folder: your_app_UI
+      - your_app_UI.livecode
       - :open_file_folder: behaviors
-        - my_app_UI_stack_behavior.livecodescript
-        - my_app_UI_card_behavior.livecodescript
-        - my_app_UI_group_behavior.livecodescript
-        - my_app_UI_field_behavior.livecodescript
+        - your_app_UI_stack_behavior.livecodescript
+        - your_app_UI_card_behavior.livecodescript
+        - your_app_UI_group_behavior.livecodescript
+        - your_app_UI_field_behavior.livecodescript
   - :file_folder: [libraries](https://github.com/spencerlearning/levure/wiki/libraries)
   - :file_folder: [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - :file_folder: [behaviors](https://github.com/spencerlearning/levure/wiki/behaviors)
