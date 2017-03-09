@@ -11,3 +11,4 @@
   - [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - [behaviors](https://github.com/spencerlearning/levure/wiki/behaviors)
   - [frontscripts and backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
+  - [extensions](https://github.com/spencerlearning/levure/wiki/extensions)
