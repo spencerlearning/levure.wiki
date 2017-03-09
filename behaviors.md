@@ -6,7 +6,7 @@ Behaviors can be loaded individually or in bulk. If you specify a folder then ev
 
 ## Update behaviors section in app.yml
 
-Whenever you add behavior stacks to Levure, be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
+Whenever you add or remove library stacks, be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
 
 ```
 # app.yml
