@@ -1,10 +1,12 @@
 The `behaviors` folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup so the stacks are loaded in memory and available globally.
 
-After the stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior.
+After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior.
+
+Behaviors can be loaded individually or in bulk. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
 ## Update behaviors section in app.yml
 
-Whenever you add a behavior stack to Levure, be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stack at startup.
+Whenever you add behavior stacks to Levure, be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
 
 ```
 # app.yml
