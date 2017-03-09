@@ -98,4 +98,4 @@ components:
     folder: ./components
 ```
 
-The stack you target with filename will be added to the list of stack files first along with the encryption setting. Then the folder of components will be loaded. The framework will see that the `components/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./components` folder thus leaving it unencrypted.
+The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the folder of components will be loaded. The framework will see that the `components/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./components` folder thus leaving it unencrypted.
