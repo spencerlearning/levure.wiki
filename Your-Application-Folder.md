@@ -17,7 +17,8 @@ Your application folder structure will look similar to this:
         - my_app_UI_group_behavior.livecodescript
         - my_app_UI_field_behavior.livecodescript
   - :file_folder: [libraries](https://github.com/spencerlearning/levure/wiki/libraries)
-  - :file_folder: [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - :file_folder: [behaviors](https://github.com/spencerlearning/levure/wiki/behaviors)
-  - :file_folder: [backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
+  - :file_folder: [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - :file_folder: [frontscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
+  - :file_folder: [backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
+  - :file_folder: [extensions](https://github.com/spencerlearning/levure/wiki/extensions)
