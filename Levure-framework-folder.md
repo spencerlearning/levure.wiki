@@ -1,4 +1,4 @@
-The Levure `framework folder` sits alongside [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder) in your [application project folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
+The Levure `framework` folder sits alongside [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder) in your [application project folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
 
 * :open_file_folder: your_application_project_folder
   - :open_file_folder: framework
