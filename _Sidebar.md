@@ -8,4 +8,4 @@
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
   - [components](https://github.com/spencerlearning/levure/wiki/components)
   - [libraries](https://github.com/spencerlearning/levure/wiki/libraries)
-  - [forntscripts and backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
+  - [frontscripts and backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
