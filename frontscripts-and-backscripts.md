@@ -7,7 +7,7 @@ Frontscripts and backscripts can be loaded individually or in bulk. If you speci
 
 ## Update frontscript and backscript sections in app.yml
 
-Whenever you add frontscript or backscript stacks to Levure, be sure to update the corresponding sections of `app.yml`. This enables the framework to properly load your frontscripts and backscripts at startup.
+Whenever you add frontscripts or backscripts be sure to update the corresponding sections of `app.yml`. This enables the framework to properly load your frontscripts and backscripts at startup.
 
 ```
 # app.yml
