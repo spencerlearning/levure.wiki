@@ -1,4 +1,6 @@
-Levure is an application development framework for LiveCode. The primary goals of Levure are the following:
+Levure is an application development framework for LiveCode. It is suitable for intermediate to advanced developers who want to develop cross-platform LiveCode applications using the same tools as other programming languages. In particular, Levure makes it practical to develop LiveCode applications using Github and a general purpose text editor such as Sublime Text.
+
+The primary goals of Levure are the following:
 
 ### A solid foundation for your cross-platform application
 
@@ -16,7 +18,11 @@ The only place that traditional LiveCode binary stack files (which are unreadabl
 
 Behaviors are stored as script-only stack files in a behaviors folder alongside the binary stack. References to the behavior stacks are assigned to the stackFiles property of the binary stack. This makes the script-only stack files automatically available for use as behaviors when the binary stack is opened.
 
-The Levure framework enables you to easily use Github to develop your application, and to take advantage of the version control, collaboration, and documentation features that Github provides.
+The Levure framework enables you to easily use Github to develop your application, and to take advantage of the features that Github provides:
+
+* Version control with git
+* Collaboration
+* Wiki documentation 
 
 ### Works with Sublime Text
 
