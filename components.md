@@ -62,6 +62,8 @@ There are three ways to load components in `app.yml`. The first way is to specif
 
 If you specify a folder containing folders of components then the framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
 
+To load all stacks in all components in the `components` folder, specify this in your `app.yml`:
+
 ```
 components:
   1:
@@ -70,7 +72,9 @@ components:
 
 ### Example 2
 
-The second method allows you to target a single component folder to load. the framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+The second method allows you to target a single component folder to load. The framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+
+For example, to load all stacks in the `components/templates` folder specify this in your `app.yml`:
 
 ```
 components:
@@ -80,7 +84,9 @@ components:
 
 ### Example 3
 
-The third method allows you to target a single stack file to load. This is useful if you need to have a different encryption setting for a particular stack file. For example, if your application is encrypted with a password but you have a component that shouldn't be password protected then you could do this:
+The third method allows you to target a single stack file to load. This is useful if you need to have a different encryption setting for a particular stack file.
+
+For example, if your application is encrypted with a password but you have a component that shouldn't be password protected then you could do this:
 
 ```
 components:
@@ -91,4 +97,4 @@ components:
     folder: ./components
 ```
 
-The stack you target with filename will be added to the list of stack files first along with the encryption setting. Then the folder of components will be loaded. The framework will see that the `components/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./components` folder.
+The stack you target with filename will be added to the list of stack files first along with the encryption setting. Then the folder of components will be loaded. The framework will see that the `components/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./components` folder thus leaving it unencrypted.
