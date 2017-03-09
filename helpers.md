@@ -2,7 +2,7 @@ The `helpers` folder sits alongside the `app.yml` file. The `helpers` folder is 
 
 ## Update helpers section in app.yml
 
-Whenever you add a helper to Levure, be sure to update the `helpers` section of `app.yml`. This enables the framework to properly load your helper at startup.
+Whenever you add or remove a helper be sure to update the `helpers` section of `app.yml`. This enables the framework to properly load your helpers at startup.
 
 ```
 # app.yml
