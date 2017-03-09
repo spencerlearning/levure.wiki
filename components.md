@@ -1,4 +1,4 @@
-The `components` folder sits alongside the `app.yml` file. The `components` folder is where you will store the LiveCode binary stacks for your user interface along with their behaviors.
+The `components` folder sits alongside the `app.yml` file. The `components` folder is where you store the LiveCode binary stacks for your user interface along with their behaviors.
 
 ## Contents
 * [What is a component?](#what-is-a-component)
