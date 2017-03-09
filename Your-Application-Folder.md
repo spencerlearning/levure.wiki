@@ -1,6 +1,6 @@
-Your `my_app` application folder is where most of your work takes place when developing a Levure Framework application. This folder is where your application-specific stacks, scripts, and resources are stored. (NOTE: You should replace `my_app` with the name of your application, but for discussion purposes we will use the application name `my_app`.)
+Your application folder is where most of your work takes place when developing a Levure framework application. This folder is where your application-specific stacks, scripts, and resources are stored.
 
-You can use the `sample_app` folder in the Levure project folder as a starting template for your `my_app` folder. Just copy and rename the `sample_app `folder to your application name.
+You can use the `sample_app` folder in the Levure project folder as a starting template for your application folder. Just copy and rename the `sample_app `folder to your application name.
 
 Your application folder structure will look similar to this:
 
