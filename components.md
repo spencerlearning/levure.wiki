@@ -53,3 +53,42 @@ components:
     encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
 ...
 ```
+
+## Examples
+
+There are three ways to load components in `app.yml`. The first way is to specify a folder containing folders of components. The second is to target a specific folder containing the component. The third is to target a specific stack file within the component folder.
+
+### Example 1
+
+If you specify a folder containing folders of components then the framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+
+```
+components:
+  1:
+    folder: ./components
+```
+
+### Example 2
+
+The second method allows you to target a single component folder to load. the framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+
+```
+components:
+  1:
+    folder: ./components/templates
+```
+
+### Example 3
+
+The third method allows you to target a single stack file to load. This is useful if you need to have a different encryption setting for a particular stack file. For example, if your application is encrypted with a password but you have a component that shouldn't be password protected then you could do this:
+
+```
+components:
+  1:
+    filename: ./components/templates/templates.livecode
+    encrypt: false
+  2:
+    folder: ./components
+```
+
+The stack you target with filename will be added to the list of stack files first along with the encryption setting. Then the folder of components will be loaded. The framework will see that the `components/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./components` folder.
