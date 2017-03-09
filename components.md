@@ -5,6 +5,7 @@ The `components` folder sits alongside the `app.yml` file. The `components` fold
 * [Set up a component](#set-up-a-component)
 * [Set behavior and stackScripts properties](#set-behavior-and-stackscripts-properties)
 * [Update components section in app.yml](#update-components-section-in-appyml)
+* [Examples](#examples)
 
 ## What is a component?
 
