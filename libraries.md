@@ -1,8 +1,10 @@
 The `libraries` folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup and placed into the message path with `start using`.
 
+Libraries can be loaded individually or in bulk. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
+
 ## Update libraries section in app.yml
 
-Whenever you add a library stack to Levure, be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stack at startup.
+Whenever you add library stacks to Levure, be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stacks at startup.
 
 ```
 # app.yml
