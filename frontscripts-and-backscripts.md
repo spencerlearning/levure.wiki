@@ -3,6 +3,8 @@ The `frontscripts` and `backscripts` folders sit alongside the `app.yml` file. T
 * Scripts in `frontscripts` are loaded using `insert script of <stack> into front`.
 * Scripts in `backscripts` are loaded using `insert script of <stack> into back`.
 
+Frontscripts and backscripts can be loaded individually or in bulk. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
+
 ## Update frontscript and backscript sections in app.yml
 
 Whenever you add frontscript or backscript stacks to Levure, be sure to update the corresponding sections of `app.yml`. This enables the framework to properly load your frontscripts and backscripts at startup.
