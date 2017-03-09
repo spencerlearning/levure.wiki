@@ -14,5 +14,6 @@ libraries:
   2:
     folder: [relative path a folder with library stack files]
     encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    ...
 ...
 ```
