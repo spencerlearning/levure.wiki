@@ -19,3 +19,13 @@ libraries:
     ...
 ...
 ```
+
+## Examples
+
+```
+libraries:
+  1:
+    filename: ../../shared/mylibrary.livecodescript
+  2:
+    folder: ./libraries
+```
