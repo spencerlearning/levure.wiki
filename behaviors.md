@@ -1,6 +1,6 @@
-The `behaviors` folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup and placed into the message path with `start using`.
+The `behaviors` folder sits alongside the `app.yml` file. It holds individual script-only stack files that will be opened on application startup so the stacks are loaded in memory and available globally.
 
-Behaviors will be loaded into memory so that the stack is available globally. After the stack is loaded into memory the LoadBehavior message will dispatched to it. This enables a script only stack to set its own behavior.
+After the stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior.
 
 ## Update behaviors section in app.yml
 
