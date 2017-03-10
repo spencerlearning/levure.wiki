@@ -44,9 +44,8 @@ How to set up initial folders and templates for a new Levure-based project. You 
    git commit -m "Initial commit"
    ```
 
-
-
-5. Change `stackScripts` property of `standalone.livecode` in your application folder.
+8. Change `stackScripts` property of `standalone.livecode` in your application folder.
+   [OR BETTER YET: Add `levure/framework/levure.livecodescript to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
 
 Now your project folder structure looks like this:
 
