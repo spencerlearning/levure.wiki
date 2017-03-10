@@ -8,14 +8,7 @@ Your application folder structure will look similar to this:
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
-  - :open_file_folder: [components](https://github.com/spencerlearning/levure/wiki/components)
-    - :open_file_folder: my_app_UI
-      - my_app_UI.livecode
-      - :open_file_folder: behaviors
-        - my_app_UI_stack_behavior.livecodescript
-        - my_app_UI_card_behavior.livecodescript
-        - my_app_UI_group_behavior.livecodescript
-        - my_app_UI_field_behavior.livecodescript
+  - :file_folder: [components](https://github.com/spencerlearning/levure/wiki/components)
   - :file_folder: [libraries](https://github.com/spencerlearning/levure/wiki/libraries)
   - :file_folder: [behaviors](https://github.com/spencerlearning/levure/wiki/behaviors)
   - :file_folder: [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
