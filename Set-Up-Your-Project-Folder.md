@@ -46,7 +46,7 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
 
 8. Change `stackScripts` property of `standalone.livecode` in your application folder.
 
-   [BETTER YET: Add `levure/framework/levure.livecodescript to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
+   [BETTER YET: Add `levure/framework/levure.livecodescript` to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
 
 [NOTE: Need to make sure the packager and utils paths work for this application folder position.]
 
