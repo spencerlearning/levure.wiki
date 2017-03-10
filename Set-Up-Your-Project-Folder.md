@@ -29,7 +29,7 @@ How to set up initial folders and templates for a new Levure-based project. You 
    At this point your project folder should have this folder structure:
 
    * :open_file_folder: your_project_folder
-     - :file_folder: framework
+     - :file_folder: levure
      - :file_folder: your_application_folder
 
 6. Add the contents of your project folder to the git staging area.
