@@ -1,4 +1,4 @@
-The `levure` folder contains a copy of the Levure repository on Github.
+The `levure` folder contains a copy of the Levure master on Github.
 
 * :open_file_folder: your_project_folder
   - :open_file_folder: levure
