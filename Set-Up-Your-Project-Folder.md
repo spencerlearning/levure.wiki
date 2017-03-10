@@ -1,4 +1,4 @@
-How to set up initial folders and templates for a new Levure-based project. You will need to have git installed on your computer for these instructions to work.
+Here is a quick way to set up a new Levure-based project. You will need to have git installed on your computer for these instructions to work.
 
 1. Create a folder for your project.
 
