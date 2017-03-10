@@ -1,14 +1,19 @@
-The `levure/framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the Levure library handlers and provides the primary framework functionality. You should not modify any code in this stack or in the supporting `framework/helpers` folder.
+The `levure` folder contains a copy of the Levure repository on Github.
 
 * :open_file_folder: your_project_folder
   - :open_file_folder: levure
-    - :open_file_folder: framework
-      - levure.livecodescript
-      - :file_folder: helpers
+    - :file_folder: docs
+    - :file_folder: framework
     - :file_folder: packager
+    - :file_folder: sample_app
     - :file_folder: utils
   - :file_folder: your_application_folder
 
-When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
+You should not directly modify any code in the `levure` folder. If you followed the [suggested setup for your project](https://github.com/spencerlearning/levure/wiki/Set-Up-Your-Project-Folder) then the `levure` folder is a git submodule that can easily be kept in sync with the Levure master on Github.
 
-The `levure/framework` folder also contains a `helpers` folder which adds additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
+To update the `levure` folder submodule to the latest master version, enter the following on your terminal command line (make sure you are in the root of your project folder when you do this):
+
+```
+git submodule update --remote levure
+```
+
