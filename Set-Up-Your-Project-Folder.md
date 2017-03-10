@@ -4,7 +4,9 @@ How to set up initial folders and templates for a new Levure-based project. You 
 
 2. Open your command line terminal and change directories into your project folder.
 
-   `cd <your project folder>`
+   ```
+   cd <your project folder>
+   ```
 
 3. From the command line, create a git repository in your project folder.
 
@@ -17,6 +19,7 @@ How to set up initial folders and templates for a new Levure-based project. You 
    ```
    git submodule add https://github.com/trevordevore/levure.git levure
    ```
+
 To create your project folder, create a local git repository with README (first commit).
 
 2. Add Levure as submodule in project folder
