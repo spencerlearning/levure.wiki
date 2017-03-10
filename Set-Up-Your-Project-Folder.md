@@ -51,19 +51,6 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
 [NOTE: Need to make sure the packager and utils paths work for this application folder position.]
 
 
-- :open_file_folder: My Application Project Folder
-  - :file_folder: framework
-  - :file_folder: packager
-  - :file_folder: my_app
-
-
-## The `packager` folder
-
-- :open_file_folder: packager
-  - packager.livecodescript
-
-The `packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
-
 ## The `my_app` folder
 
 - :open_file_folder: my_app
