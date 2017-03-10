@@ -52,14 +52,9 @@ Now your project folder structure looks like this:
 
 * your_project_folder
   - levure
-  - your_app
+  - your_application_folder
 
-Need to make sure the packager and utils paths work for `your_app`.
-
-
-
-
-The Levure Application Framework is the foundation that your application is built upon. Understanding how this foundation is designed will be helpful when working on your application.
+[NOTE: Need to make sure the packager and utils paths work for this application folder position.]
 
 Any application project based on the framework will have at least three different folders in the root of your project folder. They are:
 
