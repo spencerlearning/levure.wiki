@@ -46,28 +46,8 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
 
 8. Change `stackScripts` property of `standalone.livecode` in your application folder.
 
-   [OR BETTER YET: Add `levure/framework/levure.livecodescript to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
+   [BETTER YET: Add `levure/framework/levure.livecodescript to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
 
 [NOTE: Need to make sure the packager and utils paths work for this application folder position.]
-
-
-## The `my_app` folder
-
-- :open_file_folder: my_app
-  - standalone.livecode
-  - app.livecodescript
-  - app.yml
-  - :open_file_folder: components
-    - :open_file_folder: my_app_UI
-      - my_app_UI.livecode
-      - :open_file_folder: behaviors
-        - my_app_UI_behavior.livecodescript
-  - :file_folder: helpers
-  - :file_folder: libraries
-  - :file_folder: behaviors
-  - :file_folder: backscripts
-  - :file_folder: frontscripts
-
-You should replace `my_app` with the name of your application, but for discussion purposes we will use `my_app` for the application name. The `my_app` application folder is where your application-specific stacks, scripts, and resources are stored. This folder is where you will do most of the work for your application.
 
 Next: [Your Application Folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder)
