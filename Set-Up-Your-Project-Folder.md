@@ -48,15 +48,8 @@ How to set up initial folders and templates for a new Levure-based project. You 
 
    [OR BETTER YET: Add `levure/framework/levure.livecodescript to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
 
-Now your project folder structure looks like this:
-
-* your_project_folder
-  - levure
-  - your_application_folder
-
 [NOTE: Need to make sure the packager and utils paths work for this application folder position.]
 
-Any application project based on the framework will have at least three different folders in the root of your project folder. They are:
 
 - :open_file_folder: My Application Project Folder
   - :file_folder: framework
