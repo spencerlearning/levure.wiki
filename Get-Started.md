@@ -8,6 +8,10 @@ You can get LiveCode at [livecode.com](http://www.livecode.com). Levure works wi
 
 You can get the Levure Framework at [https://github.com/trevordevore/levure](https://github.com/trevordevore/levure).
 
+## Install Git
+
+If you don't have it already, you should [install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
+
 ## Try out the Levure sample application
 
 1. Open the `sample_app/standalone.livecode` stack in LiveCode 8+. The `framework/levureFramework.livecodescript` stack is a behavior of this stack.
