@@ -2,11 +2,10 @@ The `packager` folder contains the `packager.livecodescript` stack. This script 
 
 * :open_file_folder: your_project_folder
   - :open_file_folder: levure
-    ...
     - :open_file_folder: packager
       - packager.livecodescript
-    ...
   - :file_folder: your_application_folder
+      - app.yml
 
 ## Packaging an Application
 
