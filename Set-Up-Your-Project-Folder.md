@@ -1,4 +1,4 @@
-How to set up initial folders and templates for a new Levure-based project. You will need to have git installed on your computer. The initial project setup steps are all done from your terminal command line.
+How to set up initial folders and templates for a new Levure-based project. You will need to have git installed on your computer for these instructions to work.
 
 1. Create a folder for your project.
 
@@ -14,19 +14,37 @@ How to set up initial folders and templates for a new Levure-based project. You 
    git init
    ```
 
-4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder.
+4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you easily keep it updated from the Levure master on Github.
 
    ```
    git submodule add https://github.com/trevordevore/levure.git levure
    ```
 
-To create your project folder, create a local git repository with README (first commit).
+5. Copy the sample_app folder from the `levure` folder into the root of your project folder and rename it to your application name.
 
-2. Add Levure as submodule in project folder
+   ```
+   cp -r levure/sample_app <your_app_folder_name>
+   ```
 
-3. Copy `sample_app` folder into root of project folder so it sits alongside Levure submodule.
+   At this point your project folder should have this folder structure:
 
-4. Rename `sample_app` folder to your app name (e.g. `your_app`). This is your _application folder_.
+   * :open_file_folder: your_project_folder
+     - :file_folder: framework
+     - :file_folder: your_application_folder
+
+6. Add the contents of your project folder to the git staging area.
+
+   ```
+   git add .
+   ```
+
+7. Make your initial commit.
+
+   ```
+   git commit -m "Initial commit"
+   ```
+
+
 
 5. Change `stackScripts` property of `standalone.livecode` in your application folder.
 
