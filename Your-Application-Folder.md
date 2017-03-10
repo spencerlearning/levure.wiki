@@ -4,7 +4,7 @@ You can use the `sample_app` folder in the Levure project folder as a starting t
 
 Your application folder structure will look similar to this:
 
-- :open_file_folder: my_app
+- :open_file_folder: your_application_folder
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
