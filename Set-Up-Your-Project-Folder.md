@@ -56,17 +56,6 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
   - :file_folder: packager
   - :file_folder: my_app
 
-## The `framework` folder
-
-- :open_file_folder: framework
-  - levure.livecodescript
-  - :file_folder: helpers
-
-The `framework` folder contains the `levure.livecodescript` script-only LiveCode stack which has the levure library handlers and provides the primary framework functionality. You should not modify any code in this stack or in the supporting `framework/helpers` folder.
-
-When your application starts up, the `levure.livecodescript` stack script is automatically opened and attached to your executable standalone stack as a behavior. The framework script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
-
-The `framework` folder also contains a `helpers` folder which adds additional functionality to the framework. The helpers in the `framework/helpers` folder should normally not be modified.
 
 ## The `packager` folder
 
