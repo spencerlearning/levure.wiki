@@ -1,4 +1,42 @@
-How to set up initial folders and templates for a new Levure-based project.
+How to set up initial folders and templates for a new Levure-based project. You will need to have git installed on your computer. The initial project setup steps are all done from your terminal command line.
+
+1. Create a folder for your project.
+
+2. Open your command line terminal and change directories into your new project folder.
+
+   `cd <your project folder>`
+
+3. From the command line, create a git repository in your project folder.
+
+   ```
+   git init
+   ```
+
+4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder.
+
+   ```
+   git submodule add https://github.com/trevordevore/levure.git levure
+   ```
+To create your project folder, create a local git repository with README (first commit).
+
+2. Add Levure as submodule in project folder
+
+3. Copy `sample_app` folder into root of project folder so it sits alongside Levure submodule.
+
+4. Rename `sample_app` folder to your app name (e.g. `your_app`). This is your _application folder_.
+
+5. Change `stackScripts` property of `standalone.livecode` in your application folder.
+
+Now your project folder structure looks like this:
+
+* your_project_folder
+  - levure
+  - your_app
+
+Need to make sure the packager and utils paths work for `your_app`.
+
+
+
 
 The Levure Application Framework is the foundation that your application is built upon. Understanding how this foundation is designed will be helpful when working on your application.
 
