@@ -2,7 +2,7 @@ How to set up initial folders and templates for a new Levure-based project. You 
 
 1. Create a folder for your project.
 
-2. Open your command line terminal and change directories into your new project folder.
+2. Open your command line terminal and change directories into your project folder.
 
    `cd <your project folder>`
 
