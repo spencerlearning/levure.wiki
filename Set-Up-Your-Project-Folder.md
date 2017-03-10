@@ -14,7 +14,7 @@ How to set up initial folders and templates for a new Levure-based project. You 
    git init
    ```
 
-4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you easily keep it updated from the Levure master on Github.
+4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you to easily keep it updated from the Levure master on Github.
 
    ```
    git submodule add https://github.com/trevordevore/levure.git levure
