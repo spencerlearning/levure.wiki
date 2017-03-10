@@ -23,7 +23,7 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
 5. Copy the sample_app folder from the `levure` folder into the root of your project folder and rename it to your application name.
 
    ```
-   cp -r levure/sample_app <your_app_folder_name>
+   cp -r levure/sample_app <your_application_folder_name>
    ```
 
    At this point your project folder should have this folder structure:
