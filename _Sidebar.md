@@ -6,7 +6,7 @@
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
   - [app.livecodescript](https://github.com/spencerlearning/levure/wiki/app.livecodescript)
-  - [ui](https://github.com/spencerlearning/levure/wiki/components)
+  - [ui](https://github.com/spencerlearning/levure/wiki/ui)
   - [libraries](https://github.com/spencerlearning/levure/wiki/libraries)
   - [behaviors](https://github.com/spencerlearning/levure/wiki/behaviors)
   - [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
