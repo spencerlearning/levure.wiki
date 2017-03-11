@@ -9,7 +9,7 @@ The `ui` folder sits alongside the `app.yml` file in [your application folder](h
 
 ## What is a UI component?
 
-A UI component in Levure is a LiveCode binary stack along with its associated script-only stack behaviors. Most Levure applications will have at least UI component that serves as the user interface for the application.
+A UI component in Levure is a folder containing a LiveCode binary stack along with its associated script-only stack behaviors. Most Levure applications will have at least UI component that serves as the user interface for the application.
 
 The binary stack in a UI component typically contains few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the UI binary stack is opened, the scripts are attached to their associated objects (stack, cards, groups, buttons, etc.) as behaviors.
 
