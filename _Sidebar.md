@@ -1,4 +1,4 @@
-USER GUIDE
+LEVURE USER GUIDE
 * [Home](https://github.com/spencerlearning/levure/wiki)
 * [Get Started](https://github.com/spencerlearning/levure/wiki/Get-Started)
   - [Using Sublime Text](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
@@ -17,4 +17,4 @@ USER GUIDE
   - [framework](https://github.com/spencerlearning/levure/wiki/framework)
   - [packager](https://github.com/spencerlearning/levure/wiki/packager)
 
-API
+LEVURE API
