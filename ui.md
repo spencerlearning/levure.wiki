@@ -26,7 +26,7 @@ Let's set up a hypothetical UI component named `application_ui` which provides t
       - application_ui_group_behavior.livecodescript
       - application_ui_button_behavior.livecodescript
 
-We see that the UI component is in a folder named `ui/application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
+We see that the UI component is a folder named `application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
 
 When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their associated objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
 
