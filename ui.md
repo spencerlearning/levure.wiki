@@ -57,13 +57,15 @@ ui:
 
 ## Examples
 
-There are three ways to load UI components in `app.yml`. The first way is to specify a folder containing folders of UI components. The second is to target a specific folder containing the UI component. The third is to target a specific stack file within the UI component folder.
+When a UI component is loaded, the UI binary stack is opened and the associated UI behavior scripts are opened and attached to their corresponding objects in the stack. The UI binary stack along with its behavior scripts is now in memory and available to your application.
+
+There are three ways to load UI components in `app.yml`. The first way is to specify a folder that contains UI component folders. The second way is to target a specific UI component folder. The third way is to target a specific binary stack file within a UI component folder.
 
 ### Example 1
 
-If you specify a folder containing folders of UI components then the framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+If you specify a folder containing UI component folders, then all UI components in the folder will be loaded.
 
-To load all stacks in all UI components in the `ui` folder, specify this in your `app.yml`:
+To load all UI components in the `ui` folder, specify this in your `app.yml`:
 
 ```
 ui:
@@ -73,14 +75,14 @@ ui:
 
 ### Example 2
 
-The second method allows you to target a single component folder to load. The framework will add all files ending with *.livecode or *.livecodescript to the list of stack files available to the application.
+The second method allows you to target a single UI component to load.
 
-For example, to load all stacks in the `ui/templates` folder specify this in your `app.yml`:
+For example, to load an `about` UI component, specify this in your `app.yml`:
 
 ```
 ui:
   1:
-    folder: ./ui/templates
+    folder: ./ui/about
 ```
 
 ### Example 3
@@ -92,10 +94,10 @@ For example, if your application is encrypted with a password but you have a UI 
 ```
 ui:
   1:
-    filename: ./ui/templates/templates.livecode
+    filename: ./ui/about/about.livecode
     encrypt: false
   2:
     folder: ./ui
 ```
 
-The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the folder of UI components will be loaded. The framework will see that the `ui/templates/templates.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./ui` folder thus leaving it unencrypted.
+The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the folder of UI components will be loaded. The framework will see that the `ui/about/about.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./ui` folder thus leaving it unencrypted.
