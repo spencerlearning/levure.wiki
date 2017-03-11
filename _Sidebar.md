@@ -1,6 +1,5 @@
 LEVURE USER GUIDE
-
-[Home](https://github.com/spencerlearning/levure/wiki)
+* [Home](https://github.com/spencerlearning/levure/wiki)
 * [Get Started](https://github.com/spencerlearning/levure/wiki/Get-Started)
   - [Using Sublime Text](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
 * [Set Up Your Project Folder](https://github.com/spencerlearning/levure/wiki/Set-Up-Your-Project-Folder)
