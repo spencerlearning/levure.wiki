@@ -11,7 +11,7 @@ The `ui` folder sits alongside the `app.yml` file in [your application folder](h
 
 A UI (User Interface) component in Levure is a folder containing a LiveCode binary stack along with its associated script-only stack behaviors. Most Levure applications will have at least one UI component that serves as the user interface for the application.
 
-The binary stack in a UI component typically contains few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the UI binary stack is opened, the scripts are attached to their associated objects (stack, cards, groups, buttons, etc.) as behaviors.
+The binary stack in a UI component typically contains few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
 ## Set up a UI component
 
@@ -28,7 +28,7 @@ Let's set up a hypothetical UI component named `application_ui` which provides t
 
 We see that the UI component is a folder named `application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder that contains all the scripts.
 
-When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their associated objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
+When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their corresponding objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
 
 ## Set behavior and stackScripts properties
 
