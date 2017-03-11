@@ -1,4 +1,4 @@
-The `components` folder sits alongside the `app.yml` file in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder). The `components` folder is where you store the LiveCode binary stacks for your user interface along with their behaviors.
+The `ui` folder sits alongside the `app.yml` file in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behaviors.
 
 ## Contents
 * [What is a component?](#what-is-a-component)
