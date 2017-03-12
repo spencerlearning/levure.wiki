@@ -12,7 +12,7 @@ The framework has a minimal amount of code for loading, managing, and packaging 
 
 ### Works with Github and other version control systems
 
-The framework is designed for use with version control systems such as git and Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
+The framework is designed for use with version control systems such as Git and Github. Wherever possible scripts and configuration are text based files. LiveCode script-only stack files are used for scripts and YAML (.yml) files are used for configuration.
 
 The only place that traditional LiveCode binary stack files (which are unreadable by version control) need to be used is for the visual user interface. Once the UI is designed in a binary stack using the LiveCode development environment, the scripts for the stack and its objects are attached as behaviors.
 
@@ -20,7 +20,7 @@ Behaviors are stored as script-only stack files in a behaviors folder alongside 
 
 The Levure framework enables you to easily use Github to develop your application, and to take advantage of the features that Github provides:
 
-* Version control with git
+* Version control with Git
 * Collaboration
 * Wiki documentation 
 
