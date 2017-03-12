@@ -10,7 +10,25 @@ You can get the Levure Framework at [https://github.com/trevordevore/levure](htt
 
 ## Install Git
 
-If you don't have it already, you should [install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
+Although git is not required to use Levure, it is highly recommended to take full advantage of the framework.
+
+If you don't have git already installed on your computer, follow these steps:
+
+1. [Download and install the latest version of Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+2. On your computer, open the **Terminal** application.
+
+3. Tell Git your *name*. Type everything after the `$` here:
+
+   ```
+   $ git config --global user.name "YOUR NAME"
+   ```
+
+4. Tell Git your *email address*.
+
+   ```
+   git config --global user.email "YOUR EMAIL ADDRESS"
+   ```
 
 ## Try out the Levure sample application
 
