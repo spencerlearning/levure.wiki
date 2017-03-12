@@ -5,6 +5,6 @@ You can customize the name and location of the build folder. By default the name
 * :open_file_folder: your_project_folder
   - :file_folder: builds
   - :file_folder: levure
-  - :open_file_folder: your_application_folder
+  - :file_folder: your_application_folder
 
 Read the [packager documentation](https://github.com/spencerlearning/levure/wiki/packager) to learn more about what the packager puts into the build folder.
