@@ -4,7 +4,7 @@ To get started with Levure, you will need copies of the LiveCode development env
 
 * [Get LiveCode](#get-livecode)
 * [Get Levure](#get-levure)
-* [Install Git (recommended)](#install-git)
+* [Install Git](#install-git)
 * [Set up Sublime Text (optional)](#set-up-sublime-text)
 
 ## Get LiveCode
