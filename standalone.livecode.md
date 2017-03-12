@@ -5,4 +5,5 @@ The `standalone.livecode` does not have any scripts or user interface objects. I
 To properly load `levure/framework/levure.livecodescript` as a behavior, two properties must be set on the `standalone.livecode` stack:
 
 1. The behavior property must be set to `stack "levureFramework"`
+
 2. The stackFiles property must be set to `levureFramework,../levure/framework/levure.livecodescript`
