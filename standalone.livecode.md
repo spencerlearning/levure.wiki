@@ -7,3 +7,12 @@ To properly load `levure/framework/levure.livecodescript` as a behavior, two pro
 1. The behavior property must be set to `stack "levureFramework"`
 
 2. The stackFiles property must be set to `levureFramework,../levure/framework/levure.livecodescript`
+
+The property settings above assume this folder structure:
+
+* :open_file_folder: your_project_folder
+  - :open_file_folder: levure
+    - :open_file_folder: framework
+      - levure.livecodescript
+  - :open_file_folder: your_application_folder
+      - standalone.livecode
