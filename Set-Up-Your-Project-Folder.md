@@ -1,4 +1,4 @@
-Here is a quick way to set up a new Levure-based project. You will need to have git installed on your computer for these instructions to work.
+Here is a quick way to set up a new Levure-based project. You will need to have Git installed on your computer for these instructions to work.
 
 1. Create a folder for your project.
 
@@ -8,13 +8,13 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
    cd <your project folder>
    ```
 
-3. From the command line, create a git repository in your project folder.
+3. From the command line, create a Git repository in your project folder.
 
    ```
    git init
    ```
 
-4. Add the Levure repository on Github to your project folder as a git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you to easily keep it synced with the Levure master on Github.
+4. Add the Levure repository on Github to your project folder as a Git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you to easily keep it synced with the Levure master on Github.
 
    ```
    git submodule add https://github.com/trevordevore/levure.git levure
@@ -32,7 +32,7 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
      - :file_folder: levure
      - :file_folder: your_application_folder
 
-6. Add the contents of your project folder to the git staging area.
+6. Add the contents of your project folder to the Git staging area.
 
    ```
    git add .
