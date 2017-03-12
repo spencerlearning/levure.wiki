@@ -21,3 +21,14 @@ behaviors:
   ...
 ...
 ```
+
+## Examples
+
+```
+behaviors:
+  1:
+    filename: ./behaviors/my_unencrypted_behavior.livecodescript
+    encrypt: false
+  2:
+    folder: ./behaviors
+```
