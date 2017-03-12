@@ -18,7 +18,7 @@ You can get the Levure Framework at [https://github.com/trevordevore/levure](htt
 
 ## Install Git
 
-Although Git is not required to use Levure, it is highly recommended to take full advantage of the framework.
+Although Git is not required to use Levure, it is highly recommended because it makes it easy to keep the framework updated to the latest version.
 
 If you don't already have Git installed on your computer, follow these steps:
 
