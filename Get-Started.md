@@ -37,7 +37,7 @@ If you don't already have Git installed on your computer, follow these steps:
    git config --global user.email "YOUR EMAIL ADDRESS"
    ```
 
-## Set Up Sublime Text
+## Set Up Sublime Text (optional)
 
 One of the features of Levure is it enables you to use a general purpose text editor such as Sublime Text to create, edit, and manage your LiveCode scripts. You can learn more about using Sublime Text with Levure here:
 
