@@ -5,7 +5,7 @@ To get started with Levure, you will need copies of the LiveCode development env
 * [Get LiveCode](#get-livecode)
 * [Get Levure](#get-levure)
 * [Install Git](#install-git)
-* [Set up Sublime Text (optional)](#set-up-sublime-text)
+* [Set up Sublime Text (optional)](#set-up-sublime-text-optional)
 
 ## Get LiveCode
 
@@ -37,23 +37,14 @@ If you don't already have Git installed on your computer, follow these steps:
    git config --global user.email "YOUR EMAIL ADDRESS"
    ```
 
-## Set Up Sublime Text (optional)
+## Set up Sublime Text (optional)
 
 One of the features of Levure is it enables you to use a general purpose text editor such as Sublime Text to create, edit, and manage your LiveCode scripts. You can learn more about using Sublime Text with Levure here:
 
 * [Using Sublime Text with Levure](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
 
-## Try out the Levure sample application
+## Set up your first Levure project
 
-1. Open the `sample_app/standalone.livecode` stack in LiveCode 8+. The `framework/levureFramework.livecodescript` stack is a behavior of this stack.
-2. Switch to the browser tool and click on the `Open Application` button.
-3. The `MyApp` stack should open up and display some information in a field.
+To get started with your first Levure project, follow these instructions:
 
-The `MyApp` stack shows how to use behaviors for the stack scripts. The app also loads a library that the stack uses.
-
-## Include levure as a git project submodule (optional)
-
-If you are using git to manage your application then you can include the `levure` project as a submodule.
-```
-git submodule add https://github.com/trevordevore/levure.git levure
-```
+* [Set up your project folder](https://github.com/spencerlearning/levure/wiki/Set-Up-Your-Project-Folder)
