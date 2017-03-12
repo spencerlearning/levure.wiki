@@ -1,6 +1,6 @@
 The `behaviors` folder sits alongside the `app.yml` file in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder). It holds script-only stack files that will be opened on application startup so they are loaded in memory and available globally for use as behaviors.
 
-After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior so that it is possible to chain behaviors.
+After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior which makes it possible to chain behaviors.
 
 Behaviors can be loaded individually or in bulk. You specify which behaviors to load in app.yml. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
