@@ -2,7 +2,7 @@ The `behaviors` folder sits alongside the `app.yml` file in [your application fo
 
 After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior which makes it possible to chain behaviors.
 
-Behaviors can be loaded individually or in bulk. You specify which behaviors to load in app.yml. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
+Behaviors can be loaded individually or in bulk. You specify which behaviors to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
 ## Update behaviors section in app.yml
 
