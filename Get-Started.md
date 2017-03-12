@@ -21,7 +21,7 @@ Although Git is not required to use Levure, it is highly recommended to take ful
 
 If you don't already have Git installed on your computer, follow these steps:
 
-1. [Download and install the latest version of Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+1. [Download and install the latest version of Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
 2. On your computer, open the **Terminal** application.
 
@@ -31,7 +31,7 @@ If you don't already have Git installed on your computer, follow these steps:
    $ git config --global user.name "YOUR NAME"
    ```
 
-4. Tell Git your *email address*.
+4. Tell Git your *email address*:
 
    ```
    git config --global user.email "YOUR EMAIL ADDRESS"
