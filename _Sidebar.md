@@ -16,5 +16,6 @@ LEVURE USER GUIDE
 * [Levure Folder](https://github.com/spencerlearning/levure/wiki/Levure-Folder)
   - [framework](https://github.com/spencerlearning/levure/wiki/framework)
   - [packager](https://github.com/spencerlearning/levure/wiki/packager)
+* [Build Folder](https://github.com/spencerlearning/levure/wiki/Build-Folder)
 
 LEVURE API
