@@ -40,7 +40,7 @@ For the script-only stacks in the UI component's `behaviors` folder to load prop
 
 ## Update ui section in app.yml
 
-Whenever you add a UI component to Levure, be sure to update the `ui` section of the `app.yml` file. This enables the framework to properly load your UI component at startup.
+Whenever you add or remove UI components be sure to update the `ui` section of the `app.yml` file. This enables the framework to properly load your UI components at startup.
 
 ```
 # app.yml
