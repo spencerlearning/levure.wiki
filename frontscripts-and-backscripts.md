@@ -3,7 +3,7 @@ The `frontscripts` and `backscripts` folders sit alongside the `app.yml` file in
 * Scripts in `frontscripts` are loaded using `insert script of <stack> into front`.
 * Scripts in `backscripts` are loaded using `insert script of <stack> into back`.
 
-Frontscripts and backscripts can be loaded individually or in bulk. You specify which libraries to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
+Frontscripts and backscripts can be loaded individually or in bulk. You specify which frontscripts and backscripts to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
 ## Update frontscript and backscript sections in app.yml
 
