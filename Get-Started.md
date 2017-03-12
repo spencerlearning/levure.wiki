@@ -1,4 +1,11 @@
-To get started with Levure, you will need copies of the LiveCode development environment and the Levure framework.
+To get started with Levure, you will need copies of the LiveCode development environment and the Levure framework. It is also highly recommended that you have Git installed on your computer. Optionally, you can also set up Sublime Text as your programming text editor.
+
+## Contents
+
+* [Get LiveCode](#get-livecode)
+* [Get Levure](#get-levure)
+* [Install Git (recommended)](#install-git)
+* [Set up Sublime Text (optional)](#set-up-sublime-text)
 
 ## Get LiveCode
 
@@ -10,9 +17,9 @@ You can get the Levure Framework at [https://github.com/trevordevore/levure](htt
 
 ## Install Git
 
-Although git is not required to use Levure, it is highly recommended to take full advantage of the framework.
+Although Git is not required to use Levure, it is highly recommended to take full advantage of the framework.
 
-If you don't have git already installed on your computer, follow these steps:
+If you don't already have Git installed on your computer, follow these steps:
 
 1. [Download and install the latest version of Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
@@ -29,6 +36,12 @@ If you don't have git already installed on your computer, follow these steps:
    ```
    git config --global user.email "YOUR EMAIL ADDRESS"
    ```
+
+## Set Up Sublime Text
+
+One of the features of Levure is it enables you to use a general purpose text editor such as Sublime Text to create, edit, and manage your LiveCode scripts. You can learn more about using Sublime Text with Levure here:
+
+* [Using Sublime Text with Levure](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
 
 ## Try out the Levure sample application
 
