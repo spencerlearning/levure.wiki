@@ -29,8 +29,9 @@ Here is a quick way to set up a new Levure-based project. You will need to have 
    At this point your project folder should have this folder structure:
 
    * :open_file_folder: your_project_folder
+     - :file_folder: app
+     - :file_folder: builds
      - :file_folder: levure
-     - :file_folder: your_application_folder
 
 6. Add the contents of your project folder to the Git staging area.
 
