@@ -1,13 +1,13 @@
 Levure is an ongoing project so it is important to keep it updated for bug fixes and improvements.
 
-When you update Levure, the contents of the `levure` folder are updated or replaced.
+The Levure framework and supporting utilities are entirely contained in the `levure` folder in your project folder. The `levure` folder is a copy of the Levure project on Github. It is a good idea to keep your `levure` folder regularly updated to the latest version of the Levure master on Github.
 
    * :open_file_folder: your_project_folder
      - :file_folder: app
      - :file_folder: builds
      - :file_folder: levure
 
-How you update Levure depends on whether or not you are using Git.
+How you update your `levure` folder depends on whether or not you are using Git.
 
 ### How to update Levure without Git
 
