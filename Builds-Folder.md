@@ -5,4 +5,5 @@ You can customize the name and location of the build folder in `app.yml`. By def
 * :open_file_folder: your_project_folder
   - :file_folder: app
   - :file_folder: builds
-  - :file_folder: levure
+  - :open_file_folder: levure
+    - :file_folder: packager
