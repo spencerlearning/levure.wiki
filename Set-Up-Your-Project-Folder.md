@@ -8,7 +8,7 @@ You can set up a new project using the Levure Setup Assistant, with or without G
    go stack url "https://raw.githubusercontent.com/trevordevore/levure/master/utils/create-levure-application.livecode"
    ```
 
-   The Levure Setup Assistant will download and open on your computer.
+   The Levure Setup Assistant will download and open in LiveCode on your computer.
 
 3. In the setup assistant, if are managing your project with Git then check the _Use Git_ checkbox. If you are not using Git then leave the _Use Git_ box unchecked.
 
