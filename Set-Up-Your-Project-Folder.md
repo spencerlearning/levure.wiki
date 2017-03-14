@@ -43,7 +43,7 @@ The `levure` folder holds the Levure framework and utilities. Learn more about t
 
 * [Levure Folder](Levure-Folder)
 
-## If you checked the _Use Git_ checkbox
+## If you checked the Use Git checkbox
 
 If you checked the _Use Git_ checkbox then the setup assistant automatically performed some additional actions:
 
