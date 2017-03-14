@@ -4,6 +4,7 @@ LEVURE USER GUIDE
   - [Levure Setup Assistant](Levure-Setup-Assistant)
   - [Using Sublime Text](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
 * [Set Up Your Project Folder](https://github.com/spencerlearning/levure/wiki/Set-Up-Your-Project-Folder)
+  - [Updating Levure](Updating-Levure)
 * [Your App Folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder)
   - [standalone.livecode](https://github.com/spencerlearning/levure/wiki/standalone.livecode)
   - [app.yml](https://github.com/spencerlearning/levure/wiki/app.yml)
