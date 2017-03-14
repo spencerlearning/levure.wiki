@@ -1,6 +1,6 @@
 Levure is an ongoing project so it is important to keep it updated for bug fixes and improvements.
 
-The Levure framework and supporting utilities are entirely contained in the `levure` folder in your project folder. The `levure` folder is a copy of the Levure project on Github. It is a good idea to keep your `levure` folder regularly updated to the latest version of the [Levure master on Github](https://github.com/trevordevore/levure).
+The Levure framework and supporting utilities are entirely contained in the `levure` folder in your project folder. The `levure` folder is a copy of the Levure project on Github. It is a good idea to keep your `levure` folder current with the latest version of the [Levure master on Github](https://github.com/trevordevore/levure).
 
    * :open_file_folder: your_project_folder
      - :file_folder: app
