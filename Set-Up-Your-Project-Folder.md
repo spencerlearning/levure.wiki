@@ -1,6 +1,6 @@
 You can set up a new project using the Levure Setup Assistant, with or without Git.
 
-1. Create a folder for your project.
+1. Create a new folder for your project.
 
 2. In the LiveCode development environment, enter this command in the Message Box:
 
@@ -23,7 +23,11 @@ The setup assistant will create three folders in your project folder: `app`, `bu
 
 ### Your app folder
 
-Your `app` folder is where you develop your application. The setup assistant provides you with a application skeleton you can use as a starting point. Learn more about your `app` folder here:
+Your `app` folder is where you develop your application. The setup assistant provides you with a application skeleton you can use as a starting point.
+
+To try it out, in a new instance of LiveCode open the `standalone.livecode` stack in the `app` folder and click the button in the stack to load the sample window.
+
+Learn more about your `app` folder here:
 
 * [Your App Folder](Your-App-Folder)
 
@@ -39,43 +43,14 @@ The `levure` folder holds the Levure framework and utilities. Learn more about t
 
 * [Levure Folder](Levure-Folder)
 
-## If you used the Git option
+## If you checked the _Use Git_ checkbox
 
-4. Add the Levure repository on Github to your project folder as a Git submodule. This will create a `levure` folder in your project folder. Adding the framework as a submodule allows you to easily keep it synced with the Levure master on Github.
+If you checked the _Use Git_ checkbox then the setup assistant automatically performed some additional actions:
 
-   ```
-   git submodule add https://github.com/trevordevore/levure.git levure
-   ```
+1. A new Git repository was created in your project folder.
 
-5. Copy the sample_app folder from the `levure` folder into the root of your project folder and rename it to your application name.
+2. The `levure` folder was added as a Git submodule for easy updating.
 
-   ```
-   cp -r levure/sample_app <your_application_folder_name>
-   ```
+3. A `.gitignore` file was added to the project folder.
 
-   At this point your project folder should have this folder structure:
-
-   * :open_file_folder: your_project_folder
-     - :file_folder: app
-     - :file_folder: builds
-     - :file_folder: levure
-
-6. Add the contents of your project folder to the Git staging area.
-
-   ```
-   git add .
-   ```
-
-7. Make your initial commit.
-
-   ```
-   git commit -m "Initial commit"
-   ```
-
-8. Change `stackScripts` property of `standalone.livecode` in your application folder.
-
-   [BETTER YET: Add `levure/framework/levure.livecodescript` to `stackScripts` of `levure/sample_app/standalone.livecodescript`]
-
-[NOTE: Need to make sure the packager and utils paths work for this application folder position.]
-
-Next: [Your Application Folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder)
+Next: [Updating Levure](Updating-Levure)
