@@ -1,6 +1,6 @@
 To get started with Levure, you will need copies of the LiveCode development environment and the Levure framework.
 
-Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Also optionally, You can also set up Sublime Text as your programming text editor. Now you are ready to set up your first Levure project.
+Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Also optionally, you can set up Sublime Text as your programming text editor.
 
 ## Contents
 
