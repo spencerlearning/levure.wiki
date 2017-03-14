@@ -20,9 +20,7 @@ You can get the Levure Framework at [https://github.com/trevordevore/levure](htt
 
 ## Install Git (optional)
 
-Git is not required to use Levure, however Levure is designed to work well with Git and Github.
-
-If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+Git is not required to use Levure, however Levure work wells with Git and Github. If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
 ## Set up Sublime Text (optional)
 
