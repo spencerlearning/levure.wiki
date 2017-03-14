@@ -9,7 +9,7 @@ The Levure framework and utilities are entirely contained in the `levure` folder
 
 How you update your `levure` folder depends on whether or not you are using Git.
 
-### How to update Levure without Git
+## How to update Levure without Git
 
 If you are updating without Git, the easiest way is to download a copy of the latest Levure master from Github and replace the entire `levure` folder in your project folder.
 
@@ -27,8 +27,13 @@ If you are updating without Git, the easiest way is to download a copy of the la
 
 7. Rename the `levure-master` folder to `levure`.
 
-### How to update Levure with Git
+## How to update Levure with Git
+
+If you are using Git to update your `levure` folder, you can easily it update it as a submodule. If you originally created your project using the Levure setup assistant with the Git option checked, then your `levure` folder is already set up as submodule.
+
+To update your `levure` folder to the latest Github master, open the Terminal application on your computer and enter the following on the command line:
 
 ```
+cd <the root of your project folder>
 git submodule update --remote levure
 ```
