@@ -6,15 +6,15 @@ Your `app` folder structure will look similar to this:
 
 * :open_file_folder: your_project_folder
   - :open_file_folder: app
-    - [standalone.livecode](standalone.livecode)
     - [app.yml](app.yml)
     - [app.livecodescript](app.livecodescript)
-    - :file_folder: [ui](ui)
-    - :file_folder: [libraries](libraries)
-    - :file_folder: [behaviors](behaviors)
-    - :file_folder: [helpers](helpers)
-    - :file_folder: [frontscripts](frontscripts-and-backscripts)
+    - [standalone.livecode](standalone.livecode)
     - :file_folder: [backscripts](frontscripts-and-backscripts)
+    - :file_folder: [behaviors](behaviors)
     - :file_folder: [extensions](extensions)
+    - :file_folder: [frontscripts](frontscripts-and-backscripts)
+    - :file_folder: [helpers](helpers)
+    - :file_folder: [libraries](libraries)
+    - :file_folder: [ui](ui)
   - :file_folder: builds
   - :file_folder: levure
