@@ -2,7 +2,7 @@ You can set up a new project using the Levure Setup Assistant, with or without G
 
 1. Create a folder for your project.
 
-2. In the LiveCode development environment, enter this command into the Message Box:
+2. In the LiveCode development environment, enter this command in the Message Box:
 
    ```
    go stack url "https://raw.githubusercontent.com/trevordevore/levure/master/utils/create-levure-application.livecode"
