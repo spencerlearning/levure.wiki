@@ -43,4 +43,4 @@ Then update the `levure` submodule:
 git submodule update --remote levure
 ```
 
-Now the `levure` folder in your project folder is synchronized with the Levure master on Github.
+Now the `levure` folder in your project is synchronized with the Levure master on Github.
