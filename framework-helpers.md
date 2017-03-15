@@ -17,12 +17,12 @@ Any helper included with the framework automatically has its `preload` flag set 
 ## Included framework helpers
 
 * [files_and_urls](#files_and_urls)
-* [broadcaster](#helpersbroadcaster)
-* [translate](#helperstranslate)
-* [logger](#helperslogger)
-* [preferences](#helperspreferences)
-* [undo_manager](#helpersundo_manager)
-* [window_manager](#helperswindow_manager)
+* [broadcaster](#broadcaster)
+* [translate](#translate)
+* [logger](#logger)
+* [preferences](#preferences)
+* [undo_manager](#undo_manager)
+* [window_manager](#window_manager)
 
 ## files_and_urls
 
@@ -32,26 +32,26 @@ The `levure/framework/helpers/files_and_urls` helper helps with files associated
 
 `ProcessURL` message sent to `app` stack. Check `appGetURLsToProcessOnOpen()` when app opens for urls passed on the command line.
 
-### ./helpers/broadcaster
+## broadcaster
 
 API for broadcasting and listening for messages.
 
-### ./helpers/translate
+## translate
 
 API for providing translated versions of strings in your app. When you call translateSetLocale the library looks for a `./locales/[LANG_CODE].yml` file alongside your `app.yml` file.
 
-### ./helpers/logger
+## logger
 
 API for setting up a log file. Has option to log internet traffic. Turning it on will intercept the ulLogit message that libURL uses and log those messages to your log file.
 
-### ./helpers/preferences
+## preferences
 
 API for managing your application preferences. On OS X and external is used so that you can set preferences using the OS X APIs. On Windows and Linux preferences are stored in a file containing data serialized using arrayEncode.
 
-### ./helpers/undo_manager
+## undo_manager
 
 Manage undo in your application.
 
-### ./helpers/window_manager
+## window_manager
 
 Manages windows in your application. Set a flag on a stack and it's position will be stored across sessions. Also keeps stacks on screen when the desktopChanged message is received.
