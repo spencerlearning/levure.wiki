@@ -16,7 +16,7 @@ Any helper included with the framework automatically has its `preload` flag set 
 
 ## Included framework helpers
 
-* [files_and_url](#helpersfiles_and_urls)
+* [files_and_urls](#files_and_urls)
 * [broadcaster](#helpersbroadcaster)
 * [translate](#helperstranslate)
 * [logger](#helperslogger)
@@ -24,9 +24,9 @@ Any helper included with the framework automatically has its `preload` flag set 
 * [undo_manager](#helpersundo_manager)
 * [window_manager](#helperswindow_manager)
 
-## ./helpers/files_and_urls
+## files_and_urls
 
-Helps with files associated with your application, managing a recent files list, as well as when the OS asks your application to process a url. Also includes functions for generating file dialog type filter strings.
+The `levure/framework/helpers/files_and_urls` helper helps with files associated with your application, managing a recent files list, as well as when the OS asks your application to process a url. Also includes functions for generating file dialog type filter strings.
 
 `ProcessFiles` message sent to `app` stack. Check `appGetFilesToProcessOnOpen` when app opens for files passed on command line.
 
