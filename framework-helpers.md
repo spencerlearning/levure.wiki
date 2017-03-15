@@ -7,13 +7,13 @@ The framework ships with a number of helpers in the `levure/framework/helpers` f
     - :open_file_folder: framework
       - levure.livecodescript
       - :open_file_folder: helpers
-        - :file_folder: files_and_urls
-        - :file_folder: broadcaster
-        - :file_folder: translate
-        - :file_folder: logger
-        - :file_folder: preferences
-        - :file_folder: undo_manager
-        - :file_folder: window_manager
+        - :file_folder: [broadcaster](#broadcaster)
+        - :file_folder: [files_and_urls](#files_and_urls)
+        - :file_folder: [logger](#logger)
+        - :file_folder: [preferences](#preferences)
+        - :file_folder: [translate](#translate)
+        - :file_folder: [undo_manager](#undo_manager)
+        - :file_folder: [window_manager](#window_manager)
 
 ## How to load a framework helper
 
@@ -29,15 +29,9 @@ helpers:
 
 Any helper included with the framework automatically has its `preload` flag set to true. That means the helper will be loaded before the `PreloadApplication` message is sent.
 
-## Included framework helpers
+## broadcaster
 
-* [files_and_urls](#files_and_urls)
-* [broadcaster](#broadcaster)
-* [translate](#translate)
-* [logger](#logger)
-* [preferences](#preferences)
-* [undo_manager](#undo_manager)
-* [window_manager](#window_manager)
+The `levure/framework/helpers/broadcaster` helper provides an API for broadcasting and listening for messages.
 
 ## files_and_urls
 
@@ -47,14 +41,6 @@ The `levure/framework/helpers/files_and_urls` helper helps with files associated
 
 `ProcessURL` message sent to `app` stack. Check `appGetURLsToProcessOnOpen()` when app opens for urls passed on the command line.
 
-## broadcaster
-
-The `levure/framework/helpers/broadcaster` helper provides an API for broadcasting and listening for messages.
-
-## translate
-
-The `levure/framework/helpers/translate` helper provides an API for providing translated versions of strings in your app. When you call translateSetLocale the library looks for a `./locales/[LANG_CODE].yml` file alongside your `app.yml` file.
-
 ## logger
 
 The `levure/framework/helpers/logger` helper provides an API for setting up a log file. Has option to log internet traffic. Turning it on will intercept the ulLogit message that libURL uses and log those messages to your log file.
@@ -62,6 +48,10 @@ The `levure/framework/helpers/logger` helper provides an API for setting up a lo
 ## preferences
 
 The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. On OS X and external is used so that you can set preferences using the OS X APIs. On Windows and Linux preferences are stored in a file containing data serialized using arrayEncode.
+
+## translate
+
+The `levure/framework/helpers/translate` helper provides an API for providing translated versions of strings in your app. When you call translateSetLocale the library looks for a `./locales/[LANG_CODE].yml` file alongside your `app.yml` file.
 
 ## undo_manager
 
