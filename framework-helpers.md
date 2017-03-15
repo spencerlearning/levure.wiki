@@ -3,7 +3,7 @@ The framework ships with a number of helpers in the `levure/framework/helpers` f
 ## Contents
 
 * [How to load a framework helper](#how-to-load-a-framework-helper)
-* [files_and_url helper](#files-and-url-helper)
+* [files_and_url helper](#helpersfiles-and-url)
 
 ## How to load a framework helper
 
