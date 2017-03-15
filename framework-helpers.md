@@ -1,5 +1,20 @@
 The framework ships with a number of helpers in the `levure/framework/helpers` folder that you can use in your application.
 
+* :open_file_folder: your_project_folder
+  - :file_folder: app
+  - :file_folder: builds
+  - :open_file_folder: levure
+    - :open_file_folder: framework
+      - levure.livecodescript
+      - :open_file_folder: helpers
+        - :file_folder: files_and_urls
+        - :file_folder: broadcaster
+        - :file_folder: translate
+        - :file_folder: logger
+        - :file_folder: preferences
+        - :file_folder: undo_manager
+        - :file_folder: window_manager
+
 ## How to load a framework helper
 
 To load a framework helper use the {{FRAMEWORK}} variable in `app.yml`.
