@@ -1,10 +1,5 @@
 The framework ships with a number of helpers in the `levure/framework/helpers` folder that you can use in your application.
 
-## Contents
-
-* [How to load a framework helper](#how-to-load-a-framework-helper)
-* [files_and_url helper](#helpersfiles_and_urls)
-
 ## How to load a framework helper
 
 To load a framework helper use the {{FRAMEWORK}} variable in `app.yml`.
@@ -18,6 +13,17 @@ helpers:
 ```
 
 Any helper included with the framework automatically has its `preload` flag set to true. That means the helper will be loaded before the `PreloadApplication` message is sent.
+
+## Included framework helpers
+
+* [files_and_url](#helpersfiles_and_urls)
+* [broadcaster](#helpersbroadcaster)
+* [translate](#helperstranslate)
+* [logger](#helpersfiles_and_urls)
+* [preferences](#helpersfiles_and_urls)
+* [undo_manager](#helpersfiles_and_urls)
+* [window_manager](#helpersfiles_and_urls)
+
 
 ## ./helpers/files_and_urls
 
