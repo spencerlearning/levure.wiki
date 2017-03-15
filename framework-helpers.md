@@ -1,4 +1,13 @@
-The framework ships with a number of helpers in the `levure/framework/helpers` folder that you can use in your application. To load a framework helper use the {{FRAMEWORK}} variable in `app.yml`.
+The framework ships with a number of helpers in the `levure/framework/helpers` folder that you can use in your application.
+
+## Contents
+
+* [How to load a framework helper](#how-to-load-a-framework-helper)
+* [files_and_url helper](#files-and-url-helper)
+
+## How to load a framework helper
+
+To load a framework helper use the {{FRAMEWORK}} variable in `app.yml`.
 
 For example, this entry in `app.yml` will load the `preferences` framework helper:
 
@@ -10,7 +19,7 @@ helpers:
 
 Any helper included with the framework automatically has its `preload` flag set to true. That means the helper will be loaded before the `PreloadApplication` message is sent.
 
-### ./helpers/files_and_urls
+## ./helpers/files_and_urls
 
 Helps with files associated with your application, managing a recent files list, as well as when the OS asks your application to process a url. Also includes functions for generating file dialog type filter strings.
 
