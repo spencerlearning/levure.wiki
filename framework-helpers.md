@@ -34,24 +34,24 @@ The `levure/framework/helpers/files_and_urls` helper helps with files associated
 
 ## broadcaster
 
-API for broadcasting and listening for messages.
+The `levure/framework/helpers/broadcaster` helper provides an API for broadcasting and listening for messages.
 
 ## translate
 
-API for providing translated versions of strings in your app. When you call translateSetLocale the library looks for a `./locales/[LANG_CODE].yml` file alongside your `app.yml` file.
+The `levure/framework/helpers/translate` helper provides an API for providing translated versions of strings in your app. When you call translateSetLocale the library looks for a `./locales/[LANG_CODE].yml` file alongside your `app.yml` file.
 
 ## logger
 
-API for setting up a log file. Has option to log internet traffic. Turning it on will intercept the ulLogit message that libURL uses and log those messages to your log file.
+The `levure/framework/helpers/logger` helper provides an API for setting up a log file. Has option to log internet traffic. Turning it on will intercept the ulLogit message that libURL uses and log those messages to your log file.
 
 ## preferences
 
-API for managing your application preferences. On OS X and external is used so that you can set preferences using the OS X APIs. On Windows and Linux preferences are stored in a file containing data serialized using arrayEncode.
+The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. On OS X and external is used so that you can set preferences using the OS X APIs. On Windows and Linux preferences are stored in a file containing data serialized using arrayEncode.
 
 ## undo_manager
 
-Manage undo in your application.
+The `levure/framework/helpers/undo_manager` helper manages undo in your application.
 
 ## window_manager
 
-Manages windows in your application. Set a flag on a stack and it's position will be stored across sessions. Also keeps stacks on screen when the desktopChanged message is received.
+The `levure/framework/helpers/window_manager` helper manages windows in your application. Set a flag on a stack and it's position will be stored across sessions. Also keeps stacks on screen when the desktopChanged message is received.
