@@ -19,10 +19,10 @@ Any helper included with the framework automatically has its `preload` flag set 
 * [files_and_url](#helpersfiles_and_urls)
 * [broadcaster](#helpersbroadcaster)
 * [translate](#helperstranslate)
-* [logger](#helpersfiles_and_urls)
-* [preferences](#helpersfiles_and_urls)
-* [undo_manager](#helpersfiles_and_urls)
-* [window_manager](#helpersfiles_and_urls)
+* [logger](#helperslogger)
+* [preferences](#helperspreferences)
+* [undo_manager](#helpersundo_manager)
+* [window_manager](#helperswindow_manager)
 
 
 ## ./helpers/files_and_urls
