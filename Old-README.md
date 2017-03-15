@@ -1,6 +1,3 @@
-levure
-=====================
-
 # Levure Application Framework
 
 Levure is an application development framework for LiveCode. The primary goals of Levure are the following:
