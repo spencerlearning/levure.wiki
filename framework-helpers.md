@@ -24,7 +24,6 @@ Any helper included with the framework automatically has its `preload` flag set 
 * [undo_manager](#helpersundo_manager)
 * [window_manager](#helperswindow_manager)
 
-
 ## ./helpers/files_and_urls
 
 Helps with files associated with your application, managing a recent files list, as well as when the OS asks your application to process a url. Also includes functions for generating file dialog type filter strings.
