@@ -2,7 +2,7 @@ You can configure extensions used by the application in `app.yml`. There are sev
 
 1. Third party add-on libraries such as SQLYoga or Animation Engine. These are libraries or applications written in LiveCode that add functionality to your application. Commercial extensions can be purchased from the [LiveCode Extensions Store](https://livecode.com/products/extensions).
 
-   * [Learn more about using commercial extensions](Commercial-extensions]
+   * [Learn more about using add-on libraries](Commercial-extensions]
 
 When configuring an extension you can point to both the filename and the source file for the extension. If you provide the source file then the framework can compile all of your extensions for you and place them in the specified location.
 
