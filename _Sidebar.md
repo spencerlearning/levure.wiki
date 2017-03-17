@@ -20,7 +20,7 @@ LEVURE USER GUIDE
 * [Levure Folder](https://github.com/spencerlearning/levure/wiki/Levure-Folder)
   - [framework](https://github.com/spencerlearning/levure/wiki/framework)
     - [levure.livecodescript](levure.livecodescript)
-    - [framework helpers](frame-work-helpers)
+    - [framework helpers](framework-helpers)
   - [packager](https://github.com/spencerlearning/levure/wiki/packager)
 * [Builds Folder](Builds-Folder)
 
