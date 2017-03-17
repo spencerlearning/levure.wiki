@@ -1,6 +1,6 @@
-The `levure/framework/levure.livecodescript` file contains the `levureFramework` script-only stack. When your application starts up, the `levure.livecodescript` file is automatically opened and the `levureFramework` script is attached to your standalone stack as a behavior. The `levureFramework` script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
+The `levure/framework/levure.livecodescript` script-only stack file provides the primary framework functionality. When your application starts up, the `levure.livecodescript` file is automatically opened and the `levureFramework` script it contains is attached to your standalone stack as a behavior. The `levureFramework` script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
 
-which has the `levure*` library handlers and provides the primary framework functionality.
+
 
 ## levureFramework
 
