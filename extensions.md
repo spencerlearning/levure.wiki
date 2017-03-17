@@ -1,6 +1,6 @@
 You can configure extensions used by the application in `app.yml`. There are several types of extensions you can add:
 
-1. Commercial extensions from the LiveCode store. These are third party add-on applications you can purchase from the [LiveCode Extensions Store](https://livecode.com/products/extensions).
+1. Third party add-on applications such as SQLYoga or Animation Engine. These are applications written in LiveCode that add functionality. Commercial extensions can be purchased from the [LiveCode Extensions Store](https://livecode.com/products/extensions).
 
    * [Learn more about using commercial extensions](Commercial-extensions]
 
