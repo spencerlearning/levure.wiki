@@ -15,9 +15,3 @@ You should not modify any code in the `levure/framework/levure.livecodescript` s
 * [Learn about levure.livecodescript](levure.livecodescript)
 * [Learn about framework helpers](framework-helpers)
 * [Learn about updating Levure](Updating-Levure)
-
-## Framework helpers
-
-The `levure/framework` folder also contains a `helpers` folder which adds additional functionality to the framework.
-
-* [Learn more about framework helpers](framework-helpers)
