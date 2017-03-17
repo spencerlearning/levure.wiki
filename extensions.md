@@ -1,4 +1,10 @@
-You can configure extensions used by the application in `app.yml`. When configuring an extension you can point to both the filename and the source file for the extension. If you provide the source file then the framework can compile all of your extensions for you and place them in the specified location.
+You can configure extensions used by the application in `app.yml`. There are several types of extensions you can add:
+
+1. Commercial extensions from the LiveCode store. These are add-on applications you can purchase from the [LiveCode Extensions Store](https://livecode.com/products/extensions).
+
+   * [Learn more about using commercial extensions](Commercial-extensions]
+
+When configuring an extension you can point to both the filename and the source file for the extension. If you provide the source file then the framework can compile all of your extensions for you and place them in the specified location.
 
 In the following example the `filename` points to the actual extension module. The `source` points to the source file used to create the module. If you call `levureBuildExtensions` then the `animated_progress_dots.lcm` file will be recreated using the source file.
 
