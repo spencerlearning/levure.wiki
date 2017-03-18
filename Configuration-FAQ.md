@@ -4,7 +4,9 @@ Here are answers to some frequent application configuration questions.
 
 ## How do I password protect my application stacks?
 
-LiveCode allows you to set the password property of a stack in order to encrypt the scripts. While this is a useful feature it can be troublesome to password protect your stacks during development. Levure allows you to develop your application using unencrypted stacks and gives you the option of encrypting some or all of your stacks when you build a distribution with the packager.
+LiveCode allows you to set the password property of a stack in order to encrypt the scripts. While this is a useful feature it can be troublesome to password protect your stacks during development.
+
+Levure allows you to develop your application using unencrypted stacks and gives you the option of encrypting some or all of your stacks when you build a distribution with the packager.
 
 To encrypt stacks in your distribution builds, do the following:
 
