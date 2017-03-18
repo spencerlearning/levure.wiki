@@ -1,5 +1,4 @@
 LEVURE USER GUIDE
-* [Configuration FAQ](Configuration-FAQ)
 * [Home](https://github.com/spencerlearning/levure/wiki)
 * [Get Started](https://github.com/spencerlearning/levure/wiki/Get-Started)
   - [Using Sublime Text](https://github.com/spencerlearning/levure/wiki/Using-Sublime-Text-with-Levure)
