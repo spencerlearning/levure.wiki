@@ -1,5 +1,3 @@
-* [Old README](Old-README)
-
 LEVURE USER GUIDE
 * [Configuration FAQ](Configuration-FAQ)
 * [Home](https://github.com/spencerlearning/levure/wiki)
