@@ -1,4 +1,4 @@
-The `app.yml` file is a YAML file that describes the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder).
+The `app.yml` file is a YAML file that describes the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder).
 
 The framework uses the configuration settings in `app.yml` when loading your application into the LiveCode IDE as well as when packaging your application for distribution. In the `app.yml` file you can load UI stacks, libraries, helpers, backscripts, and frontscripts from any location on your computer, even the LiveCode User Extensions folder. When your application is packaged all of the necessary resources are brought together to build the final application.
 
@@ -111,3 +111,9 @@ build profiles:
   beta:
   release:
 ```
+
+# Relaunching Application
+
+In the `app.yml` file you can configure a `multiple instances` property. Set to true if you want your application to support multiple instances. If `multiple instances` is `false` and you don't want the defaultStack to come forward when the user relaunches the application then set `relaunch in background` to true.
+
+When the `relaunch` message is processed by the levure standalone, a `RelaunchApplication` message will be dispatched to the `app` stack. If your application requires any special logic for bringing windows forward then it should be handled here. If any command line parameters are passed to `relaunch` then the `ProcessCommandLineParameters` message will be dispatched to the `app` stack as well.
