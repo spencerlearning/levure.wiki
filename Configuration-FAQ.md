@@ -37,9 +37,9 @@ In general, to add a stack to a Levure application, put the stack file in the ap
 
 For user interface (UI) binary stacks, libraries, behaviors, frontscripts and backscripts, place the stack file in the corresponding subfolder in your `app` folder and if necessary edit the corresponding section in `app.yml`.
 
-You can learn more here:
+You can learn more about adding these types of stacks here:
 
 * [ui](ui)
 * [libraries](libraries)
 * [behaviors](behaviors)
-* [frontscripts and backscripts](frontscripts-and-backscripts]
+* [frontscripts and backscripts](frontscripts-and-backscripts)
