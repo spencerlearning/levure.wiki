@@ -43,3 +43,7 @@ You can learn more about adding these types of stacks here:
 * [libraries](libraries)
 * [behaviors](behaviors)
 * [frontscripts and backscripts](frontscripts-and-backscripts)
+
+To add a stack that doesn't fit into the above categories, or a stack that needs to be bundled with non-stack files for its operation, use the `app/helpers` folder and the `helpers` section in `app.yml`.
+
+* [helpers](helpers)
