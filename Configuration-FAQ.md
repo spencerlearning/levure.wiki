@@ -26,6 +26,6 @@ To encrypt stacks in your distribution builds, do the following:
       filename: my_unencrypted_library_file
       encrypt: false
     2:
-      folder: my_folder_of_unencrypted_libraries
+      folder: my_folder_of_unencrypted_library_files
       encrypt: false
    ```
