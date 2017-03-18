@@ -14,7 +14,6 @@ LEVURE USER GUIDE
   - [frontscripts and backscripts](https://github.com/spencerlearning/levure/wiki/frontscripts-and-backscripts)
   - [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - [extensions](https://github.com/spencerlearning/levure/wiki/extensions)
-    - [Add-on libraries](add-on-libraries)
   - [resources](https://github.com/spencerlearning/levure/wiki/resources)
 * [Levure Folder](https://github.com/spencerlearning/levure/wiki/Levure-Folder)
   - [framework](https://github.com/spencerlearning/levure/wiki/framework)
