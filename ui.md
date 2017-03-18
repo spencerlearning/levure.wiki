@@ -1,4 +1,4 @@
-The `ui` folder sits alongside the `app.yml` file in [your application folder](https://github.com/spencerlearning/levure/wiki/Your-Application-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behavior scripts.
+The `ui` folder sits alongside the `app.yml` file in [your app folder](Your-App-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behavior scripts.
 
 ## Contents
 * [What is a UI component?](#what-is-a-ui-component)
@@ -15,18 +15,19 @@ The binary stack in a UI component typically contains few or no scripts. Instead
 
 ## Set up a UI component
 
-Let's set up a hypothetical UI component named `application_ui` which provides the user interface for an application. In the ui folder it might look something like this:
+Let's set up a hypothetical UI component named `app_ui` which provides the user interface for an application. In the ui folder it might look something like this:
 
-* :open_file_folder: ui
-  - :open_file_folder: application_ui
-    - application_ui_binary_stack.livecode
-    - :open_file_folder: behaviors
-      - application_ui_stack_behavior.livecodescript
-      - application_ui_card_behavior.livecodescript
-      - application_ui_group_behavior.livecodescript
-      - application_ui_button_behavior.livecodescript
+* :open_file_folder: app
+  * :open_file_folder: ui
+    - :open_file_folder: app_ui
+      - app_ui_binary_stack.livecode
+      - :open_file_folder: behaviors
+        - app_ui_stack_behavior.livecodescript
+        - app_ui_card_behavior.livecodescript
+        - app_ui_group_behavior.livecodescript
+        - app_ui_button_behavior.livecodescript
 
-We see that the UI component is a folder named `application_ui`. In that folder is a binary stack named `application_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder which contains all the scripts.
+We see that the UI component is a folder named `app_ui`. In that folder is a binary stack named `app_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder which contains all the scripts.
 
 When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their corresponding objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
 
