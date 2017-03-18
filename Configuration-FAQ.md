@@ -14,9 +14,9 @@ To encrypt stacks in your distribution builds, do the following:
    encrypt stacks: true
    ```
 
-2. Create an .env file alongside the app.yml file with PASSWORD=YOUR_PASSWORD_HERE in it.
+2. Create an `.env` file alongside the app.yml file with `PASSWORD=YOUR_PASSWORD_HERE` in it.
 
-   If you are using Git, don't commit the .env file to your version control repository.
+   If you are using Git, don't commit the `.env` file to your version control repository.
 
 3. If you want to leave some stacks unencrypted, you can override the `encrypt stacks` setting for specific stacks. Here are some examples in `app.yml`:
 
