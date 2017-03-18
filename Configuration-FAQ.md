@@ -1,6 +1,7 @@
 Here are answers to some frequent application configuration questions.
 
 * [How do I password protect my application stacks?](#how-do-i-password-protect-my-application-stacks)
+* [How do I add stacks to my application?](#how-do-i-add-stacks-to-my-application)
 
 ## How do I password protect my application stacks?
 
@@ -29,3 +30,5 @@ To encrypt stacks in your distribution builds, do the following:
       folder: my_folder_of_unencrypted_library_files
       encrypt: false
    ```
+
+## How do I add stacks to my application?
