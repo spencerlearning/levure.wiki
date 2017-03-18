@@ -15,6 +15,7 @@ LEVURE USER GUIDE
   - [helpers](https://github.com/spencerlearning/levure/wiki/helpers)
   - [extensions](https://github.com/spencerlearning/levure/wiki/extensions)
     - [Add-on libraries](add-on-libraries)
+  - [resources](https://github.com/spencerlearning/levure/wiki/resources)
 * [Levure Folder](https://github.com/spencerlearning/levure/wiki/Levure-Folder)
   - [framework](https://github.com/spencerlearning/levure/wiki/framework)
     - [levure.livecodescript](levure.livecodescript)
