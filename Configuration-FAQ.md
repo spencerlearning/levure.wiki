@@ -18,7 +18,7 @@ To encrypt stacks in your distribution builds, do the following:
 
    If you are using Git, don't commit the `.env` file to your version control repository.
 
-3. If you want to leave some stacks unencrypted, you can override the `encrypt stacks` setting for specific stacks. Here are some examples in `app.yml`:
+3. If you want to leave some stacks unencrypted in your builds, you can override the `encrypt stacks` setting for specific stacks. Here are some examples in `app.yml`:
 
    ```
    libraries:
