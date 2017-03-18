@@ -32,3 +32,14 @@ To encrypt stacks in your distribution builds, do the following:
    ```
 
 ## How do I add stacks to my application?
+
+In general, to add a stack to a Levure application, put the stack file in the appropriate subfolder in your `app` folder and make sure there is a corresponding entry in `app.yml`.
+
+For user interface (UI) binary stacks, libraries, behaviors, frontscripts and backscripts, place the stack file in the corresponding subfolder in your `app` folder and if necessary edit the corresponding section in `app.yml`.
+
+You can learn more here:
+
+* [ui](ui)
+* [libraries](libraries)
+* [behaviors](behaviors)
+* [frontscripts and backscripts](frontscripts-and-backscripts]
