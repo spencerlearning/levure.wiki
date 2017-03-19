@@ -1,5 +1,5 @@
 
-* function levureAppFolder
+* function [levureAppFolder](API-levureAppFolder)
 * function levureAppGet pProp
 * function levureAppGetConfig
 * function levureAppGetENV
