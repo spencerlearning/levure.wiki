@@ -8,7 +8,7 @@ __Returns:__ ???
 
 | Name         | Description  |
 | ------------ | ------------ |
-| pProp        | ???          |
+| `pProp`      | ???          |
 
 ### Description
 
