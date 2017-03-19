@@ -6,7 +6,8 @@ __Returns:__ ???
 
 ### Parameters
 
-| pProp | ??? |
+|----------|----------|
+| pProp    | ???      |
 
 ### Description
 
