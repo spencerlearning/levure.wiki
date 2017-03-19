@@ -1,16 +1,10 @@
 ```
-function levureAppGet pProp
+function levureAppGetConfig
 ```
 
 ### Returns
 
 ???
-
-### Parameters
-
-| Name         | Description  |
-| ------------ | ------------ |
-| `pProp`      | ???          |
 
 ### Description
 
