@@ -1,30 +1,30 @@
 
-function levureAppFolder
-function levureAppGet pProp
-function levureAppGetConfig
-function levureAppGetENV
-function levureApplicationDataFolder pUserOrShared
-function levureApplicationState
-command levureAppSet pProp, pValue
-function levureAppStackFilename
-function levureAppStackName
-command levureBuildExtensions
-function levureBuildFolder
-function levureBuildProfile
-command levureBuildStandalonesForTesting
-function levureExternalsLoadedInMemory
-command levurefinishLoadingApplication
-function levureFrameworkFolder
-command levureInitializeAndRunApplication
-command levureInitializeFramework pRootFolder
-command levureLoadAppConfig
-command levureLoadExternalEditorServer
-command levurePackageApplication pBuildProfile
-function levureRelativeAppFolderPath
-command levureRunApplication
-command levureShutdownApplication
-function levureStandaloneFilename
-function levureStandaloneFolder
-function levureStandaloneStack
-command levureUnloadApplication
-function levureVersion
+* function levureAppFolder
+* function levureAppGet pProp
+* function levureAppGetConfig
+* function levureAppGetENV
+* function levureApplicationDataFolder pUserOrShared
+* function levureApplicationState
+* command levureAppSet pProp, pValue
+* function levureAppStackFilename
+* function levureAppStackName
+* command levureBuildExtensions
+* function levureBuildFolder
+* function levureBuildProfile
+* command levureBuildStandalonesForTesting
+* function levureExternalsLoadedInMemory
+* command levurefinishLoadingApplication
+* function levureFrameworkFolder
+* command levureInitializeAndRunApplication
+* command levureInitializeFramework pRootFolder
+* command levureLoadAppConfig
+* command levureLoadExternalEditorServer
+* command levurePackageApplication pBuildProfile
+* function levureRelativeAppFolderPath
+* command levureRunApplication
+* command levureShutdownApplication
+* function levureStandaloneFilename
+* function levureStandaloneFolder
+* function levureStandaloneStack
+* command levureUnloadApplication
+* function levureVersion
