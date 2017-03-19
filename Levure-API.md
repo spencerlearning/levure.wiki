@@ -3,7 +3,7 @@
 * [levureAppGet](API-‐-levureAppGet)
 * [levureAppGetConfig](API-‐-levureAppGetConfig)
 * [levureAppGetENV](API-‐-levureAppGetENV)
-* function levureApplicationDataFolder pUserOrShared
+* [levureApplicationDataFolder](API-‐-levureApplicationDataFolder)
 * function levureApplicationState
 * command levureAppSet pProp, pValue
 * function levureAppStackFilename
