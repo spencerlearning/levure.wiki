@@ -1,11 +1,11 @@
 
-* [levureAppFolder](API-‐-levureAppFolder)
-* [levureAppGet](API-‐-levureAppGet)
-* [levureAppGetConfig](API-‐-levureAppGetConfig)
-* [levureAppGetENV](API-‐-levureAppGetENV)
-* [levureApplicationDataFolder](API-‐-levureApplicationDataFolder)
-* [levureApplicationState](API-‐-levureApplicationState)
-* [levureAppSet](API-‐-levureAppSet)
+* function levureAppFolder
+* function levureAppGet pProp
+* function levureAppGetConfig
+* function levureAppGetENV
+* function levureApplicationDataFolder pUserOrShared
+* function levureApplicationState
+* command levureAppSet pProp, pValue
 * function levureAppStackFilename
 * function levureAppStackName
 * command levureBuildExtensions
