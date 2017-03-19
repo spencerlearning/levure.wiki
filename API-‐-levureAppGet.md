@@ -2,7 +2,9 @@
 function levureAppGet pProp
 ```
 
-__Returns:__ ???
+### Returns
+
+???
 
 ### Parameters
 
