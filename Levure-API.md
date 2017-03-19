@@ -1,6 +1,6 @@
 
 * [levureAppFolder](API-‐-levureAppFolder)
-* function levureAppGet pProp
+* [levureAppGet](API-‐-levureAppGet)
 * function levureAppGetConfig
 * function levureAppGetENV
 * function levureApplicationDataFolder pUserOrShared
