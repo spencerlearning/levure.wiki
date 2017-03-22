@@ -1,5 +1,3 @@
-# Run Starter App
-
 Run the starter application in your project folder to load Levure and learn the basics.
 
 To run the starter app,
