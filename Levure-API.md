@@ -1,3 +1,5 @@
+# API
+
 - [errorDialog](#errorDialog)
 - [levureAppFolder](#levureAppFolder)
 - [levureAppGet](#levureAppGet)
@@ -36,7 +38,7 @@
 >
 - [packagerDidFinishPackagingApplication](#packagerDidFinishPackagingApplication)
 - [yamlFileToArray](#yamlFileToArray)
-
+<br>
 
 ## <a name="errorDialog"></a>errorDialog
 
