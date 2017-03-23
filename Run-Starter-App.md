@@ -41,7 +41,7 @@ The sole purpose of `LevureStandalone` is to load `LevureFramework` as a behavio
 
 The `LevureFramework` script-only stack contains the primary framework functionality. When your app is started by running the standalone, `LevureFramework` is opened as a behavior of `LevureStandalone` and then put into the message path as a global library with `start using`. You interact with `LevureFramework` handlers and functions using the [Levure API](Levure-API).
 
-When `LevureFramework` is first loaded it manages the startup of your application by performing this series of actions:
+When `LevureFramework` is first loaded it manages the startup of your application by performing a series of actions:
 
 1. Load the contents of the `app.yml` file into an array so all its configuration information is accessible by the framework.
 
