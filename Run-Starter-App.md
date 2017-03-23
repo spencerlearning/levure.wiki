@@ -97,4 +97,6 @@ In `app.yml` you specify your application UI stacks, libraries, helpers, backscr
 
 * [Learn about app.yml](app.yml)
 
-* Next: [Your App Folder](Your-App-Folder)
+<br>
+
+__NEXT:__ [Run Starter App](Run-Starter-App)
