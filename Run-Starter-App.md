@@ -82,3 +82,9 @@ The `InitializeApplication` handler in the `app` stack is where you perform init
 The `OpenApplication` handler in the `app` stack is where you open your main UI stack. Startup and initialization is finished.
 
 * [Learn about the app stack](app.livecodescript)
+
+### PreShutdownApplication
+
+`LevureFramework` sends the `app` stack the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in the `app` stack is where you perform any cleanup operations before shutdown.
+
+* [Learn about the app stack](app.livecodescript)
