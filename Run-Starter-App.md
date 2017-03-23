@@ -47,7 +47,7 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 2. Load `app.livecodescript` which has the stack name `app` in memory.
 
-3. Load any externals that are specified in `app.yml`.
+3. Load any externals specified in `app.yml`.
 
 4. Load any helpers whose `preload` property is true. Any helper that ships with the framework is preloaded.
 
