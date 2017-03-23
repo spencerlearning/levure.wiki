@@ -10,6 +10,12 @@ Open your LiveCode Project Browser (Tools > Project Browser) and view the open s
 * `LevureSampleWindow`
 * `LevureStandalone`
 
+The two Sample Window stacks will be replaced by your stacks when you develop your application, so let's ignore them. The three remaining stacks are the core of the Levure framework:
+
+* `app`
+* `LevureFramework`
+* `LevureStandalone`
+
 The Levure framework is a system of three Livecode stacks and one YAML file. Each stack has a filename that you see in your project folder and a stack name that is used when the stack is open in your application.
 
 | Filename | Stack Name |
