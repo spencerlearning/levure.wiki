@@ -80,3 +80,5 @@ The `InitializeApplication` handler in the `app` stack is where you perform init
 ### OpenApplication
 
 The `OpenApplication` handler in the `app` stack is where you open your main UI stack. Startup and initialization is finished.
+
+* [Learn about the app stack](app.livecodescript)
