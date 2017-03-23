@@ -89,7 +89,7 @@ The `OpenApplication` handler in `app` is where you open your main UI stack. Sta
 
 ## app.yml
 
-The `app.yml` file is a YAML text file where you specify all the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). To modify this file for your application, you will use the text editor of your choice (we suggest [Sublime Text](Using-Sublime-Text)).
+The `app.yml` file is a YAML text file where you specify all the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). To modify this file for your application, you will use the text editor of your choice (we suggest [Sublime Text](Using-Sublime-Text-with-Levure)).
 
 `LevureFramework` reads the settings in `app.yml` into an array when your application first starts up. `LevureFramework` then uses these settings when loading your application as well as when packaging your application for distribution.
 
