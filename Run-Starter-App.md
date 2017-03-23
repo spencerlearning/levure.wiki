@@ -35,7 +35,7 @@ The sole purpose of `LevureStandalone` is to load `LevureFramework` as a behavio
 
 **IMPORTANT:** Whenever you work with a Levure application, always start by running the standalone. Starting with the standalone ensures that all the stacks in the Levure framework system are properly activated.
 
-* [Learn about standalone.livecode](standalone.livecode)
+* [Learn about LevureStandalone](standalone.livecode)
 
 ## LevureFramework
 
