@@ -2,6 +2,8 @@ You can run the starter application in your project folder to load a minimal Lev
 
 To run the starter app, run `standalone.livecode` in the `app` folder and click the *Open Application* button. A Sample Window stack will open. Now a minimal application is running using the Levure framework .
 
+**IMPORTANT:** Whenever you work with a Levure application, always start by running the standalone. Starting with the standalone ensures that all the stacks in the Levure framework system are properly activated.
+
 Open your LiveCode Project Browser (Tools > Project Browser) and view the open stacks. The list of open stacks should look something like this:
 
 * `app`
@@ -31,9 +33,7 @@ Let's look at each part of the system:
 
 `LevureStandalone` is the stack name of the standalone you run to start your application. The standalone file can be either `standalone.livecode` in development or a standalone executable built from `standalone.livecode`.
 
-The purpose of `LevureStandalone` is to load the `LevureFramework` stack as a behavior. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
-
-**IMPORTANT:** Whenever you work with a Levure application, always start by running the standalone. Starting with the standalone ensures that all the stacks in the Levure framework system are properly activated.
+The purpose of `LevureStandalone` is to load the `LevureFramework` stack as a behavior. This is why you always need to start a Levure application with the standalone. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
 
 * [Learn about LevureStandalone](standalone.livecode)
 
