@@ -69,6 +69,10 @@ The purpose of the `app` script-only stack is to allow you to control the startu
 
 During startup, `LevureFramework` sends the `app` stack a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your startup and initialization operations.
 
+### PreloadApplication
+
+The `PreloadApplication` handler is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
+
 1. `PreloadApplication`: Perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
 
 2. `InitializeApplication`: Perform initialization operations that need to happen before your UI stack is opened. All your application stacks specified in `app.yml` except for your UI components are loaded at this point.
