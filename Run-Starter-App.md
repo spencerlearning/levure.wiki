@@ -36,3 +36,7 @@ The sole purpose of `LevureStandalone` is to load `LevureFramework` as a behavio
 **IMPORTANT:** Whenever you work with a Levure application, always start by running the standalone. Starting with the standalone ensures that all the stacks in the Levure framework system are properly activated.
 
 * [Learn about standalone.livecode](standalone.livecode)
+
+## LevureFramework
+
+The `LevureFramework` script-only stack contains the primary framework handlers and functions. When you start your app by running the standalone, `LevureFramework` is opened as a behavior of `LevureStandalone` and then put into the message path as a globally available library with `start using`. You interact with `LevureFramework` using the [Levure API](Levure-API).
