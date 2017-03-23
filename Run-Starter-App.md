@@ -49,7 +49,7 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 3. Load any externals specified in `app.yml`.
 
-4. Load any helpers whose `preload` property is true. Any helper that ships with the framework is preloaded.
+4. Load any helpers specified in `app.yml` whose `preload` property is true. Any helper that ships with the framework is preloaded.
 
 5. Create application data folders as specified in `app.yml`.
 
