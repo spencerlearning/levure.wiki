@@ -88,3 +88,9 @@ The `OpenApplication` handler in the `app` stack is where you open your main UI 
 * [Learn about the app stack](app.livecodescript)
 
 ## app.yml
+
+The `app.yml` file is a YAML text file where you specify all the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). To modify this file for your application, use the text editor of your choice.
+
+`LevureFramework` reads the settings in `app.yml` into an array when your application first starts up. `LevureFramework` then uses these settings when loading your application in the LiveCode environment as well as when packaging your application for distribution.
+
+In the `app.yml` file you can specify your application UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded. You also specify any extensions and externals to be used, even the LiveCode User Extensions folder. When your application is packaged all of the necessary resources are brought together to build the final application.
