@@ -43,7 +43,7 @@ The `LevureFramework` script-only stack has the primary framework functionality.
 
 When `LevureFramework` is first loaded it manages the startup of your application by performing a series of actions:
 
-1. Load the contents of the `app.yml` file into an array so its configuration information is accessible to the framework.
+1. Load the contents of the `app.yml` file into an array so its configuration settings are accessible to the framework.
 
 2. Load `app.livecodescript` which has the stack name `app` in memory.
 
