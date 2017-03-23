@@ -62,3 +62,9 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 9. Dispatch `OpenApplication` to `app` stack.
 
 * [Learn about LevureFramework](levure.livecodescript)
+
+## app
+
+The `app` script-only stack receives messages from `LevureFramework` during application startup and shutdown. The
+
+During application startup `LevureFramework` sends the `app` stack a sequence of messages. Each message is sent at a different stage of the startup.
