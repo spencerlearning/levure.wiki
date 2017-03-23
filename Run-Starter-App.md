@@ -96,3 +96,5 @@ The `app.yml` file is a YAML text file where you specify all the configuration s
 In `app.yml` you specify your application UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded. You can also specify any extensions and externals to be used and define settings for building and packaging your application distributions.
 
 * [Learn about app.yml](app.yml)
+
+* Next: [Your App Folder](Your-App-Folder)
