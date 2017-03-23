@@ -75,7 +75,7 @@ The `PreloadApplication` handler in the `app` stack is where you perform operati
 
 ### InitializeApplication
 
-The `InitializeApplication` handler in the `app` stack is where you perform initialization operations that need to happen before your UI stack is opened.
+The `InitializeApplication` handler in the `app` stack is where you perform initialization operations that need to happen before your UI stack is opened. At this point all your application stacks specified in `app.yml` except for your UI components are loaded.
 
 ### OpenApplication
 
