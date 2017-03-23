@@ -80,7 +80,3 @@ The `InitializeApplication` handler in the `app` stack is where you perform init
 ### OpenApplication
 
 The `OpenApplication` handler in the `app` stack is where you open your main UI stack. Startup and initialization is finished.
-
-2. `InitializeApplication`: Perform initialization operations that need to happen before your UI stack is opened. All your application stacks specified in `app.yml` except for your UI components are loaded at this point.
-
-3. `OpenApplication`: Open your main UI stack. Startup and initialization is finished.
