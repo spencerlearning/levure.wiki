@@ -40,3 +40,25 @@ The sole purpose of `LevureStandalone` is to load `LevureFramework` as a behavio
 ## LevureFramework
 
 The `LevureFramework` script-only stack contains the primary framework functionality. When your app is started by running the standalone, `LevureFramework` is opened as a behavior of `LevureStandalone` and then put into the message path as a global library with `start using`. You interact with `LevureFramework` handlers and functions using the [Levure API](Levure-API).
+
+When `LevureFramework` is first loaded it manages the startup of your application by performing this series of actions:
+
+1. Load the contents of the `app.yml` file into an array so all its configuration information is accessible by the framework.
+
+2. Load `app.livecodescript` which has the stack name `app` in memory.
+
+3. Load any externals that are specified in `app.yml`.
+
+4. Load any helpers whose `preload` property is true. Any helper that ships with the framework is preloaded.
+
+5. Create application data folders as specified in `app.yml`.
+
+6. Dispatch `PreloadApplication` to the `app` stack.
+
+7. Load remaining application assets as specified in `app.yml`. Extensions, libraries, backscripts, frontscripts are loaded into memory. UI stacks are added to list of stackFiles of the `app` stack.
+
+8. Dispatch `InitializeApplication` to `app` stack.
+
+9. Dispatch `OpenApplication` to `app` stack.
+
+* [Learn about LevureFramework](levure.livecodescript)
