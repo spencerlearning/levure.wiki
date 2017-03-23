@@ -1,4 +1,4 @@
-You can run the starter application in your project folder to load a minimal Levure application and learn the basics.
+After you have [set up your project folder](Set-Up-Your-Project-Folder), you can run the starter application to load a minimal Levure application and learn the basics.
 
 To run the starter app, run `standalone.livecode` in the `app` folder and click the *Open Application* button. A Sample Window stack will open. Now a minimal application is running using the Levure framework .
 
