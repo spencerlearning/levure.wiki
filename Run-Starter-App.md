@@ -99,4 +99,4 @@ In `app.yml` you specify your application UI stacks, libraries, helpers, backscr
 
 <br>
 
-__NEXT:__ [Run Starter App](Run-Starter-App)
+__NEXT:__ [Your App Folder](Your-App-Folder)
