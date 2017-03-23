@@ -33,7 +33,7 @@ Let's look at each part of the system:
 
 `LevureStandalone` is the stack name of the standalone you run to start your application. The standalone file can be either `standalone.livecode` in development or a standalone executable built from `standalone.livecode`.
 
-The purpose of `LevureStandalone` is to load the `LevureFramework` stack as a behavior. This is why you always need to start a Levure application with the standalone. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
+The purpose of `LevureStandalone` is to load the `LevureFramework` stack as a behavior. This is why you must always start a Levure application with the standalone. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
 
 * [Learn about LevureStandalone](standalone.livecode)
 
