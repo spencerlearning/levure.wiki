@@ -6,11 +6,11 @@ To run the starter app, run `standalone.livecode` in the `app` folder and click 
 
 Open your LiveCode Project Browser (Tools > Project Browser) and view the open stacks. The list of open stacks should look something like this:
 
-* `app`
-* `Levure Sample Window Card Behavior`
-* `LevureFramework`
-* `LevureSampleWindow`
-* `LevureStandalone`
+* __app__
+* __Levure Sample Window Card Behavior__
+* __LevureFramework__
+* __LevureSampleWindow__
+* __LevureStandalone__
 
 The two Sample Window stacks will be replaced by your stacks when you develop your application, so let's ignore them. The three remaining stacks are the core of the Levure framework:
 
