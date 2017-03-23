@@ -71,9 +71,15 @@ During startup, `LevureFramework` sends the `app` stack a series of messages. Ea
 
 ### PreloadApplication
 
-The `PreloadApplication` handler is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
+The `PreloadApplication` handler in the `app` stack is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
 
-1. `PreloadApplication`: Perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
+### InitializeApplication
+
+The `InitializeApplication` handler in the `app` stack is where you perform initialization operations that need to happen before your UI stack is opened.
+
+### OpenApplication
+
+The `OpenApplication` handler in the `app` stack is where you open your main UI stack. Startup and initialization is finished.
 
 2. `InitializeApplication`: Perform initialization operations that need to happen before your UI stack is opened. All your application stacks specified in `app.yml` except for your UI components are loaded at this point.
 
