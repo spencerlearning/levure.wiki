@@ -25,7 +25,7 @@ The Levure framework is a system of three Livecode stacks and one YAML file. Eac
 | standalone.livecode | LevureStandalone |
 | app.yml |   |
 
-Let's look at each part of the system.
+Let's look at each part of the system:
 
 ## LevureStandalone
 
