@@ -65,6 +65,8 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 ## app
 
-The `app` script-only stack receives messages from `LevureFramework` during application startup and shutdown. The purpose of the app stack is to allow you to control the startup and shutdown operations for your application.
+The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application. The `app` stack receives messages from `LevureFramework` during application startup and shutdown. 
 
-During application startup `LevureFramework` sends the `app` stack a sequence of messages. Each message is sent at a different stage of the startup.
+During startup, `LevureFramework` sends the `app` stack a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your startup and initialization operations.
+
+
