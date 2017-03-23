@@ -93,6 +93,6 @@ The `app.yml` file is a YAML text file where you specify all the configuration s
 
 `LevureFramework` reads the settings in `app.yml` into an array when your application first starts up. `LevureFramework` then uses these settings when loading your application as well as when packaging your application for distribution.
 
-In the `app.yml` file you can specify your application UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded. You can also specify any extensions and externals to be used and define settings for building and packaging your application distributions.
+In `app.yml` you specify your application UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded. You can also specify any extensions and externals to be used and define settings for building and packaging your application distributions.
 
 * [Learn about app.yml](app.yml)
