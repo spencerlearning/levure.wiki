@@ -67,23 +67,23 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application. The `app` stack receives messages from `LevureFramework` during application startup and shutdown. 
 
-During startup, `LevureFramework` sends the `app` stack a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your startup and initialization operations.
+During startup, `LevureFramework` sends `app` a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your startup and initialization operations.
 
 ### PreloadApplication
 
-The `PreloadApplication` handler in the `app` stack is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
+The `PreloadApplication` handler in `app` is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
 
 ### InitializeApplication
 
-The `InitializeApplication` handler in the `app` stack is where you perform initialization operations that need to happen before your UI stack is opened. At this point all your application stacks specified in `app.yml`, except for your UI components, are loaded.
+The `InitializeApplication` handler in `app` is where you perform initialization operations that need to happen before your UI stack is opened. At this point all your application stacks specified in `app.yml`, except for your UI components, are loaded.
 
 ### OpenApplication
 
-The `OpenApplication` handler in the `app` stack is where you open your main UI stack. Startup and initialization is finished.
+The `OpenApplication` handler in `app` is where you open your main UI stack. Startup and initialization is finished.
 
 ### PreShutdownApplication
 
-`LevureFramework` sends the `app` stack the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in the `app` stack is where you perform any cleanup operations before shutdown.
+`LevureFramework` sends `app` the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in `app` is where you perform any cleanup operations before shutdown.
 
 * [Learn about the app stack](app.livecodescript)
 
