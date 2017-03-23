@@ -1,12 +1,22 @@
 Run the starter application in your project folder to load Levure and learn the basics.
 
-To run the starter app,
+To run the starter app, run `standalone.livecode` in the `app` folder.
 
 The Levure framework is a system of three Livecode stacks and one YAML file. Each stack has a filename that you see in your project folder and a stack name that is used when the stack is open in memory.
 
 | Filename | Stack Name |
-|-------- |----------- |
+|:-------- |:----------- |
 | app.livecodescript | app |
 | levure.livecodescript | LevureFramework |
-| standalone.livecodescript | LevureStandalone |
+| standalone.livecode | LevureStandalone |
 | app.yml |   |
+
+Let's look at each part of the system.
+
+## LevureStandalone
+
+`LevureStandalone` is the stack name for the standalone. The standalone can be either `standalone.livecode` in development or the standalone executable built from standalone.livecode for distribution.
+
+The sole purpose of `LevureStandalone` is to load `LevureFramework` as a behavior and then get out of the way. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
+
+**IMPORTANT:** Whenever you work with a Levure application, always start by running the standalone. Always starting with the standalone ensures that all the stacks in the Levure framework system are properly activated.
