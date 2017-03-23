@@ -1,6 +1,14 @@
 Run the starter application in your project folder to load Levure and learn the basics.
 
-To run the starter app, run `standalone.livecode` in the `app` folder.
+To run the starter app, run `standalone.livecode` in the `app` folder and click the *Open Application* button. A Sample Window stack will open. Now the Levure framework is running a minimal application.
+
+Open your LiveCode Project Browser (Tools > Project Browser) and view the open stacks. The list of open stacks should look something like this:
+
+* `app`
+* `Levure Sample Window Card Behavior`
+* `LevureFramework`
+* `LevureSampleWindow`
+* `LevureStandalone`
 
 The Levure framework is a system of three Livecode stacks and one YAML file. Each stack has a filename that you see in your project folder and a stack name that is used when the stack is open in your application.
 
