@@ -42,7 +42,7 @@ appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
 You get a preference value with the `appGetPref` function.
 
 ```
-put the appGetPref("my preference name") into tPreferenceValue
+put appGetPref("my preference name") into tPreferenceValue
 ```
 
 The syntax is:
