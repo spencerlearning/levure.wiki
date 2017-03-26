@@ -36,4 +36,5 @@ You set default preference values in a `prefs.yml` file that sits alongside `app
 ```
 my preference 1: my preference 1 default value
 my preference 2: 100
+my preference 3: true
 ```
