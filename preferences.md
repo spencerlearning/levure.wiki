@@ -27,9 +27,9 @@ You set a preference with the `appGetPref` function.
 appGetPref ("my preference name")
 ```
 
-## How to set default preferences
+## How to set default preference values
 
-You set default preferences in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder.
+You set default preference values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder.
 
 You specify the default preferences by entering them as `key: value` pairs, one preference per line.
 
