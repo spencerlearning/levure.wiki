@@ -51,6 +51,8 @@ The syntax is:
 appGetPref(<pKey>)
 ```
 
+**Returns:** Value of a preference.
+
 **Parameters**:
 
 | Name | Description |
