@@ -24,7 +24,7 @@ appSetPref "my preference name", "my preference value"
 You set a preference with the `appGetPref` function.
 
 ```
-appGetPref ("my preference name")
+put the appGetPref("my preference name") into tPreferenceValue
 ```
 
 ## How to set default preference values
