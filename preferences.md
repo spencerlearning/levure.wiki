@@ -35,37 +35,29 @@ appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
 | `pUserOrShared` |  Pass in "shared" to set a pref in shared preferences. Leave empty for default behavior. |
 | `pType` |  Pass in "binary" to force pref to be stored as binary (OS X). By default if value contains NULL then it will be stored as binary. |
 
+<br>
+
 ## How to get a preference
 
-
-You set a preference with the `appGetPref` function.
+You get a preference value with the `appGetPref` function.
 
 ```
 put the appGetPref("my preference name") into tPreferenceValue
 ```
 
-**Summary**: Returns the folder where application data is stored for the application.
+The syntax is:
 
-**Returns**: Path to folder
+```
+appGetPref(<pKey>)
+```
 
 **Parameters**:
 
 | Name | Description |
 |:---- |:----------- |
-| `pUserOrShared` |  Pass in `shared` for the shared folder path. Pass in `user` for the user folder path. Default is `user`. |
+| `pKey` |  Pass in name of preference whose value you want to get. |
 
-**Description**:
-
-This handler combines the standard folder where application data is stored
-on the current system with the application data folder defined in the `app.yml` file.
-
-**Example**:
-```
-put levureApplicationDataFolder("user") into tUserDataFolder
-```
-
-
-
+<br>
 
 ## How to set default preference values
 
