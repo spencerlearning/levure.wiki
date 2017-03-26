@@ -12,7 +12,9 @@ On Macintosh OS X an external is used so that you can set preferences using the 
 
 ## How to set a preference
 
-You set a preference with the `appSetPref` command. For example, this will set a preference named "my preference" to the value "my preference value":
+You set a preference with the `appSetPref` command.
+
+For example, this will set a preference named "my preference" to the value "my preference value":
 
 ```
 appSetPref "my preference", "my preference value"
