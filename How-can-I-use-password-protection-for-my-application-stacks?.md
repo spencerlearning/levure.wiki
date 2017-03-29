@@ -23,5 +23,3 @@ To encrypt stacks in your distribution builds, do the following:
       folder: my_folder_of_unencrypted_libraries
       encrypt: false
    ```
-
-* If My Application Is Password Protected How Do I Unlock Certain Stacks At Runtime?
