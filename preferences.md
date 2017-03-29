@@ -11,7 +11,6 @@ On Macintosh OS X an external is used so that you can set preferences using the 
 
 The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated in `app.yml`:
 
-```
 # app.yml
 
 helpers:
@@ -23,7 +22,24 @@ helpers:
 
 ## Specify the preferences file name
 
-Specify...
+You specify the preferences file name for the different platforms you are supporting in `app.yml`.
+
+```
+# app.yml
+
+preferences:
+  user:
+    macos:
+      filename: Your Mac OS Application Preferences
+    windows:
+      filename: Your Windows Application Preferences
+    ios:
+      filename: Your iOS Application Preferences
+    android:
+      filename: Your Android Application Preferences
+    linux:
+      filename: Your Linux Application Preferences
+```
 
 ## Set a preference to a value
 
