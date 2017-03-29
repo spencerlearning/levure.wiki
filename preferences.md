@@ -1,6 +1,6 @@
 ## Contents
 
-* Activate the preferences framework helper(#activate-the-preferences-framework-helper)
+* [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
 
 ## Activate the preferences framework helper
 
