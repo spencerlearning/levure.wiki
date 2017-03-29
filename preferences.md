@@ -10,8 +10,6 @@ On Macintosh OS X an external is used so that you can set preferences using the 
 * [Set a preference to a value](Set-a-preference-to-a-value)
 * [Get a preference value](Get-a-preference-value)
 
-<br>
-
 ## Activate the preferences framework helper
 
 The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated in `app.yml`:
@@ -25,8 +23,6 @@ helpers:
   2:
     filename: {{FRAMEWORK}}/helpers/preferences
 ```
-
-<br>
 
 ## Specify the preferences file name
 
@@ -49,8 +45,6 @@ preferences:
       filename: Your Linux Application Preferences
 ```
 
-<br>
-
 ## Set default preferences values
 
 You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
@@ -62,8 +56,6 @@ my preference 1: my preference 1 default value
 my preference 2: 100
 my preference 3: true
 ```
-
-<br>
 
 ## Set a preference to a value
 
@@ -87,8 +79,6 @@ appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
 | `pValue` |  Pass in value to set preference to. This can be a string or an array. |
 | `pUserOrShared` |  Pass in "shared" to set a pref in shared preferences. Leave empty for default behavior. |
 | `pType` |  Pass in "binary" to force pref to be stored as binary (OS X). By default if value contains NULL then it will be stored as binary. |
-
-<br>
 
 ## Get a preference value
 
