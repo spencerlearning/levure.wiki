@@ -10,7 +10,6 @@
 * How Can I Add A ReadMe File To My Application Distribution?
 * What is the Best Way To Include the Data Grid Library?
 >
-* How Can I Specify Default Values For Preferences On A Computer That Has Never Run My Application?
 * How Can I Notify My Application That The Value For A Preference Has Been Changed?
 * How Do I Configure The Storage Locations For Application Data?
 >
