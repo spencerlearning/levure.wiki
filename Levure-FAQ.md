@@ -4,7 +4,7 @@
 * [How do I configure and manage my application preferences?](preferences)
 * How Do I Include Supporting Files/Folders When I Build My Application?
 >
-* [How do I password protect my application stacks?](How-do-I-password-protect-my-application-stacks)
+* [How do I password protect my application stacks?](How-do-I-password-protect-my-application-stacks%3F)
 * If My Application Is Password Protected How Do I Unlock Certain Stacks At Runtime?
 
 * How Do I Add Externals to My Application?
