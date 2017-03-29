@@ -1,4 +1,5 @@
 [LEVURE API](Levure-API)
+[LEVURE FAQ](LEvure-FAQ]
 
 LEVURE USER GUIDE
 * [Home](./)
