@@ -23,7 +23,7 @@ helpers:
 
 ## Specify the preferences file name
 
-You specify the preferences file name for the different platforms you are supporting in `app.yml`.
+You specify the preferences file name for the platforms your application supports in `app.yml`.
 
 ```
 # app.yml
