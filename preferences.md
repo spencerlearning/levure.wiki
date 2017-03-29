@@ -6,6 +6,11 @@ On Macintosh OS X an external is used so that you can set preferences using the 
 
 * [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
 * [Specify the preferences file name](#specify-the-preferences-file-name)
+* [Set default preferences values](Set-default-preferences-values)
+* [Set a preference to a value](Set-a-preference-to-a-value)
+* [Get a preference value](Get-a-preference-value)
+
+<br>
 
 ## Activate the preferences framework helper
 
@@ -46,9 +51,9 @@ preferences:
 
 <br>
 
-## Set default preference values
+## Set default preferences values
 
-You set default preference values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
+You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
 
 **IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
 
