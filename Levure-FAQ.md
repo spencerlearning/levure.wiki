@@ -1,4 +1,4 @@
-Here are answers to some frequent application configuration questions.
+(Work in progress)
 
 * [How do I password protect my application stacks?](#how-do-i-password-protect-my-application-stacks)
 * If My Application Is Password Protected How Do I Unlock Certain Stacks At Runtime?
