@@ -11,6 +11,7 @@ On Macintosh OS X an external is used so that you can set preferences using the 
 
 The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated in `app.yml`:
 
+```
 # app.yml
 
 helpers:
