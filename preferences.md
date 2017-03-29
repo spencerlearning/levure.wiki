@@ -6,9 +6,9 @@ On Macintosh OS X an external is used so you can set preferences using the OS X 
 
 * [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
 * [Specify the preferences file name](#specify-the-preferences-file-name)
-* [Set default preferences values](Set-default-preferences-values)
-* [Set a preference to a value](Set-a-preference-to-a-value)
-* [Get a preference value](Get-a-preference-value)
+* [Set default preferences values](#set-default-preferences-values)
+* [Set a preference to a value](#set-a-preference-to-a-value)
+* [Get a preference value](#get-a-preference-value)
 
 ## Activate the preferences framework helper
 
