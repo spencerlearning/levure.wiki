@@ -9,6 +9,7 @@ On Macintosh OS X an external is used so you can set preferences using the OS X 
 * [Set default preferences values](#set-default-preferences-values)
 * [Set a preference to a value](#set-a-preference-to-a-value)
 * [Get a preference value](#get-a-preference-value)
+* [Notify your application when a preference value changes](#notify-your-application-when-a-preference-value-changes)
 
 ## Activate the preferences framework helper
 
@@ -103,3 +104,7 @@ appGetPref(<pKey>)
 | Name | Description |
 |:---- |:----------- |
 | `pKey` |  Pass in name of preference whose value you want to get. |
+
+## Notify your application when a preference value changes
+
+TODO
