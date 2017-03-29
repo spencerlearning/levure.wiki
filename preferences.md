@@ -28,6 +28,8 @@ helpers:
 
 You specify the preferences file name for the platforms your application supports in `app.yml`. For any platforms your application does not support just leave the `filename:` entry blank.
 
+**IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
+
 ```
 # app.yml
 
@@ -59,7 +61,7 @@ my preference 3: true
 
 ## Set a preference to a value
 
-You set an application preference to a value with the `appSetPref` command. If the preference does not already exist, it will be created and set to the value.
+While your application is running you can set an application preference to a value with the `appSetPref` command. If the preference does not already exist, it will be created and set to the value.
 
 ```
 appSetPref "my preference name", "my preference value"
@@ -82,7 +84,7 @@ appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
 
 ## Get a preference value
 
-You get a preference value with the `appGetPref` function.
+While your application is running you can get a preference value with the `appGetPref` function.
 
 ```
 put appGetPref("my preference name") into tPreferenceValue
