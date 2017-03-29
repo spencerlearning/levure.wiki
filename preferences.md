@@ -21,6 +21,8 @@ helpers:
     filename: {{FRAMEWORK}}/helpers/preferences
 ```
 
+<br>
+
 ## Specify the preferences file name
 
 You specify the preferences file name for the platforms your application supports in `app.yml`.
@@ -41,6 +43,22 @@ preferences:
     linux:
       filename: Your Linux Application Preferences
 ```
+
+<br>
+
+## Set default preference values
+
+You set default preference values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
+
+**IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
+
+```
+my preference 1: my preference 1 default value
+my preference 2: 100
+my preference 3: true
+```
+
+<br>
 
 ## Set a preference to a value
 
@@ -88,17 +106,3 @@ appGetPref(<pKey>)
 | Name | Description |
 |:---- |:----------- |
 | `pKey` |  Pass in name of preference whose value you want to get. |
-
-<br>
-
-## Set default preference values
-
-You set default preference values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
-
-**IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
-
-```
-my preference 1: my preference 1 default value
-my preference 2: 100
-my preference 3: true
-```
