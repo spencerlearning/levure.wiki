@@ -2,11 +2,10 @@
 
 * [How do I add stacks to my application?](#how-do-i-add-stacks-to-my-application)
 * [How do I configure and manage my application preferences?](preferences)
-* How Do I Include Supporting Files/Folders When I Build My Application?
->
 * [How can I use password protection for my application stacks?](How-can-I-use-password-protection-for-my-application-stacks%3F)
 >
 * How Do I Add Externals to My Application?
+* How Do I Include Supporting Files/Folders When I Build My Application?
 * How Do I Use RevDB With The Application Framework?
 * How Can I Add A ReadMe File To My Application Distribution?
 * What is the Best Way To Include the Data Grid Library?
