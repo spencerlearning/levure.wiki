@@ -52,8 +52,6 @@ You set default preferences values in a `prefs.yml` file that sits alongside `ap
 **IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
 
 ```
-# prefs.yml
-
 my preference 1: my preference 1 default value
 my preference 2: 100
 my preference 3: true
