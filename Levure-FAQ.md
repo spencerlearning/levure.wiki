@@ -1,6 +1,6 @@
 (Work in progress)
 
-* [How do I add stacks to my application?](#how-do-i-add-stacks-to-my-application)
+* [How do I add stacks to my application?](How-do-I-add-stacks-to-my-application%3F)
 * [How do I configure and manage my application preferences?](preferences)
 * [How can I use password protection for my application stacks?](How-can-I-use-password-protection-for-my-application-stacks%3F)
 >
