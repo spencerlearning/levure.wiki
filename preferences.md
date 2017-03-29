@@ -34,15 +34,15 @@ You specify the preferences file name for the platforms your application support
 preferences:
   user:
     macos:
-      filename: Your Mac OS Application Preferences
+      filename: My Mac OS Application Preferences
     windows:
-      filename: Your Windows Application Preferences
+      filename: My Windows Application Preferences
     ios:
-      filename: Your iOS Application Preferences
+      filename: My iOS Application Preferences
     android:
-      filename: Your Android Application Preferences
+      filename: My Android Application Preferences
     linux:
-      filename: Your Linux Application Preferences
+      filename: My Linux Application Preferences
 ```
 
 ## Set default preferences values
