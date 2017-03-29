@@ -1,4 +1,10 @@
-The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is enabled in `app.yml`:
+## Contents
+
+* Activate the preferences framework helper(#activate-the-preferences-framework-helper)
+
+## Activate the preferences framework helper
+
+The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated in `app.yml`:
 
 ```
 # app.yml
