@@ -1,6 +1,9 @@
+On Macintosh OS X an external is used so that you can set preferences using the OS X APIs. On Windows, Linux, iOS, and Android preferences are stored in a file containing data serialized using arrayEncode.
+
 ## Contents
 
 * [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
+* [Specify the preferences file name](#specify-the-preferences-file-name)
 
 ## Activate the preferences framework helper
 
@@ -16,7 +19,9 @@ helpers:
     filename: {{FRAMEWORK}}/helpers/preferences
 ```
 
-On Macintosh OS X an external is used so that you can set preferences using the OS X APIs. On Windows, Linux, iOS, and Android preferences are stored in a file containing data serialized using arrayEncode.
+## Specify the preferences file name
+
+Specify...
 
 ## Set a preference to a value
 
