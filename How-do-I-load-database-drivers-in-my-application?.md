@@ -8,6 +8,8 @@ LiveCode has drivers for these databases:
 * Oracle
 * ODBC
 
+## SQLite Example
+
 To create a Levure helper that will load a SQLite database driver for your application at startup, follow these steps:
 
 
