@@ -1,6 +1,6 @@
 I am starting to use the packager and immediately ran into a problem. It appears the packager cannot handle the preferences framework helper the way it is currently set up in master. This was only tried on OS X (I am running LC 8.3 on OS X 10.9.5):
 
-1. Follow the wiki instructions to create a new project from master.
+1. Follow the wiki instructions to [create a new project from master](Set-Up-Your-Project-Folder).
 
 2. Open `standalone.livecode` in a new instance of Livecode.
 
