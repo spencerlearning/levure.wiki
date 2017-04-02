@@ -1,6 +1,6 @@
 I tried to build for Windows with the packager and it failed to complete the build and gave an error: "can't rename file".
 
-1. Follow the wiki instructions to create a new project from master.
+1. Follow the wiki instructions to [create a new project from master](https://github.com/trevordevore/levure/wiki/Set-Up-Your-Project-Folder).
 
 2. Open `standalone.livecode` in a new instance of Livecode.
 
