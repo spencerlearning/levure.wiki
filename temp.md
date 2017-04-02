@@ -1,4 +1,4 @@
-I tried to build for Windows with the packager and it gives an error at the end of the build: "error creating folder /Externals". Oddly enough, when I look in the windows build folder there is an `/Externals` folder that was created and it even contains the externals I selected for inclusion. And I can run it successfully in Windows. So the error seems to be bogus but is disrupting the packager flow.
+I tried to build for Windows with the packager and it gives an error at the end of the build: "error creating folder /Externals". Oddly enough, when I look in the windows build folder there is an `/Externals` folder that was created and it even contains the externals I selected for inclusion. And I can run it successfully in Windows. So the error seems bogus but is disrupting the packager flow.
 
 1. Follow the wiki instructions to [create a new project from master](https://github.com/trevordevore/levure/wiki/Set-Up-Your-Project-Folder).
 
