@@ -125,7 +125,7 @@ build profiles:
 
 ## encrypt stacks
 
-* [Learn how to encrypt and unencrypt your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
+* [Learn about encrypting and unencrypting your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
 
 ## multiple instances / relaunch in background
 
