@@ -121,11 +121,13 @@ build profiles:
   release:
 ```
 
-### encrypt stacks
+<br>
+
+## encrypt stacks
 
 * [Learn how to encrypt and unencrypt your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
 
-### multiple instances / relaunch in background
+## multiple instances / relaunch in background
 
 Set `multiple instances` to `true` if you want your application to support multiple instances when it is relaunched. If `multiple instances` is `false` and you don't want the defaultStack to come forward when the user relaunches the application then set `relaunch in background` to true.
 
