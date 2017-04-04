@@ -46,25 +46,25 @@ preferences:
 ui:
   1:
     filename: [relative path to a specific `ui` folder or a stack file within `ui` folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
   2:
     folder: [path to folder containing `ui` components]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
 libraries:
   1:
     filename: [relative path to stack file within libraries folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
   2:
     folder: [relative path a folder with library stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
   ...
 frontscripts:
   1:
     filename: [relative path to stack file within frontscripts folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
   2:
     folder: [relative path a folder with frontscript stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
   ...
 backscripts:
   1:
@@ -72,7 +72,7 @@ backscripts:
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
   2:
     folder: [relative path a folder with backscript stack files]
-    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder.]
   ...
 helpers:
   1:
