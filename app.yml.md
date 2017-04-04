@@ -5,11 +5,14 @@ The framework uses the configuration settings in `app.yml` when loading your app
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
 
 ```
+name:
 version: x[.x[.x]]
 build: [x]
 encrypt stacks: true|false [If true then create an .env file alongside the app.yml file with PASSWORD=YOUR_PASSWORD_HERE in it. Don't commit the .env file to your version control repository.]
 multiple instances: true|false
 relaunch in background: true|false
+shutdown when all windows are closed: true|false
+creator code: [app creator code registered with Apple]
 application data folder:
   user:
     default: [relative path to your app data folder within the standard user data folder on the computer]
@@ -23,8 +26,23 @@ application data folder:
     macos: [you can optionally customize the folder on a per-platform basis]
     windows:
     linux:
-creator code: [app creator code registered with Apple]
-shutdown when all windows are closed: true|false
+preferences:
+  user:
+    macos:
+      filename: [com.mycompany.myproduct]
+    windows:
+      filename: [relative path to preference file within user app data folder] e.g. ./MyApp/1.0/MyApp.pref
+    linux:
+      filename:
+    ios:
+      filename:
+    android:
+      filename:
+  shared:
+    macos:
+      filename: [relative path to preference file within shared app data folder]
+    windows:
+      filename: [relative path to preference file within shared app data folder]
 ui:
   1:
     filename: [relative path to a specific `ui` folder or a stack file within `ui` folder]
@@ -32,20 +50,6 @@ ui:
   2:
     folder: [path to folder containing `ui` components]
     encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
-extensions:
-  1:
-    filename: [relative path to .lcm extension file]
-  2:
-    folder: [relative path to folder containing .lcm extensions]
-  ...
-behaviors:
-  1:
-    filename: [relative path to stack file within behaviors folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
-  2:
-    folder: [relative path a folder with behavior stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
-  ...
 libraries:
   1:
     filename: [relative path to stack file within libraries folder]
@@ -78,18 +82,21 @@ helpers:
     folder: [relative path a folder with helper folders]
     encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
   ...
-preferences:
-  user:
-    macos:
-      filename: [com.mycompany.myproduct]
-    windows:
-      filename: [relative path to preference file within user app data folder] e.g. ./MyApp/1.0/MyApp.pref
-  shared:
-    macos:
-      filename: [relative path to preference file within shared app data folder]
-    windows:
-      filename: [relative path to preference file within shared app data folder]
-build folder: ../../myapp-distribution
+behaviors:
+  1:
+    filename: [relative path to stack file within behaviors folder]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+  2:
+    folder: [relative path a folder with behavior stack files]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+  ...
+extensions:
+  1:
+    filename: [relative path to .lcm extension file]
+  2:
+    folder: [relative path to folder containing .lcm extensions]
+  ...
+build folder: [relative path to your distribution builds folder. default is ../builds]
 build profiles:
   all profiles:
     post build script: [relative path to LiveCode file that will be run post build.
