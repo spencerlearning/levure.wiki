@@ -1,1 +1,1 @@
-???
+The Levure Framework simplifies creating application data folders for each of the platforms your application runs on. 
