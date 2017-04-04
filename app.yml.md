@@ -69,26 +69,26 @@ frontscripts:
 backscripts:
   1:
     filename: [relative path to stack file within backscript folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
   2:
     folder: [relative path a folder with backscript stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder.
   ...
 helpers:
   1:
     filename: [relative path to folder containing helper]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
   2:
     folder: [relative path a folder with helper folders]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
   ...
 behaviors:
   1:
     filename: [relative path to stack file within behaviors folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
   2:
     folder: [relative path a folder with behavior stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
   ...
 extensions:
   1:
