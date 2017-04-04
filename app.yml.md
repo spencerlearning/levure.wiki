@@ -135,7 +135,7 @@ When the `relaunch` message is processed by the levure standalone, a `RelaunchAp
 
 ## application data folder
 
-* [Learn about setting up your application data folder]
+* [Learn about setting up your application data folder](How-do-I-configure-my-application-data-storage-locations%3F)
 
 ## preferences
 
