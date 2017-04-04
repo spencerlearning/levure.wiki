@@ -139,4 +139,4 @@ When the `relaunch` message is processed by the levure standalone, a `RelaunchAp
 
 ## preferences
 
-* [Learn about setting up your preferences file]
+* [Learn about setting up your preferences](preferences)
