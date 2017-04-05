@@ -54,7 +54,7 @@ From the [Apple docs on "Application Support"](https://developer.apple.com/libra
 
 > All content in this (Application Support) directory should be placed in a custom subdirectory whose name is that of your app’s bundle identifier or your company.
 
-## Get the application folder path with levureApplicationDataFolder
+## Get the path with levureApplicationDataFolder
 
 Once your application is running, you can get the full path of your user or shared application data folder by calling the function `levureApplicationDataFolder`.
 
