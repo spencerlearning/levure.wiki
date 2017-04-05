@@ -46,7 +46,7 @@ Will cause your application to create and use these user application data folder
 | iOS |  ~/Library/Application Support/com.mycompany.myapplication |
 | Android |  ~/Documents/Application Support/com.mycompany.myapplication |
 
-## Mac OS and iOS
+## Mac OS and iOS application data folders
 
 On Mac OS and iOS, we recommend using your application bundle identifier (com.yourcompany.yourapplication) for your application folder name.
 
