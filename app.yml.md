@@ -31,18 +31,18 @@ preferences:
     macos:
       filename: [com.mycompany.myproduct]
     windows:
-      filename: [relative path to preference file within user app data folder e.g. ./MyApp/1.0/MyApp.pref]
+      filename: [MyApplicationName Preferences or com.mycompany.myproduct]
     linux:
       filename:
     ios:
-      filename:
+      filename: [com.mycompany.myproduct]
     android:
-      filename:
+      filename: [com.mycompany.myproduct]
   shared:
     macos:
-      filename: [relative path to preference file within shared app data folder]
+      filename: [com.mycompany.myproduct]
     windows:
-      filename: [relative path to preference file within shared app data folder]
+      filename: [MyApplicationName Preferences or com.mycompany.myproduct]
 ui:
   1:
     filename: [relative path to a specific `ui` folder or a stack file within `ui` folder]
