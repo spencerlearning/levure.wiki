@@ -31,7 +31,7 @@ preferences:
     macos:
       filename: [com.mycompany.myproduct]
     windows:
-      filename: [relative path to preference file within user app data folder] e.g. ./MyApp/1.0/MyApp.pref
+      filename: [relative path to preference file within user app data folder e.g. ./MyApp/1.0/MyApp.pref]
     linux:
       filename:
     ios:
@@ -46,49 +46,49 @@ preferences:
 ui:
   1:
     filename: [relative path to a specific `ui` folder or a stack file within `ui` folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [path to folder containing `ui` components]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
 libraries:
   1:
     filename: [relative path to stack file within libraries folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [relative path a folder with library stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
 frontscripts:
   1:
     filename: [relative path to stack file within frontscripts folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [relative path a folder with frontscript stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
 backscripts:
   1:
     filename: [relative path to stack file within backscript folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [relative path a folder with backscript stack files]
-    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder.]
+    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
 helpers:
   1:
     filename: [relative path to folder containing helper]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [relative path a folder with helper folders]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
 behaviors:
   1:
     filename: [relative path to stack file within behaviors folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   2:
     folder: [relative path a folder with behavior stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
 extensions:
   1:
@@ -99,7 +99,7 @@ extensions:
 build folder: [relative path to your distribution builds folder. default is ../builds]
 build profiles:
   all profiles:
-    post build script: [relative path to LiveCode file that will be run post build.
+    post build script: [relative path to LiveCode file that will be run post build]
     certificates:
       macos:
         name: [name of certificate to sign OS X applications with]
