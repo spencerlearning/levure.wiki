@@ -4,7 +4,7 @@ The application data folder stores all app data files except those associated wi
 
 ## Contents
 
-* [Set application data folder locations in app.yml](#set-application-data-folders-in-appyml)
+* [Set application data folder locations in app.yml](#set-application-data-folder-locations-in-appyml)
 * [Examples](#examples)
 * [Set macos and ios to the bundle identifier](#mac-os-and-ios-application-data-folders)
 * [Get the path with levureApplicationDataFolder](#get-the-path-with-levureApplicationDataFolder)
