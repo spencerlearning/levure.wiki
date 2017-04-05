@@ -46,8 +46,8 @@ application data folder:
 Will cause your application to create and use these application data folders:
 
 | Platform | Application Data Folder |
-|:---- |:----------- |
-| Mac OS |  `~/Library/Application Support/com.mycompany.myapplication` |
-| Windows |  `C:\Users\<user name>\AppData\Roaming\My Application` |
-| iOS |  `~/Library/Application Support/com.mycompany.myapplication` |
-| Android |  `~/Documents/Application Support/com.mycompany.myapplication` |
+| ---- | ----------- |
+| Mac OS |  ~/Library/Application Support/com.mycompany.myapplication` |
+| Windows |  C:\Users\<user name>\AppData\Roaming\My Application` |
+| iOS |  ~/Library/Application Support/com.mycompany.myapplication` |
+| Android |  ~/Documents/Application Support/com.mycompany.myapplication` |
