@@ -1,4 +1,4 @@
-The Levure Framework makes it easy to create and use application data folders for each of the platforms your application runs on. The application data folder is where your application stores data that the user should not directly interact with. For example saved game data, plugins, temporary and cached files. Basically anything your application needs to store that is hidden from the user.
+The Levure Framework makes it easy to create and use application data folders for each of the platforms your application runs on. The application data folder is where your application stores data that the user does not directly interact with. For example saved game data, plugins, temporary and cached files. Basically anything your application needs to store that is hidden from the user.
 
 ## Set application data folder locations in app.yml
 
