@@ -27,3 +27,27 @@ application data folder:
     windows:
     linux:
 ```
+
+## Examples
+
+You can set a default application data folder for all platforms and then override it for specific platforms. So this:
+
+```
+application data folder:
+  user:
+    default: com.mycompany.myapplication
+    macos:
+    windows: My Application
+    linux:
+    ios:
+    android:
+```
+
+Will cause your application to create and use these application data folders:
+
+| Platform | Application Data Folder |
+|:---- |:----------- |
+| Mac OS |  `~/Library/Application Support/com.mycompany.myapplication` |
+| Windows |  `C:\Users\<user name>\AppData\Roaming\My Application` |
+| iOS |  `~/Library/Application Support/com.mycompany.myapplication` |
+| Android |  `~/Documents/Application Support/com.mycompany.myapplication` |
