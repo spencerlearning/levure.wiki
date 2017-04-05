@@ -1,4 +1,6 @@
-The Levure Framework makes it easy to create and use application data folders for each of the platforms your application runs on. The application data folder is where your application stores data that the user does not directly interact with. For example: saved game data, plugins, temporary and cached files. Basically anything your application needs to store that is hidden from the user.
+The Levure Framework makes it easy to create and use application data folders for each of the platforms your application runs on.
+
+The application data folder stores all app data files except those associated with the user’s documents. For example, you might use this directory to store app-created data files, configuration files, templates, or other fixed or modifiable resources that are managed by the app. An app might use this directory to store a modifiable copy of resources contained initially in the app’s bundle. A game might use this directory to store new levels purchased by the user and downloaded from a server.
 
 ## Set application data folder locations in app.yml
 
@@ -43,3 +45,9 @@ Will cause your application to create and use these user application data folder
 | Windows |  C:\\Users\\[user name]\\AppData\\Roaming\\My Application |
 | iOS |  ~/Library/Application Support/com.mycompany.myapplication |
 | Android |  ~/Documents/Application Support/com.mycompany.myapplication |
+
+## Mac OS and iOS
+
+On Mac OS and iOS, we recommend using your application bundle identifier (com.yourcompany.yourapplication) for your application folder name.
+
+From the [Apple docs on "Application Support"](https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html#//apple_ref/doc/uid/TP40010672-CH2-SW1):
