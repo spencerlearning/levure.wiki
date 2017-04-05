@@ -12,3 +12,18 @@ The Application Data folder is where Applications store their "Data", mainly use
 
 You set your application data folder settings in `app.yml`:
 
+```
+application data folder:
+  user:
+    default:
+    macos:
+    windows:
+    linux:
+    ios:
+    android:
+  shared:
+    default:
+    macos:
+    windows:
+    linux:
+```
