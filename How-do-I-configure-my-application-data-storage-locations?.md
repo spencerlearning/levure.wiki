@@ -43,7 +43,7 @@ application data folder:
     android:
 ```
 
-Will cause your application to create and use these application data folders:
+Will cause your application to create and use these user application data folders:
 
 | Platform | Application Data Folder |
 | ---- | ----------- |
