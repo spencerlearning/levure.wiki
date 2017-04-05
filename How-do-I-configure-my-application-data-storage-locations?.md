@@ -48,7 +48,7 @@ Will cause your application to create and use these user application data folder
 
 ## Mac OS and iOS application data folders
 
-On Mac OS and iOS, we recommend using your application bundle identifier (`com.yourcompany.yourapplication`) for your application folder name.
+On Mac OS and iOS, we recommend using your application bundle identifier (`com.mycompany.myapplication`) for your application folder name.
 
 From the [Apple docs on "Application Support"](https://developer.apple.com/library/content/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html#//apple_ref/doc/uid/TP40010672-CH2-SW1):
 
