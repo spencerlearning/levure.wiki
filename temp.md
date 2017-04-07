@@ -1,4 +1,4 @@
-I built for ios using tdk-mobile-packager and it worked well except it did not appear to include `levure.livecodescript` in the bundle. The result was that the standalone loaded on my iPad but the application did not load. Here are the contents of the bundle built from the starter app:
+I built for ios using tdk-mobile-packager and it worked well except it did not appear to include `levure.livecodescript` in the bundle. The result was the standalone loaded and ran on my iPad but the application did not load. Here are the contents of the bundle built from the starter app:
 
 
 
