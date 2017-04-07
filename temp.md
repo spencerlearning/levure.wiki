@@ -2,7 +2,7 @@ I built for ios using tdk-mobile-packager and it worked well except it did not a
 
 
 
-The good news is bundle was built without errors, the build loaded and ran on an iPad via Xcode, and the `helpers` and `ui` folders have the correct contents. The missing `levure.livecodescript` seems like the only problem.
+The good news is the bundle was built without errors, the bundle loaded and ran on an iPad via Xcode, and the `helpers` and `ui` folders in the bundle have the correct contents. The missing `levure.livecodescript` seems like the only problem.
 
 1. Follow the wiki instructions to [create a new project from master](https://github.com/trevordevore/levure/wiki/Set-Up-Your-Project-Folder).
 
