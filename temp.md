@@ -1,11 +1,17 @@
-I tried to build for Windows with the packager and it gives an error at the end of the build: "error creating folder /Externals". Oddly enough, when I look in the windows build folder there is an `/Externals` folder that was created and it even contains the externals I selected for inclusion. And I can run it successfully in Windows. So the error seems bogus but is disrupting the packager flow.
+I built for ios using tdk-mobile-packager and it worked well except it did not appear to include `levure.livecodescript` in the bundle. The result was that the standalone loaded on my iPad but the application did not load. Here are the contents of the bundle built from the starter app:
+
+
+
+The good news is bundle was built without errors, the build loaded and ran on an iPad via Xcode, and the `helpers` and `ui` folders have the correct contents. The missing `levure.livecodescript` seems like the only problem.
 
 1. Follow the wiki instructions to [create a new project from master](https://github.com/trevordevore/levure/wiki/Set-Up-Your-Project-Folder).
 
-2. Open `standalone.livecode` in a new instance of Livecode.
+2. Update `levure.livecodescript` and `packager.livecodescript` with the versions from tdk-mobile-packager.
 
-3. In Standalone Application Settings accept defaults except uncheck Mac and Linux so we are only building for Windows.
+3. Open `standalone.livecode` in a new instance of Livecode.
 
-4. In message box, run `levurePackageApplication "beta"`. The build fails to complete and gives the error: "can't rename file".
+3. In Standalone Application Settings accept defaults except iOS is the only platform selected.
 
-5. After dismissing the error, the build appears to be done successfully. This happens whether or not any inclusions are selected in Standalone Settings.
+4. In message box, run `levurePackageApplication "beta"`. It builds successfully!
+
+5. Drag the ios build to Xcode Devices and then run it on iPad.
