@@ -1,3 +1,13 @@
+| Platform | stackFiles in standalone openStack | Runs app |
+| ---- | ----------- | ----- |
+| MacOS | levureFramework,levure.livecodescript  | Yes |
+| Windows | levureFramework,levure.livecodescript  | Yes |
+| iOS | levureFramework,../levure/framework/levure.livecodescript  | Yes (!) |
+| MacOS | levureFramework,../levure/framework/levure.livecodescript  | No |
+
+
+
+
 I built for ios using tdk-mobile-packager and it worked well except it did not appear to include `levure.livecodescript` in the bundle. The result was the standalone loaded and ran on my iPad but the application did not load. Here are the contents of the bundle built from the starter app:
 
 
