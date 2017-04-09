@@ -3,7 +3,7 @@
 | MacOS | levureFramework,levure.livecodescript  | Yes |
 | Windows | levureFramework,levure.livecodescript  | Yes |
 | iOS | levureFramework,../levure/framework/levure.livecodescript  | Yes (!) |
-| MacOS | levureFramework,../levure/framework/levure.livecodescript  | No |
+| Android | levureFramework,../levure/framework/levure.livecodescript  | No |
 
 
 
