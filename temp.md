@@ -1,4 +1,4 @@
-I updated to the current master and rebased packager and it is still not running the starter app on Android. I tried it on ios and it successfully runs the starter app on my iPad, but oddly enough it is showing the `levure/framework` path in the stackFiles, the same as Android.
+I updated to the current master and packager and it is still not running the starter app on Android. I tried it on ios and it successfully runs the starter app on my iPad, but oddly enough it is showing the `levure/framework` path in the stackFiles, the same as Android.
 
 Here is a summary:
 
