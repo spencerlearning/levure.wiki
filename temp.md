@@ -1,4 +1,6 @@
-I updated to the cumaster and the rebased packager and 
+I updated to the current master and rebased packager and it is still not running the starter app on Android. I tried it on ios and it successfully runs the starter app on my iPad, but oddly enough it is showing the `levure/framework` path in the stackFiles, the same as Android.
+
+Here is a summary:
 
 | Platform | `stackFiles` in standalone `openStack` | Runs app |
 | ---- | ----------- | ----- |
