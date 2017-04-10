@@ -1,4 +1,6 @@
-| Platform | stackFiles in standalone openStack | Runs app |
+I updated to the cumaster and the rebased packager and 
+
+| Platform | `stackFiles` in standalone `openStack` | Runs app |
 | ---- | ----------- | ----- |
 | MacOS | levureFramework,levure.livecodescript  | Yes |
 | Windows | levureFramework,levure.livecodescript  | Yes |
