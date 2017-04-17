@@ -1,4 +1,8 @@
-I tested preferences on Windows and found that the preferences file was put alongside the application data folder instead of inside the application data folder. My understanding is the preferences file should go in the root of the application data folder on all platforms except for MacOS. iOS preferences location may change later but for now
+I tested preferences on Windows and found that the preferences file was put alongside the application data folder instead of inside the application data folder. My understanding is the preferences file should go in the root of the application data folder on all platforms except for MacOS. iOS preferences location may change later but for now it also goes in the root of application data folder.
+
+In looking at the preferences folder code, it seems somewhat confusing (to me at least) and to duplicate a lot of the functionality of `levureApplicationDataFolder`. This PR uses `levureApplicationDataFolder` and simplifies the code for defining the preferences folder as the root of the application data folder for most platforms.
+
+
 
 
 I updated to the current master and packager and it is still not running the starter app on android. I tried it on ios and it successfully runs the starter app on my iPad, but oddly enough it is showing the `levure/framework` path in the stackFiles, the same as Android.
