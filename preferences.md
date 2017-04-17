@@ -9,7 +9,6 @@ On Macintosh OS X an external is used so you can set preferences using the OS X 
 * [Set default preferences values](#set-default-preferences-values)
 * [Set a preference to a value](#set-a-preference-to-a-value)
 * [Get a preference value](#get-a-preference-value)
-* [Notify your application when a preference value changes](#notify-your-application-when-a-preference-value-changes)
 
 ## Activate the preferences framework helper
 
@@ -29,30 +28,55 @@ helpers:
 
 You specify the preferences file name for the platforms your application supports in `app.yml`. For any platforms your application does not support just leave the `filename:` entry blank.
 
-**IMPORTANT:** Do not use quote marks around your strings in `app.yml`.
+IMPORTANT: Do not use quote marks around your strings in `app.yml`. Also, do not use any file extensions in your preferences file names (e.g. `.plist`). The correct file extensions are provided by the framework preferences helper.
 
 ```
 # app.yml
 
-preferences:
+preferences filename:
   user:
-    macos:
-      filename: My Mac OS Application Preferences
+    default:
+    macos: 
     windows:
-      filename: My Windows Application Preferences
-    ios:
-      filename: My iOS Application Preferences
-    android:
-      filename: My Android Application Preferences
     linux:
-      filename: My Linux Application Preferences
+    ios:
+    android:
+  shared:
+    default:
+    macos:
+    windows:
+    linux:
 ```
+
+### Examples
+
+You can set a default preferences filename for all platforms and then override it for specific platforms. So this:
+
+```
+preferences filename:
+  user:
+    default: My Application Preferences
+    macos: com.mycompany.myapplication
+    windows:
+    linux:
+    ios:
+    android: Preferences
+```
+
+Will cause your application to create and use these user preferences file names:
+
+| Platform | Preferences File Name |
+| ---- | ----------- |
+| Mac OS |  com.mycompany.myapplication |
+| Windows |  My Application Preferences |
+| iOS |  My Application Preferences |
+| Android |  Preferences |
 
 ## Set default preferences values
 
-You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `key: value` pairs, one preference per line.
+You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `name: value` pairs, one preference per line.
 
-**IMPORTANT:** Do not use quote marks around your strings in `prefs.yml`.
+IMPORTANT: Do not use quote marks around your strings in `prefs.yml`.
 
 ```
 my preference 1: my preference 1 default value
@@ -104,7 +128,3 @@ appGetPref(<pKey>)
 | Name | Description |
 |:---- |:----------- |
 | `pKey` |  Pass in name of preference whose value you want to get. |
-
-## Notify your application when a preference value changes
-
-TODO
