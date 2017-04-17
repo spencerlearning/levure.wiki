@@ -69,7 +69,7 @@ Will cause your application to create and use these user preferences file names:
 | ---- | ----------- |
 | Mac OS |  com.mycompany.myapplication |
 | Windows |  My Application Preferences |
-| Windows |  My Application Preferences |
+| Linux |  My Application Preferences |
 | iOS |  My Application Preferences |
 | Android |  Preferences |
 
