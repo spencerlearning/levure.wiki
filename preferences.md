@@ -26,7 +26,7 @@ helpers:
 
 ## Specify the preferences file name
 
-You specify the preferences file name for the platforms your application supports in `app.yml`. For any platforms your application does not support just leave the `filename:` entry blank.
+You specify the preferences file name for the platforms your application supports in `app.yml`. You can provide an optional default file name for all platforms and then override it for specific platforms.
 
 IMPORTANT: Do not use quote marks around your strings in `app.yml`.
 
@@ -50,7 +50,7 @@ preferences filename:
 
 ### Examples
 
-You can set a default preferences filename for all platforms and then override it for specific platforms. So this:
+You can set an optional default preferences filename for all platforms and then override it for specific platforms. So this:
 
 ```
 preferences filename:
