@@ -1,9 +1,9 @@
-@trevordevore What do you think about making it `preferences filename` instead of just `preferences`.  "Preferences" is pretty vague for the new user (is it referring to a folder, a file name, default values?). Adding `filename` makes it clear.
+@trevordevore What do you think about making it `preferences filename:` instead of just `preferences:`.  "Preferences" is pretty vague for the new user (is it referring to a folder, a file name, default values?). Adding `filename` makes it clear.
 
 Also,  a trivial thing, but you might consider moving `linux` below `windows` so the platform ordering is consistent with the `application data folder` section:
 
 ```
-preferences:
+preferences filename:
   user:
     default:
     macos:
@@ -24,7 +24,6 @@ to
 ```
 put "preferences filename` into tA[1]
 ```
-
 
 I updated to the current master and packager and it is still not running the starter app on android. I tried it on ios and it successfully runs the starter app on my iPad, but oddly enough it is showing the `levure/framework` path in the stackFiles, the same as Android.
 
