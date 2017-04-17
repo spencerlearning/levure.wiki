@@ -28,7 +28,7 @@ helpers:
 
 You specify the preferences file name for the platforms your application supports in `app.yml`. For any platforms your application does not support just leave the `filename:` entry blank.
 
-IMPORTANT: Do not use quote marks around your strings in `app.yml`. Also, do not use any file extensions in your preferences file names (e.g. `.plist`). The correct file extensions are provided by the framework preferences helper.
+IMPORTANT: Do not use quote marks around your strings in `app.yml`.
 
 ```
 # app.yml
