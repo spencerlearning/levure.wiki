@@ -1,4 +1,4 @@
-I tested preferences on Windows and found that the preferences file was put alongside the application data folder instead of inside the application data folder. My understanding is the preferences file should go in the root of the application data folder on all platforms except for MacOS. iOS preferences location may change later but for now it also is the root of application data folder.
+I tested preferences on Windows and found that the preferences file was put alongside the application data folder instead of inside the application data folder. My understanding is the preferences file should go in the root of the application data folder on all platforms except for MacOS. (iOS preferences location may change later but for now it is the root of application data folder.)
 
 In looking at the preferences folder code, it seems somewhat confusing (to me at least) and to duplicate a lot of the functionality of `levureApplicationDataFolder`. This PR uses `levureApplicationDataFolder` and simplifies the code for defining the preferences folder as the root of the application data folder for most platforms.
 
