@@ -130,8 +130,8 @@ To copy specific subfolders in nested folders in the `app` folder into the same 
   - app.livecodescript
   - standalone.livecode
   - :open_file_folder: nested_folder
-    - :file_folder: sub_folder_1
-    - :file_folder: sub_folder_2
+    - :file_folder: sub_folder_to_copy_1
+    - :file_folder: sub_folder_to_copy_2
     - :file_folder: sub_folder_to_exclude
 
 ...put this in the `copy files` section in `app.yml`:
@@ -140,10 +140,10 @@ To copy specific subfolders in nested folders in the `app` folder into the same 
 copy files:
   all platforms:
     1:
-      filename: ./nested_folder/sub_folder_1
+      filename: ./nested_folder/sub_folder_to_copy_1
       destination: ./nested_folder
     2:
-      filename: ./nested_folder/sub_folder_2
+      filename: ./nested_folder/sub_folder_to_copy_2
       destination: ./nested_folder
   macos:
   windows:
@@ -152,4 +152,4 @@ copy files:
   android:
 ```
 
-NOTE: The above settings will only copy `sub_folder_1` and `sub_folder_2` into the distribution build. The subfolder `sub_folder_to_exclude` will not be copied.
+NOTE: The above settings will only copy `sub_folder_to_copy_1` and `sub_folder_to_copy_2` into the distribution build. The subfolder `sub_folder_to_exclude` will not be copied.
