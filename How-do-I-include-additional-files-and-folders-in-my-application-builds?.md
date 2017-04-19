@@ -141,7 +141,7 @@ copy files:
   all platforms:
     1:
       filename: ./nested_folder/sub_folder_1
-      destination: ./nested\_folder
+      destination: ./nested_folder
     2:
       filename: ./nested_folder/sub_folder_2
       destination: ./nested_folder
