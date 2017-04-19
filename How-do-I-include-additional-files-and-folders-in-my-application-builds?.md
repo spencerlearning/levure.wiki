@@ -73,7 +73,7 @@ To copy specific files in nested folders in the `app` folder into the same relat
   - :open_file_folder: nested_folder_1
     - file_to_copy_1.ext
   - :open_file_folder: nested_folder_2
-    - :open_file_folder: nested_sub_folder
+    - :open_file_folder: sub_folder
       - file_to_copy_2.ext
 
 ...put this in the `copy files` section in `app.yml`:
@@ -85,8 +85,8 @@ copy files:
       filename: ./nested_folder_1/file_to_copy_1.ext
       destination: ./nested_folder_1
     2:
-      filename: ./nested_folder_2/nested_sub_folder/file_to_copy_2.ext
-      destination: ./nested_folder_2/nested_sub_folder
+      filename: ./nested_folder_2/sub_folder/file_to_copy_2.ext
+      destination: ./nested_folder_2/sub_folder
   macos:
   windows:
   linux:
