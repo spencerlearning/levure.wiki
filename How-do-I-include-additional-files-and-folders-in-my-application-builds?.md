@@ -16,11 +16,12 @@ To include additional files and folders in your application distribution builds,
 
 ## Examples
 
-* [Copy a file in the root of app folder](#copy-a-file-in-the-root-of-app-folder)
-* [Copy a file in a nested folder in app folder](#copy-a-file-in-a-nested-folder-in-app-folder)
-* [Copy a folder in the root of app folder](#copy-a-folder-in-the-root-of-app-folder)
+* [Include a file in the root of app folder](#include-a-file-in-the-root-of-app-folder)
+* [Include a file in a nested folder in app folder](#include-a-file-in-a-nested-folder-in-app-folder)
+* [Include a folder in the root of app folder](#include-a-folder-in-the-root-of-app-folder)
+* [Include specific subfolders in nested folders in app folder](#include-specific-subfolders-in-nested-folders-in-app-folder)
 
-## Copy a file in the root of app folder
+## Include a file in the root of app folder
 
 To copy a file in the root of the `app` folder into the same relative location in the distribution build...
 
@@ -60,7 +61,7 @@ copy files:
       filename: ./file\_to\_copy.ext
 ```
 
-## Copy a file in a nested folder in app folder
+## Include a file in a nested folder in app folder
 
 To copy files in nested folders in the `app` folder into the same relative locations in the distribution build...
 
@@ -92,7 +93,7 @@ copy files:
   android:
 ```
 
-## Copy a folder in the root of app folder
+## Include a folder in the root of app folder
 
 To copy a folder in the root of the app folder with all its contents, including subfolders, into the same relative location in the distribution build...
 
@@ -116,9 +117,9 @@ copy files:
   android:
 ```
 
-## Copy subfolders in nested folders in app folder
+## Include specific subfolders in nested folders in app folder
 
-To copy subfolders in nested folders in the `app` folder into the same relative locations in the distribution build...
+To copy specific subfolders in nested folders in the `app` folder into the same relative locations in the distribution build...
 
 - :open_file_folder: app
   - app.yml
