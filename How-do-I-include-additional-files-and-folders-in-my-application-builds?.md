@@ -21,15 +21,15 @@ To include additional files and folders in your application distribution builds,
 * [Include a folder in the root of app folder](#include-a-folder-in-the-root-of-app-folder)
 * [Include a subfolder in a nested folder in app folder](#include-a-subfolder-in-a-nested-folder-in-app-folder)
 
-## Include a file in the root of app folder
+## Include files in the root of app folder
 
-To copy a file in the root of the `app` folder into the same relative location in the distribution build...
+To copy specific files in the root of the `app` folder into the same relative location in the distribution build...
 
 - :open_file_folder: app
   - app.yml
   - app.livecodescript
   - standalone.livecode
-  - file\_to\_copy.ext
+  - file_to_copy_1.ext
 
 ...put this in the `copy files` section in `app.yml`:
 
@@ -37,55 +37,9 @@ To copy a file in the root of the `app` folder into the same relative location i
 copy files:
   all platforms:
     1:
-      filename: ./file\_to\_copy.ext
-  macos:
-  windows:
-  linux:
-  ios:
-  android:
-```
-
-To copy the file only on iOS and Android, do this:
-
-```
-copy files:
-  all platforms:
-  macos:
-  windows:
-  linux:
-  ios:
-    1:
-      filename: ./file\_to\_copy.ext
-  android:
-    1:
-      filename: ./file\_to\_copy.ext
-```
-
-## Include a file in a nested folder in app folder
-
-To copy files in nested folders in the `app` folder into the same relative locations in the distribution build...
-
-- :open_file_folder: app
-  - app.yml
-  - app.livecodescript
-  - standalone.livecode
-  - :open\_file\_folder: nested\_folder\_1
-    - file\_to\_copy_1.ext
-  - :open\_file\_folder: nested\_folder\_2
-    - :open\_file\_folder: nested\_sub\_folder
-      - file\_to\_copy_2.ext
-
-...put this in the `copy files` section in `app.yml`:
-
-```
-copy files:
-  all platforms:
-    1:
-      filename: ./nested\_folder\_1/file\_to\_copy_1.ext
-      destination: ./nested\_folder\_1
+      filename: ./file_to_copy_1.ext
     2:
-      filename: ./nested\_folder\_2/nested\_sub\_folder/file\_to\_copy_2.ext
-      destination: ./nested\_folder\_2/nested\_sub\_folder
+      filename: ./file_to_copy_2.ext
   macos:
   windows:
   linux:
@@ -93,15 +47,64 @@ copy files:
   android:
 ```
 
-## Include a folder in the root of app folder
+To copy specific files only on iOS and Android, do this:
 
-To copy a folder in the root of the app folder with all its contents, including subfolders, into the same relative location in the distribution build...
+```
+copy files:
+  all platforms:
+  macos:
+  windows:
+  linux:
+  ios:
+    1:
+      filename: ./file_to_copy_1.ext
+  android:
+    1:
+      filename: ./file_to_copy_2.ext
+```
+
+## Include files in nested folders in app folder
+
+To copy specific files in nested folders in the `app` folder into the same relative locations in the distribution build...
+
+- :open_file_folder: app
+  - app.yml
+  - app.livecodescript
+  - standalone.livecode
+  - :open_file_folder: nested_folder_1
+    - file_to_copy_1.ext
+  - :open_file_folder: nested_folder_2
+    - :open_file_folder: nested_sub_folder
+      - file_to_copy_2.ext
+
+...put this in the `copy files` section in `app.yml`:
+
+```
+copy files:
+  all platforms:
+    1:
+      filename: ./nested_folder_1/file_to_copy_1.ext
+      destination: ./nested_folder_1
+    2:
+      filename: ./nested_folder_2/nested_sub_folder/file_to_copy_2.ext
+      destination: ./nested_folder_2/nested_sub_folder
+  macos:
+  windows:
+  linux:
+  ios:
+  android:
+```
+
+## Include folders in the root of app folder
+
+To copy specific folders in the root of the app folder with all of their contents, including subfolders, into the same relative location in the distribution build...
 
 - :open\_file\_folder: app
   - app.yml
   - app.livecodescript
   - standalone.livecode
-  - :file_folder: folder\_to\_copy
+  - :file_folder: folder_to_copy_1
+  - :file_folder: folder_to_copy_2
 
 ...put this in the `copy files` section in `app.yml`:
 
@@ -109,7 +112,9 @@ To copy a folder in the root of the app folder with all its contents, including 
 copy files:
   all platforms:
     1:
-      filename: ./folder\_to\_copy
+      filename: ./folder_to_copy_1
+    2:
+      filename: ./folder_to_copy_2
   macos:
   windows:
   linux:
@@ -125,10 +130,10 @@ To copy specific subfolders in nested folders in the `app` folder into the same 
   - app.yml
   - app.livecodescript
   - standalone.livecode
-  - :open\_file\_folder: nested\_folder
-    - :file\_folder: sub\_folder\_1
-    - :file\_folder: sub\_folder\_2
-    - :file\_folder: sub\_folder\_3
+  - :open_file_folder: nested_folder
+    - :file_folder: sub_folder_1
+    - :file_folder: sub_folder_2
+    - :file_folder: sub_folder_3
 
 ...put this in the `copy files` section in `app.yml`:
 
@@ -136,14 +141,16 @@ To copy specific subfolders in nested folders in the `app` folder into the same 
 copy files:
   all platforms:
     1:
-      filename: ./nested\_folder/sub\_folder\_1
+      filename: ./nested_folder/sub_folder_1
       destination: ./nested\_folder
     2:
-      filename: ./nested\_folder/sub\_folder\_2
-      destination: ./nested\_folder
+      filename: ./nested_folder/sub_folder_2
+      destination: ./nested_folder
   macos:
   windows:
   linux:
   ios:
   android:
 ```
+
+NOTE: The above `copy files` settings will only copy `sub_folder_1` and `sub_folder_2` into the distribution build. The subfolder `sub_folder_3` will not be copied.
