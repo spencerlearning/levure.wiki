@@ -14,10 +14,10 @@ To include additional files and folders in your application builds, use the `cop
 
 ## Examples
 
-* [Include a file in the root of app folder](#include-a-file-in-the-root-of-app-folder)
-* [Include a file in a nested folder in app folder](#include-a-file-in-a-nested-folder-in-app-folder)
-* [Include a folder in the root of app folder](#include-a-folder-in-the-root-of-app-folder)
-* [Include a subfolder in a nested folder in app folder](#include-a-subfolder-in-a-nested-folder-in-app-folder)
+* [Include files in the root of app folder](#include-files-in-the-root-of-app-folder)
+* [Include files in nested folders in app folder](#include-files-in-nested-folders-in-app-folder)
+* [Include folders in the root of app folder](#include-folders-in-the-root-of-app-folder)
+* [Include specific subfolders in nested folders in app folder](#include-specific-subfolders-in-nested-folders-in-app-folder)
 
 ## Include files in the root of app folder
 
@@ -28,6 +28,7 @@ To copy specific files in the root of the `app` folder into the same relative lo
   - app.livecodescript
   - standalone.livecode
   - file_to_copy_1.ext
+  - file_to_copy_2.ext
 
 ...put this in the `copy files` section in `app.yml`:
 
