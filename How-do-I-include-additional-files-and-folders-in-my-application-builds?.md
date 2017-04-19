@@ -19,7 +19,7 @@ To include additional files and folders in your application distribution builds,
 * [Include a file in the root of app folder](#include-a-file-in-the-root-of-app-folder)
 * [Include a file in a nested folder in app folder](#include-a-file-in-a-nested-folder-in-app-folder)
 * [Include a folder in the root of app folder](#include-a-folder-in-the-root-of-app-folder)
-* [Include specific subfolders in nested folders in app folder](#include-specific-subfolders-in-nested-folders-in-app-folder)
+* [Include a subfolder in a nested folder in app folder](#include-a-subfolder-in-a-nested-folder-in-app-folder)
 
 ## Include a file in the root of app folder
 
