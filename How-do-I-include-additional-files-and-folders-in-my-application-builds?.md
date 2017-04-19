@@ -152,4 +152,4 @@ copy files:
   android:
 ```
 
-NOTE: The above `copy files` settings will only copy `sub_folder_1` and `sub_folder_2` into the distribution build. The subfolder `sub_folder_to_exclude` will not be copied.
+NOTE: The above settings will only copy `sub_folder_1` and `sub_folder_2` into the distribution build. The subfolder `sub_folder_to_exclude` will not be copied.
