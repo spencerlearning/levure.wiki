@@ -12,6 +12,8 @@ To include additional files and folders in your application builds, use the `cop
       android:
 ```
 
+IMPORTANT: Do not use the "Copy Files" pane in LiveCode Standalone Application Settings, because it may not copy nested folders and subfolders properly. Always use the `copy files` section in `app.yml` to include additional files and folders in your builds.
+
 ## Examples
 
 * [Include files in the root of app folder](#include-files-in-the-root-of-app-folder)
