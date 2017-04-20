@@ -1,4 +1,4 @@
-To include additional files and folders in your application builds, use the `copy files` section in `app.yml`:
+To include additional files and folders in your application builds, for example database and media files, use the `copy files` section in `app.yml`:
 
 ```
 # app.yml
