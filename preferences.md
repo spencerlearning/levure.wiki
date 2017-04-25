@@ -27,7 +27,7 @@ helpers:
 
 ## Make sure the application data folder is specified
 
-On all platforms except for `macos` the preferences file is stored in the application data folder (on `macos` the preferences file is stored in the standard `~/Library/Preferences` folder). Therefore you need to make sure the `application data folder` is specified in `app.yml` so the helper knows where to put the preferences file.
+On all platforms except for macOS the preferences file is stored in the application data folder (on macOS the preferences file is stored in the standard `~/Library/Preferences` folder). Therefore you need to make sure the `application data folder` is specified in `app.yml` so the helper knows where to put the preferences file.
 
 * [Learn about the application data folder](How-do-I-configure-my-application-data-storage-locations%3F)
 
