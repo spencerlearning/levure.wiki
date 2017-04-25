@@ -5,6 +5,7 @@ On Macintosh OS X an external is used so you can set preferences using the OS X 
 ## Contents
 
 * [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
+* [Make sure the application data folder is specified](#make-sure-the-application-data-folder-is-specified)
 * [Specify the preferences file name](#specify-the-preferences-file-name)
 * [Set default preferences values](#set-default-preferences-values)
 * [Set a preference to a value](#set-a-preference-to-a-value)
@@ -24,11 +25,17 @@ helpers:
     filename: {{FRAMEWORK}}/helpers/preferences
 ```
 
+## Make sure the application data folder is specified
+
+On all platforms except for `macos` the preferences file is stored in the application data folder (on macOS the preferences file is stored in the standard `~/Library/Preferences`folder). Therefore you need to specify the `application data folder` in `app.yml` so the helper knows where to put the preferences file.
+
+* [Learn about the application data folder](How-do-I-configure-my-application-data-storage-locations%3F)
+
 ## Specify the preferences file name
 
 You specify the preferences file name for the platforms your application supports in `app.yml`. You can provide an optional default file name for all platforms and then override it for specific platforms.
 
-The preferences file is stored in the folder returned by `levureApplicationDataFolder()` on all platforms except macOS, where it is stored in `~/Library/Preferences`, so you should specify only the name of the preferences file without any other path information.
+The preferences file is stored in the `application data folder` on all platforms except macOS, where it is stored in `~/Library/Preferences`, so you should specify only the name of the preferences file without any other path information.
 
 IMPORTANT: Do not use quote marks around your strings in `app.yml`.
 
@@ -55,12 +62,22 @@ preferences filename:
 You can set an optional default preferences filename for all platforms and then override it for specific platforms. So this:
 
 ```
+# app.yml
+
+application data folder:
+  user:
+    default: My Application/1.0
+    macos:
+    windows:
+    linux:
+    ios: com.mycompany.myapplication
+    android: My Application
 preferences filename:
   user:
-    default: com.mycompany.myapplication
-    macos:
-    windows: My Application.prefs
-    linux: My Application.prefs
+    default: My Application.prefs [this will be used for all platforms unless you override it]
+    macos: com.mycompany.myapplication [for macos do not add a file extension - a .plist extension is automatically added]
+    windows:
+    linux:
     ios:
     android:
 ```
@@ -69,11 +86,12 @@ Will cause your application to create and use these user preferences file names:
 
 | Platform | Preferences File Name |
 | ---- | ----------- |
-| Mac OS |  com.mycompany.myapplication |
-| Windows |  My Application Preferences |
-| Linux |  My Application Preferences |
-| iOS |  com.mycompany.myapplication |
-| Android |  com.mycompany.myapplication |
+| Mac OS | ~/Library/Preferences/com.mycompany.myapplication |
+| Windows | C:\Users\[username]\AppData\Roaming\My Application\1.0\My Application.prefs |
+| iOS | Library/Application Support/com.mycompany.myapplication/My Application.prefs |
+| Android | Documents/Application Support/My Application.prefs |
+
+
 
 ## Set default preferences values
 
