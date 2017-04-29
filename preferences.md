@@ -1,19 +1,19 @@
-Levure provides your LiveCode application with a preferences management system.
+The Logger helper provides an API for managing how debug messages are logged in an application. It provides the following features:
 
-On Macintosh OS X an external is used so you can set preferences using the OS X APIs. On Windows, Linux, iOS, and Android preferences are stored in a file containing data serialized using arrayEncode.
+* Sends log output to `console`, a file, or a field.
+* Optionally logs libURL messages, `put` statements with no target, `log` messages in LiveCode Builder modules, and messages logged using the `appLogMsg` command.
+* Allows regex patterns to be defined for replacing content in libURL messages. This allows you to remove sensitive data if need be.
 
 ## Contents
 
-* [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
-* [Make sure the application data folder is specified](#make-sure-the-application-data-folder-is-specified)
-* [Specify the preferences file name](#specify-the-preferences-file-name)
-* [Set default preferences values](#set-default-preferences-values)
-* [Set a preference to a value](#set-a-preference-to-a-value)
-* [Get a preference value](#get-a-preference-value)
+* [Activate the logger framework helper](#activate-the-logger-framework-helper)
+* [Configuring Logging](#configuring-logging)
+* [Logging your own messages](#logging-your-own-messages)
+* [API](#api)
 
-## Activate the preferences framework helper
+## Activate the Logger framework helper
 
-The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated for you in `app.yml`:
+To add the Logger helper to your application add it under the `helpers` section of the `app.yml` file:
 
 ```
 # app.yml
@@ -22,130 +22,241 @@ helpers:
   1:
     folder: ./helpers
   2:
-    filename: {{FRAMEWORK}}/helpers/preferences
+    filename: {{FRAMEWORK}}/helpers/logger
 ```
 
-## Make sure the application data folder is specified
+## Configuring Logging
 
-On all platforms except for macOS the preferences file is stored in the application data folder (on macOS the preferences file is stored in the standard `~/Library/Preferences` folder). Therefore you need to make sure the `application data folder` is specified in `app.yml` so the helper knows where to put the preferences file.
+You configure the Logger helper by specifying two settings:
 
-* [Learn about the application data folder](How-do-I-configure-my-application-data-storage-locations%3F)
+1. Which types of messages you would like to log.
+2. Where you would like messages to be logged.
 
-## Specify the preferences file name
+### Specifying which types of messages to log
 
-You specify the preferences file name for the platforms your application supports in `app.yml`. You can provide an optional default file name for all platforms and then override it for specific platforms.
+You can specify which categories of messages will be logged. The categories are `developer`, `network`, `msg`, and `extensions`.
 
-The preferences file is stored in the `application data folder` on all platforms except macOS, where it is stored in `~/Library/Preferences`, so you should specify only the name of the preferences file without any other path information.
+|  Category  |  Description  |
+|------------|---------------|
+| `developer` | messages logged with `appLogMsg`|
+| `network` | messages logged by libURL |
+| `msg` | `put` messages with no target |
+| `extensions` | `log` messages from LiveCode builder extensions. |
 
-IMPORTANT: Do not use quote marks around your strings in `app.yml`.
+There are two commands you can use to configure the types of messages to log:
 
-```
-# app.yml
+* `appSetLogTypes pTypes`: Pass in a comma-delimted list of types of messages to log.
+* `appAddLogType pType`: Specify that a specific type of message should be logged.
 
-preferences filename:
-  user:
-    default:
-    macos:
-    windows:
-    linux:
-    ios:
-    android:
-  shared:
-    default:
-    macos:
-    windows:
-    linux:
-```
-
-### Examples
-
-You can set an optional default preferences filename for all platforms and then override it for specific platforms. So this:
+You can also remove a type of message from logging by calling `appRemoveLogType pType`. `appGetLogTypes()` returns a CR-delimited list of types that are being logged.
 
 ```
-# app.yml
-
-application data folder:
-  user:
-    default: My Application/1.0
-    macos:
-    windows:
-    linux:
-    ios: com.mycompany.myapplication
-    android: My Application
-preferences filename:
-  user:
-    default: My Application.prefs [this will be used for all platforms unless you override it]
-    macos: com.mycompany.myapplication [for macos do not add a file extension - a .plist extension is automatically added]
-    windows:
-    linux:
-    ios:
-    android:
+# Only log developer and internet log messages
+appSetLogTypes "developer,network"
 ```
 
-Will cause your application to create and use these user preferences file names:
+### Specifying where to log messages
 
-| Platform | Preferences File Name |
-| ---- | ----------- |
-| Mac OS | ~/Library/Preferences/com.mycompany.myapplication |
-| Windows | C:\Users\[username]\AppData\Roaming\My Application\1.0\My Application.prefs |
-| iOS | Library/Application Support/com.mycompany.myapplication/My Application.prefs |
-| Android | Documents/Application Support/My Application.prefs |
+Call `appSetLogTarget pTarget` to specify where messages should be logged to. Set the target to `console`, `<filename>`, or the long id  of a field. If the value is empty then messages will be discarded without logging them anywhere.
 
-
-
-## Set default preferences values
-
-You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `name: value` pairs, one preference per line.
-
-IMPORTANT: Do not use quote marks around your strings in `prefs.yml`.
+Examples:
 
 ```
-my preference 1: my preference 1 default value
-my preference 2: 100
-my preference 3: true
+appSetLogTarget "console"
+appSetLogTarget specialFolderPath("desktop") & "/log_file.txt"
+sppSetLogTarget the long id of field "Log" of me
 ```
 
-## Set a preference to a value
+You can check where log messages are being sent using the `appGetLogTarget()` function.
 
-While your application is running you can set an application preference to a value with the `appSetPref` command. If the preference does not already exist, it will be created and set to the value.
+## Logging your own messages
+
+Call `appLogMsg pMsg` to log messages. Calls to `appLogMsg` can be added to your code to help troubleshoot issues in your application when it is running on a user's computer. Logging can be turned off by default but you provide a way for user's to turn logging on. When the user turns logging on in your application than all `appLogMsg` handler calls when add troubleshooting information to the log file.
+
+## Filtering network traffic
+
+Logging internet traffic can be useful when troubleshooting certain issues. You or your customers may have sensitive information the is passing through libURL. libURL log messages will run the regex filters specified using `appSetNetworkTrafficLogFilters` on any data prior to adding the data to the log. Use this feature to remove the sensitive data before it is ever stored in your log files.
+
+### Example:
 
 ```
-appSetPref "my preference name", "my preference value"
+# Remove username/password from url
+put ":\/\/[^:]*:([^@]*)@" & tab & "://USERNAME:PASSWORD@" into tFilter
+appSetNetworkTrafficLogFilters tFilter
 ```
 
-The full syntax is:
 
-```
-appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
-```
+You can see what the current filters are by calling the `appGetNetworkTrafficLogFilters()` function.
+
+## API
+
+- [appAddLogType](#appAddLogType)
+- [appGetLogTarget](#appGetLogTarget)
+- [appGetLogTypes](#appGetLogTypes)
+- [appGetNetworkTrafficLogFilters](#appGetNetworkTrafficLogFilters)
+- [appLogMsg](#appLogMsg)
+>
+- [appRemoveLogType](#appRemoveLogType)
+- [appSetLogTarget](#appSetLogTarget)
+- [appSetLogTypes](#appSetLogTypes)
+- [appSetNetworkTrafficLogFilters](#appSetNetworkTrafficLogFilters)
+
+
+<br>
+
+## <a name="appAddLogType"></a>appAddLogType
+
+**Type**: command
+
+**Syntax**: `appAddLogType <pType>`
+
+**Summary**: Start logging a specific message type.
+
+**Returns**: Empty
 
 **Parameters**:
 
 | Name | Description |
 |:---- |:----------- |
-| `pKey` |  Pass in name of preference to set. |
-| `pValue` |  Pass in value to set preference to. This can be a string or an array. |
-| `pUserOrShared` |  Pass in "shared" to set a pref in shared preferences. Leave empty for default behavior. |
-| `pType` |  Pass in "binary" to force pref to be stored as binary (OS X). By default if value contains NULL then it will be stored as binary. |
+| `pType` |  `developer`, `network`, `msg`, `extensions`. |
 
-## Get a preference value
+<br>
 
-While your application is running you can get a preference value with the `appGetPref` function.
+## <a name="appGetLogTarget"></a>appGetLogTarget
 
-```
-put appGetPref("my preference name") into tPreferenceValue
-```
+**Type**: function
 
-The syntax is:
+**Syntax**: `appGetLogTarget()`
 
-```
-appGetPref(<pKey>)
-```
+**Summary**: Returns the current target where log messages are sent.
 
-**Returns:** Value of a preference.
+**Returns**: empty, `console`, <filename>, or field reference
+
+<br>
+
+## <a name="appGetLogTypes"></a>appGetLogTypes
+
+**Type**: function
+
+**Syntax**: `appGetLogTypes()`
+
+**Summary**: Returns the types of messages that are being logged.
+
+**Returns**: Comma-delimited list
+
+<br>
+
+## <a name="appGetNetworkTrafficLogFilters"></a>appGetNetworkTrafficLogFilters
+
+**Type**: function
+
+**Syntax**: `appGetNetworkTrafficLogFilters()`
+
+**Summary**: Returns the list of filters that are being applied to libURL messages.
+
+<br>
+
+## <a name="appLogMsg"></a>appLogMsg
+
+**Type**: command
+
+**Syntax**: `appLogMsg <pMsg>`
+
+**Summary**: Logs a message. The message is of type `developer`.
+
+**Returns**: Error message
 
 **Parameters**:
 
 | Name | Description |
 |:---- |:----------- |
-| `pKey` |  Pass in name of preference whose value you want to get. |
+| `pMsg` |  The message to log. |
+
+<br>
+
+## <a name="appRemoveLogType"></a>appRemoveLogType
+
+**Type**: command
+
+**Syntax**: `appRemoveLogType <pType>`
+
+**Summary**: Stop logging a specific message type.
+
+**Returns**: Empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pType` |  `developer`, `network`, `msg`, `extensions`. |
+
+<br>
+
+## <a name="appSetLogTarget"></a>appSetLogTarget
+
+**Type**: command
+
+**Syntax**: `appSetLogTarget <pTarget>`
+
+**Summary**: Sets the field where log messages will be sent.
+
+**Returns**: Empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pTarget` |  `console`, <filename>, or field reference (e.g. <the long id field>). |
+
+**Description**:
+
+You can target the "console", a file, or a field. "console" writes the log message to `stdout`.
+
+<br>
+
+## <a name="appSetLogTypes"></a>appSetLogTypes
+
+**Type**: command
+
+**Syntax**: `appSetLogTypes <pTypes>`
+
+**Summary**: Set the type of messages to log.
+
+**Returns**: Empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pTypes` |  A comma-delimited list of types to log. `developer`, `network`, `msg`, `extensions`. |
+
+**Description**:
+
+Use this command to filter the types of messages that are logged.
+
+`developer`: Any message logged using `appLogMsg`.
+`network`: Messages logged by libURL.
+`msg`: Any `put` statements that do not have a target. E.g. `put "testing"`
+`extensions`: Messages logged by an extension using the `log` command in LiveCode Builder.
+
+<br>
+
+## <a name="appSetNetworkTrafficLogFilters"></a>appSetNetworkTrafficLogFilters
+
+**Type**: command
+
+**Syntax**: `appSetNetworkTrafficLogFilters <pFilters>`
+
+**Summary**: Registers regex filters that will be appliedd to libURL messages that are logged.
+
+**Returns**: Empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pFilters` |  A CR-delimited list of filters to apply to libURL messages. Each line is a tab-delimited list where item 1 is a regex pattern and item 2 is the value to use as a replacement. |
+
+**Description**:
+
+You can set network traffic log filters to remove sensitive data from logs that you generate.
