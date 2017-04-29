@@ -1,19 +1,19 @@
-The Logger helper provides an API for managing how debug messages are logged in an application. It provides the following features:
+Levure provides your LiveCode application with a preferences management system.
 
-* Sends log output to `console`, a file, or a field.
-* Optionally logs libURL messages, `put` statements with no target, `log` messages in LiveCode Builder modules, and messages logged using the `appLogMsg` command.
-* Allows regex patterns to be defined for replacing content in libURL messages. This allows you to remove sensitive data if need be.
+On Macintosh OS X an external is used so you can set preferences using the OS X APIs. On Windows, Linux, iOS, and Android preferences are stored in a file containing data serialized using arrayEncode.
 
 ## Contents
 
-* [Activate the logger framework helper](#activate-the-logger-framework-helper)
-* [Configuring Logging](#configuring-logging)
-* [Logging your own messages](#logging-your-own-messages)
+* [Activate the preferences framework helper](#activate-the-preferences-framework-helper)
+* [Specify the preferences file name](#specify-the-preferences-file-name)
+* [Set default preferences values](#set-default-preferences-values)
+* [Set a preference to a value](#set-a-preference-to-a-value)
+* [Get a preference value](#get-a-preference-value)
 * [API](#api)
 
-## Activate the Logger framework helper
+## Activate the preferences framework helper
 
-To add the Logger helper to your application add it under the `helpers` section of the `app.yml` file:
+The `levure/framework/helpers/preferences` helper provides an API for managing your application preferences. By default this helper is activated for you in `app.yml`:
 
 ```
 # app.yml
@@ -22,95 +22,219 @@ helpers:
   1:
     folder: ./helpers
   2:
-    filename: {{FRAMEWORK}}/helpers/logger
+    filename: {{FRAMEWORK}}/helpers/preferences
 ```
 
-## Configuring Logging
+## Specify the preferences file name
 
-You configure the Logger helper by specifying two settings:
+You specify the preferences file name for the platforms your application supports in `app.yml`. You can provide an optional default file name for all platforms and then override it for specific platforms.
 
-1. Which types of messages you would like to log.
-2. Where you would like messages to be logged.
+The preferences file is stored in the folder returned by `levureApplicationDataFolder()` on all platforms except macOS, where it is stored in `~/Library/Preferences`, so you should specify only the name of the preferences file without any other path information.
 
-### Specifying which types of messages to log
-
-You can specify which categories of messages will be logged. The categories are `developer`, `network`, `msg`, and `extensions`.
-
-|  Category  |  Description  |
-|------------|---------------|
-| `developer` | messages logged with `appLogMsg`|
-| `network` | messages logged by libURL |
-| `msg` | `put` messages with no target |
-| `extensions` | `log` messages from LiveCode builder extensions. |
-
-There are two commands you can use to configure the types of messages to log:
-
-* `appSetLogTypes pTypes`: Pass in a comma-delimted list of types of messages to log.
-* `appAddLogType pType`: Specify that a specific type of message should be logged.
-
-You can also remove a type of message from logging by calling `appRemoveLogType pType`. `appGetLogTypes()` returns a CR-delimited list of types that are being logged.
+IMPORTANT: Do not use quote marks around your strings in `app.yml`.
 
 ```
-# Only log developer and internet log messages
-appSetLogTypes "developer,network"
+# app.yml
+
+preferences filename:
+  user:
+    default:
+    macos:
+    windows:
+    linux:
+    ios:
+    android:
+  shared:
+    default:
+    macos:
+    windows:
+    linux:
 ```
 
-### Specifying where to log messages
+### Examples
 
-Call `appSetLogTarget pTarget` to specify where messages should be logged to. Set the target to `console`, `<filename>`, or the long id  of a field. If the value is empty then messages will be discarded without logging them anywhere.
-
-Examples:
+You can set an optional default preferences filename for all platforms and then override it for specific platforms. So this:
 
 ```
-appSetLogTarget "console"
-appSetLogTarget specialFolderPath("desktop") & "/log_file.txt"
-sppSetLogTarget the long id of field "Log" of me
+preferences filename:
+  user:
+    default: com.mycompany.myapplication
+    macos:
+    windows: My Application.prefs
+    linux: My Application.prefs
+    ios:
+    android:
 ```
 
-You can check where log messages are being sent using the `appGetLogTarget()` function.
+Will cause your application to create and use these user preferences file names:
 
-## Logging your own messages
+| Platform | Preferences File Name |
+| ---- | ----------- |
+| Mac OS |  com.mycompany.myapplication |
+| Windows |  My Application Preferences |
+| Linux |  My Application Preferences |
+| iOS |  com.mycompany.myapplication |
+| Android |  com.mycompany.myapplication |
 
-Call `appLogMsg pMsg` to log messages. Calls to `appLogMsg` can be added to your code to help troubleshoot issues in your application when it is running on a user's computer. Logging can be turned off by default but you provide a way for user's to turn logging on. When the user turns logging on in your application than all `appLogMsg` handler calls when add troubleshooting information to the log file.
+## Set default preferences values
 
-## Filtering network traffic
+You set default preferences values in a `prefs.yml` file that sits alongside `app.yml` in your `app` folder. You specify the default values by entering them as `name: value` pairs, one preference per line.
 
-Logging internet traffic can be useful when troubleshooting certain issues. You or your customers may have sensitive information the is passing through libURL. libURL log messages will run the regex filters specified using `appSetNetworkTrafficLogFilters` on any data prior to adding the data to the log. Use this feature to remove the sensitive data before it is ever stored in your log files.
-
-### Example:
+IMPORTANT: Do not use quote marks around your strings in `prefs.yml`.
 
 ```
-# Remove username/password from url
-put ":\/\/[^:]*:([^@]*)@" & tab & "://USERNAME:PASSWORD@" into tFilter
-appSetNetworkTrafficLogFilters tFilter
+my preference 1: my preference 1 default value
+my preference 2: 100
+my preference 3: true
 ```
 
+## Set a preference to a value
 
-You can see what the current filters are by calling the `appGetNetworkTrafficLogFilters()` function.
+While your application is running you can set an application preference to a value with the `appSetPref` command. If the preference does not already exist, it will be created and set to the value.
+
+```
+appSetPref "my preference name", "my preference value"
+```
+
+The full syntax is:
+
+```
+appSetPref <pKey>, <pValue>, <pUserOrShared>, <pType>
+```
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pKey` |  Pass in name of preference to set. |
+| `pValue` |  Pass in value to set preference to. This can be a string or an array. |
+| `pUserOrShared` |  Pass in "shared" to set a pref in shared preferences. Leave empty for default behavior. |
+| `pType` |  Pass in "binary" to force pref to be stored as binary (OS X). By default if value contains NULL then it will be stored as binary. |
+
+## Get a preference value
+
+While your application is running you can get a preference value with the `appGetPref` function.
+
+```
+put appGetPref("my preference name") into tPreferenceValue
+```
+
+The syntax is:
+
+```
+appGetPref(<pKey>)
+```
+
+**Returns:** Value of a preference.
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pKey` |  Pass in name of preference whose value you want to get. |
 
 ## API
 
-- [appAddLogType](#appAddLogType)
-- [appGetLogTarget](#appGetLogTarget)
-- [appGetLogTypes](#appGetLogTypes)
-- [appGetNetworkTrafficLogFilters](#appGetNetworkTrafficLogFilters)
-- [appLogMsg](#appLogMsg)
+- [appGetDefaultPrefs](#appGetDefaultPrefs)
+- [appGetPref](#appGetPref)
+- [appGetPreferenceFile](#appGetPreferenceFile)
+- [appPrefIsSet](#appPrefIsSet)
+- [appReloadPrefs](#appReloadPrefs)
 >
-- [appRemoveLogType](#appRemoveLogType)
-- [appSetLogTarget](#appSetLogTarget)
-- [appSetLogTypes](#appSetLogTypes)
-- [appSetNetworkTrafficLogFilters](#appSetNetworkTrafficLogFilters)
+- [appResetPrefs](#appResetPrefs)
+- [appSavePrefs](#appSavePrefs)
+- [appSetPref](#appSetPref)
 
 
 <br>
 
-## <a name="appAddLogType"></a>appAddLogType
+## <a name="appGetDefaultPrefs"></a>appGetDefaultPrefs
+
+**Type**: function
+
+**Syntax**: `appGetDefaultPrefs(<pUserOrShared>)`
+
+**Summary**: Returns the entire array of default preferences.
+
+**Returns**: Array representing YAML configuration store in `prefs.yml` and `prefs_shared.yml`
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+<br>
+
+## <a name="appGetPref"></a>appGetPref
+
+**Type**: function
+
+**Syntax**: `appGetPref(<pKey>,<pUserOrShared>)`
+
+**Summary**: Gets an application preference.
+
+**Returns**: value
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pKey` |  Name of preference to get. |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+<br>
+
+## <a name="appGetPreferenceFile"></a>appGetPreferenceFile
+
+**Type**: function
+
+**Syntax**: `appGetPreferenceFile(<pUserOrShared>)`
+
+**Summary**: Returns the file where preferences are stored.
+
+**Returns**: Filename or empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+**Description**:
+
+Returns the filename of the preference file. If an external is being used on OS X
+then empty will be returned.
+
+
+<br>
+
+## <a name="appPrefIsSet"></a>appPrefIsSet
+
+**Type**: function
+
+**Syntax**: `appPrefIsSet(<pKey>,<pUserOrShared>)`
+
+**Summary**: Checks if a preference has been set on the computer the application is running on.
+
+**Returns**: true/false
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pKey` |  Name of preference to check. |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+<br>
+
+## <a name="appReloadPrefs"></a>appReloadPrefs
 
 **Type**: command
 
-**Syntax**: `appAddLogType <pType>`
+**Syntax**: `appReloadPrefs <pUserOrShared>`
 
-**Summary**: Start logging a specific message type.
+**Summary**: Reloads preferences from the file on disk.
 
 **Returns**: Empty
 
@@ -118,51 +242,52 @@ You can see what the current filters are by calling the `appGetNetworkTrafficLog
 
 | Name | Description |
 |:---- |:----------- |
-| `pType` |  `developer`, `network`, `msg`, `extensions`. |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+**Description**:
+
+This handler will clear out any values that are stored internally and reloads
+preferences from the file on disk.
+
+Note that this command does nothing on OS X which handles preferences using Cocoa
+APIs.
+
 
 <br>
 
-## <a name="appGetLogTarget"></a>appGetLogTarget
-
-**Type**: function
-
-**Syntax**: `appGetLogTarget()`
-
-**Summary**: Returns the current target where log messages are sent.
-
-**Returns**: empty, `console`, <filename>, or field reference
-
-<br>
-
-## <a name="appGetLogTypes"></a>appGetLogTypes
-
-**Type**: function
-
-**Syntax**: `appGetLogTypes()`
-
-**Summary**: Returns the types of messages that are being logged.
-
-**Returns**: Comma-delimited list
-
-<br>
-
-## <a name="appGetNetworkTrafficLogFilters"></a>appGetNetworkTrafficLogFilters
-
-**Type**: function
-
-**Syntax**: `appGetNetworkTrafficLogFilters()`
-
-**Summary**: Returns the list of filters that are being applied to libURL messages.
-
-<br>
-
-## <a name="appLogMsg"></a>appLogMsg
+## <a name="appResetPrefs"></a>appResetPrefs
 
 **Type**: command
 
-**Syntax**: `appLogMsg <pMsg>`
+**Syntax**: `appResetPrefs <pUserOrShared>`
 
-**Summary**: Logs a message. The message is of type `developer`.
+**Summary**: Resets all values in in preferences to empty.
+
+**Returns**: Empty
+
+**Parameters**:
+
+| Name | Description |
+|:---- |:----------- |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+
+**Description**:
+
+Use this handler if you would like to reset all preferences to their default values as defined
+in `prefs.yml` and `prefs_shared.yml`.
+
+Note that on OS X this command currently does not work.
+
+
+<br>
+
+## <a name="appSavePrefs"></a>appSavePrefs
+
+**Type**: command
+
+**Syntax**: `appSavePrefs <pUserOrShared>`
+
+**Summary**: Saves preferences to disk.
 
 **Returns**: Error message
 
@@ -170,93 +295,31 @@ You can see what the current filters are by calling the `appGetNetworkTrafficLog
 
 | Name | Description |
 |:---- |:----------- |
-| `pMsg` |  The message to log. |
-
-<br>
-
-## <a name="appRemoveLogType"></a>appRemoveLogType
-
-**Type**: command
-
-**Syntax**: `appRemoveLogType <pType>`
-
-**Summary**: Stop logging a specific message type.
-
-**Returns**: Empty
-
-**Parameters**:
-
-| Name | Description |
-|:---- |:----------- |
-| `pType` |  `developer`, `network`, `msg`, `extensions`. |
-
-<br>
-
-## <a name="appSetLogTarget"></a>appSetLogTarget
-
-**Type**: command
-
-**Syntax**: `appSetLogTarget <pTarget>`
-
-**Summary**: Sets the field where log messages will be sent.
-
-**Returns**: Empty
-
-**Parameters**:
-
-| Name | Description |
-|:---- |:----------- |
-| `pTarget` |  `console`, <filename>, or field reference (e.g. <the long id field>). |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
 
 **Description**:
 
-You can target the "console", a file, or a field. "console" writes the log message to `stdout`.
+When setting preferences the preference is updated in memory. To permanently
+store changes on disk use this command.
+
 
 <br>
 
-## <a name="appSetLogTypes"></a>appSetLogTypes
+## <a name="appSetPref"></a>appSetPref
 
 **Type**: command
 
-**Syntax**: `appSetLogTypes <pTypes>`
+**Syntax**: `appSetPref <pKey>,<pValue>,<pUserOrShared>,<pType>`
 
-**Summary**: Set the type of messages to log.
+**Summary**: Sets an application preference.
 
-**Returns**: Empty
+**Returns**: error message
 
 **Parameters**:
 
 | Name | Description |
 |:---- |:----------- |
-| `pTypes` |  A comma-delimited list of types to log. `developer`, `network`, `msg`, `extensions`. |
-
-**Description**:
-
-Use this command to filter the types of messages that are logged.
-
-`developer`: Any message logged using `appLogMsg`.
-`network`: Messages logged by libURL.
-`msg`: Any `put` statements that do not have a target. E.g. `put "testing"`
-`extensions`: Messages logged by an extension using the `log` command in LiveCode Builder.
-
-<br>
-
-## <a name="appSetNetworkTrafficLogFilters"></a>appSetNetworkTrafficLogFilters
-
-**Type**: command
-
-**Syntax**: `appSetNetworkTrafficLogFilters <pFilters>`
-
-**Summary**: Registers regex filters that will be appliedd to libURL messages that are logged.
-
-**Returns**: Empty
-
-**Parameters**:
-
-| Name | Description |
-|:---- |:----------- |
-| `pFilters` |  A CR-delimited list of filters to apply to libURL messages. Each line is a tab-delimited list where item 1 is a regex pattern and item 2 is the value to use as a replacement. |
-
-**Description**:
-
-You can set network traffic log filters to remove sensitive data from logs that you generate.
+| `pKey` |  Name of preference to set. |
+| `pValue` |  Value to set preference to. This can be a string or an array. |
+| `pUserOrShared` |  Preferences category. "user" or "shared". Default is "user". |
+| `pType` |  Pass in "binary" to force pref to be stored as binary (OS X). By default if value contains NULL then it will be stored as binary. |
