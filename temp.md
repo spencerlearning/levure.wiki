@@ -19,7 +19,7 @@ On iOS, you cannot successfully build an application that has a folder named `re
 
 6. Now change the folder name to `assets` or any other name, update `copy files` in `app.yml`, and rebuild. It builds normally and everything is in the iOS bundle as expected.
 
-7. Now create a folder named `resources` inside the `assets` folder, add in a file so it isn't empty and rebuild. Everything works fine.
+7. Now create a folder named `resources` inside the `assets` folder, add in a file so it isn't empty, and rebuild. Everything works fine.
 
 Conclusion: On iOS you cannot have a folder named `resources` in the root of `app` folder. This issue does not occur with MacOS, Windows, or Android.
 
