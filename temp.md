@@ -14,7 +14,7 @@ You can set up a new application project using the Levure project creator, with 
 
 4. Click the _Create Levure Application_ button and select the folder you created in step 1.
 
-Three folders will be created in your applcation project folder: `app`, `builds`, and ` levure`. Your project folder now looks like this:
+Three folders will be created in your application project folder: `app`, `builds`, and ` levure`. Your project folder now looks like this:
 
 * :open_file_folder: your_application_project_folder
   - :file_folder: app
