@@ -1,10 +1,10 @@
-To get started with Levure you will need a copy of the LiveCode development environment. Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Then you are ready to create your first Levure application.
+To get started with Levure you will need a copy of the LiveCode development environment. Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Then you are ready to create a Levure application.
 
 ## Contents
 
 * [Get LiveCode](#get-livecode)
 * [Install Git (optional)](#install-git-optional)
-* [Create your first Levure application](#create-your-first-levure-application)
+* [Create a Levure application](#create-a-levure-application)
 
 ## Get LiveCode
 
@@ -22,7 +22,7 @@ The advantages of using Git to manage your development are:
 
 3. It allows you to use GitHub and take advantage of industry standard version control, collaboration, and documentation features.
 
-## Create your first Levure application
+## Create a Levure application
 
 To create your first Levure application, follow these instructions:
 
