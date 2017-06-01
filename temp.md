@@ -8,7 +8,7 @@ You can set up a new application project using the Levure project creator, with 
    go stack url "https://raw.githubusercontent.com/trevordevore/levure/master/utils/create-levure-application.livecode"
    ```
 
-   The application project creator stack will download and open in LiveCode on your computer.
+   The application project creator stack will download and open in LiveCode.
 
 3. In the project creator stack, if you are managing your application project with Git then check the _Use Git_ checkbox. If you are not using Git then leave the _Use Git_ box unchecked.
 
