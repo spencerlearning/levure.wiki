@@ -22,7 +22,7 @@ The advantages of using Git to manage your development are:
 
 3. It allows you to use GitHub and take advantage of industry standard version control, collaboration, and documentation features.
 
-## Set up your first Levure project
+## Create your first Levure application
 
 To create your first Levure application, follow these instructions:
 
