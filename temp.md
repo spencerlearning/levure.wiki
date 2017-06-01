@@ -26,4 +26,4 @@ The advantages of using Git to manage your development are:
 
 To create your first Levure application, follow these instructions:
 
-* [Create an application](Create-an-Application)
+* [Creating an application](Creating-an-Application)
