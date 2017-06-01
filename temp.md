@@ -1,29 +1,57 @@
-To get started with Levure you will need a copy of the LiveCode development environment. Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Then you are ready to create a Levure application.
+You can set up a new project using the Levure project creator, with or without Git.
 
-## Contents
+1. Create a new folder for your project.
 
-* [Get LiveCode](#get-livecode)
-* [Install Git (optional)](#install-git-optional)
-* [Create a Levure application](#create-a-levure-application)
+2. In the LiveCode development environment, enter this command in the Message Box:
 
-## Get LiveCode
+   ```
+   go stack url "https://raw.githubusercontent.com/trevordevore/levure/master/utils/create-levure-application.livecode"
+   ```
 
-You can get LiveCode at [livecode.com](http://www.livecode.com) (commercial version) or [livecode.org](http://www.livecode.org) (community edition). Levure works with all editions of LiveCode 8 and higher.
+   The project creator stack will download and open in LiveCode on your computer.
 
-## Install Git (optional)
+3. In the project creator stack, if you are managing your project with Git then check the _Use Git_ checkbox. If you are not using Git then leave the _Use Git_ box unchecked.
 
-Git is not required to use Levure, however Levure works well with Git and GitHub. If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+4. Click the _Create Levure Application_ button and select the folder you created in step 1.
 
-The advantages of using Git to manage your development are:
+Three folders will be created in your project folder: `app`, `builds`, and ` levure`. Your project folder now looks like this:
 
-1. It makes it easy to keep the Levure framework updated to the latest version.
+* :open_file_folder: your_project_folder
+  - :file_folder: app
+  - :file_folder: builds
+  - :file_folder: levure
 
-2. It allows you to enjoy the proven benefits of version control to manage your application development.
+### Your app folder
 
-3. It allows you to use GitHub and take advantage of industry standard version control, collaboration, and documentation features.
+Your `app` folder is where you develop your application. The project creator provides you with an application skeleton to use as a starting point.
 
-## Create a Levure application
+To try it out, in a new instance of LiveCode open the `standalone.livecode` stack in the `app` folder and click the button in the stack to load the sample window.
 
-To create your first Levure application, follow these instructions:
+* [Learn about your app folder](Your-App-Folder)
 
-* [Creating an application](Creating-an-Application)
+### The builds folder
+
+The `builds` folder is where Levure puts your application distribution builds.
+
+* [Learn about your builds folder](Builds-Folder)
+
+### The levure folder
+
+The `levure` folder holds the Levure framework and framework helpers.
+
+* [Learn about the levure folder](Levure-Folder)
+* [Learn how to update the levure folder](Updating-Levure)
+
+## If you checked the Use Git checkbox
+
+If you checked the _Use Git_ checkbox then the project creator automatically performed some additional actions:
+
+1. A new Git repository was created in your project folder.
+
+2. The `levure` folder was added as a Git submodule for easy updating.
+
+3. A `.gitignore` file was added to the project folder.
+
+<br>
+
+__NEXT:__ [Loading the Application in the IDE](Loading-the-Application-in-the-IDE)
