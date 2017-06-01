@@ -1,25 +1,29 @@
-On iOS, you cannot successfully build an application that has a folder named `resources` in the root of the `app` folder.
+To get started with Levure, you will need a copy of the LiveCode development environment. Optionally, if you want to use Git to manage your application development then you will need to have Git installed on your computer. Then you can create your first Levure application.
 
-1. Follow the wiki instructions to [create a new project from master](https://github.com/trevordevore/levure/wiki/Set-Up-Your-Project-Folder).
+## Contents
 
-2. Create a folder named `resources` in the root of the `app` folder alongside `app.yml` and put a file in the folder.
+* [Get LiveCode](#get-livecode)
+* [Install Git (optional)](#install-git-optional)
+* [Set up your first Levure project](#set-up-your-first-levure-project)
 
-3. Add the folder to `copy files` in `app.yml`:
+## Get LiveCode
 
-```
-    copy files:
-      all platforms:
-        1:
-          filename: ./resources
-```
+You can get LiveCode at [livecode.com](http://www.livecode.com) (commercial version) or [livecode.org](http://www.livecode.org) (community edition). Levure works with all editions of LiveCode 8 and higher.
 
-4. In Standalone Application Settings accept defaults except iOS is the only platform selected.
+## Install Git (optional)
 
-5. In message box, run `levurePackageApplication "beta"`. It builds much quicker than normal. Look at the contents of the generated iOS bundle. It is empty except for a single file.
+Git is not required to use Levure, however Levure work well with Git and GitHub. If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-6. Now change the folder name to `assets` or any other name, update `copy files` in `app.yml`, and rebuild. It builds normally and everything is in the iOS bundle as expected.
+The advantages of using Git to manage your development are:
 
-7. Now create a folder named `resources` inside the `assets` folder, add in a file so it isn't empty, and rebuild. Everything works fine.
+1. It makes it easy to keep the Levure framework updated to the latest version.
 
-Conclusion: On iOS you cannot have a folder named `resources` in the root of `app` folder. This issue does not occur with MacOS, Windows, or Android.
+2. It allows you to enjoy the proven benefits of version control to manage your application development.
 
+3. It allows you to use GitHub and take advantage of industry standard version control, collaboration, and documentation features.ge
+
+## Set up your first Levure project
+
+To get started with your first Levure project, follow these instructions:
+
+* [Set up your project folder](Set-Up-Your-Project-Folder)
