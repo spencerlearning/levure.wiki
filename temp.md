@@ -1,57 +1,25 @@
-You can create a new application project using the Levure project creator, with or without Git.
+After you have [created a new application](Creating-an-Application), you can load it into the LiveCode IDE.
 
-1. Create a new folder for your application project.
+To load a Levure application in the LiveCode IDE, open the `app/standalone.livecode` stack, switch to the __Browse__ tool, and click the _Open Application_ button. The Levure framework will be activated and the application will be loaded into the IDE.
 
-2. In the LiveCode development environment, enter this command in the Message Box:
+If you haven't made any changes to the `app` folder that was created then the Sample Window stack will open.
 
-   ```
-   go stack url "https://raw.githubusercontent.com/trevordevore/levure/master/utils/create-levure-application.livecode"
-   ```
+Open your LiveCode Project Browser (Tools > Project Browser) and view the open stacks. The list of open stacks should look something like this:
 
-   The application project creator stack will download and open in LiveCode.
+* app
+* Levure Sample Window Card Behavior
+* LevureFramework
+* LevureSampleWindow
+* LevureStandalone
 
-3. In the project creator stack, if you are managing your application project with Git then check the _Use Git_ checkbox. If you are not using Git then leave the _Use Git_ box unchecked.
+The two Sample Window stacks will be replaced by your stacks when you develop your application. The three remaining stacks are the core of the Levure framework:
 
-4. Click the _Create Levure Application_ button and select the folder you created in step 1.
+* app
+* LevureFramework
+* LevureStandalone
 
-Three folders will be created in your application project folder: `app`, `builds`, and ` levure`. Your project folder now looks like this:
-
-* :open_file_folder: your_application_project_folder
-  - :file_folder: app
-  - :file_folder: builds
-  - :file_folder: levure
-
-### Your app folder
-
-Your `app` folder is where you develop your application. The project creator provides you with an application skeleton to use as a starting point.
-
-To try it out, in a new instance of LiveCode open the `standalone.livecode` stack in the `app` folder and click the button in the stack to load the sample window.
-
-* [Learn about your app folder](Your-App-Folder)
-
-### The builds folder
-
-The `builds` folder is where Levure puts your application distribution builds.
-
-* [Learn about your builds folder](Builds-Folder)
-
-### The levure folder
-
-The `levure` folder holds the Levure framework and framework helpers.
-
-* [Learn about the levure folder](Levure-Folder)
-* [Learn how to update the levure folder](Updating-Levure)
-
-## If you checked the Use Git checkbox
-
-If you checked the _Use Git_ checkbox then the project creator automatically performed some additional actions:
-
-1. A new Git repository was created in your project folder.
-
-2. The `levure` folder was added as a Git submodule for easy updating.
-
-3. A `.gitignore` file was added to the project folder.
+Now that you have created an application and opened it in the IDE you can learn more about [the makeup](Makeup-of-a-Levure-Application) of an application built with Levure.
 
 <br>
 
-__NEXT:__ [Loading the Application in the IDE](Loading-the-Application-in-the-IDE)
+__NEXT:__ [Makeup of a Levure Application](Makeup-of-a-Levure-Application)
