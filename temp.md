@@ -12,7 +12,7 @@ You can get LiveCode at [livecode.com](http://www.livecode.com) (commercial vers
 
 ## Install Git (optional)
 
-Git is not required to use Levure, however Levure work well with Git and GitHub. If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+Git is not required to use Levure, however Levure works well with Git and GitHub. If you don't already have Git installed on your computer, follow these [installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
 The advantages of using Git to manage your development are:
 
