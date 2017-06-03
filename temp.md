@@ -2,9 +2,9 @@ A Levure application always employs four core files when it is running: three Li
 
 | File Name | Stack Name |
 | -------- | ----------- |
-| app.livecodescript | app |
-| levure.livecodescript | LevureFramework |
 | standalone.livecode | LevureStandalone |
+| levure.livecodescript | LevureFramework |
+| app.livecodescript | app |
 | app.yml |   |
 
 Let's look at each of these core files:
