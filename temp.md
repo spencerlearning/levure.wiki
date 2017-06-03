@@ -1,86 +1,114 @@
-A Levure application employs four core files when it is running: three LiveCode stacks and a YAML text file named `app.yml`. Each core stack has a file name that you see in your application project folder and a stack name that is used when the stack is open in your application.
+Once you have created an application you can start adding content to it. The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
 
-| File Name | Stack Name |
-| -------- | ----------- |
-| standalone.livecode | LevureStandalone |
-| levure.livecodescript | LevureFramework |
-| app.livecodescript | app |
-| app.yml |   |
+Note that currently if you add, remove, or move files or folders around you will need to restart the LiveCode IDE.
 
-Let's look at each of these core files:
+## Contents
 
-## LevureStandalone
+* [Adding a user interface stack](#adding-a-user-interface-stack)
+* [Opening a stack when the application launches](#opening-a-stack-when-the-application-launches)
+* [Adding a library](#adding-a-library)
+* [Adding frontscripts or backscripts](#adding-frontscripts-or-backscripts)
+* [Adding externals](#adding-externals)
 
-`LevureStandalone` is the stack name of the `standalone.livecode` stack file you run to start your application. The standalone file can be either `standalone.livecode` in development or a standalone executable built from `standalone.livecode`.
+## Adding a user interface stack
 
-The purpose of `LevureStandalone` is to load the `LevureFramework` stack as a behavior. This is why you must always start a Levure application with the standalone. Once `LevureFramework` is loaded it takes over and handles the application startup from there.
+The `ui` folder is where all stacks that can be displayed to the end user are stored. To add a user interface stack to your application do the following:
 
-If you like, you can rename `LevureStandalone` to something else. For example, you could rename it to `MyAppStandalone` where `MyApp` is the name of your application.
+1. Create a folder in the `ui` folder that describes the stack(s) you want to add.
+2. Create one or more stacks and place them in the folder you just created.
 
-* [Learn about LevureStandalone](standalone.livecode)
+The next time you open your application in the LiveCode IDE you can reference the stacks by name in order to open them. Here is an example of what the `ui` folder would look like with with a stack in it:
 
-## LevureFramework
+* :open_file_folder: app
+  * :open_file_folder: ui
+    - :file_folder: document_editor
+      - document_editor.livecode
 
-The `LevureFramework` script-only stack has the primary framework functionality. When you start an application with the standalone, `LevureFramework` is opened as a behavior of `LevureStandalone` and is put into the message path as a global library with `start using`. You interact with `LevureFramework` handlers and functions through the [Levure API](Levure-API).
+If you plan on using version control software or prefer to edit your LiveCode scripts in a text editor then there are some additional steps:
 
-When `LevureFramework` is first loaded it manages the startup of your application by performing a series of actions:
+1. Create a `behaviors` folder inside of the folder you created in step 1.
+2. Store the scripts used in the ui stacks in the `behaviors` folder as script only stacks. Use the extension `.livecodescript`. The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
+3. In the LiveCode IDE open the user interface stack and open the stack property inspector. Navigate to the **Stack Files** tab and add the script only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script only stacks when opening the user interface stack.
+4. Assign the script only stacks as the **behavior** of the appropriate controls in your user interface stack.
 
-1. Load the contents of the `app.yml` file into an array so its configuration settings are accessible to the framework.
+Here is an example of what the end result looks like in the file system:
 
-2. Load `app.livecodescript` which has the stack name `app` in memory.
+* :open_file_folder: app
+  * :open_file_folder: ui
+    - :file_folder: document_editor
+      - document_editor.livecode
+      - :file_folder: behaviors
+        - card.livecodescript
+        - stack.livecodescript
 
-3. Load any externals specified in `app.yml`.
+While this is a bit of work to set up, you can now track changes made to your scripts using version control software. In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
-4. Load any helpers specified in `app.yml` whose `preload` property is true. Any helper included with the framework is preloaded.
+[Learn more](ui) about `ui` components
 
-5. Create application data folders as specified in `app.yml`.
+## Opening a stack when the application launches
 
-6. Dispatch `PreloadApplication` to the `app` stack.
+To open a stack when the application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
 
-7. Load remaining application assets as specified in `app.yml`. Extensions, libraries, backscripts, frontscripts are loaded into memory. UI stacks are added to list of stackFiles of the `app` stack.
+Example:
 
-8. Dispatch `InitializeApplication` to `app` stack.
+```
+on OpenApplication
+  go stack "Document Editor"
+end OpenApplication
+````
 
-9. Dispatch `OpenApplication` to `app` stack.
+## Adding a library
 
-* [Learn about LevureFramework](levure.livecodescript)
+To add a library to the application add the stack or script only stack directly to the `app/libraries` folder. The next time you open your application in the IDE any stacks in the `app/libraries` folder will be put in use and all public handlers will be in the LiveCode message path.
 
-## app
+* :open_file_folder: app
+  * :open_file_folder: libraries
+    - my_common_handlers.livecodescript
 
-The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application. The `app` stack receives messages from `LevureFramework` during application startup and shutdown.
+[Learn more](libraries) about `library` components
 
-During startup, `LevureFramework` sends `app` a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your application initialization operations.
+## Adding frontscripts or backscripts
 
-### PreloadApplication
+You can add frontscripts and backscripts by adding a stack or script only stack to the `app/frontscripts` and `app/backscripts` folders respectively.
 
-The `PreloadApplication` handler in `app` is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
+[Learn more](frontscripts-and-backscripts) about `frontscripts` and `backscripts` components
 
-### InitializeApplication
+## Adding externals
 
-The `InitializeApplication` handler in `app` is where you perform initialization operations that need to happen before your UI stack is opened. At this point all your application stacks specified in `app.yml`, except for your UI components, are loaded.
+Externals are often part of the LiveCode IDE and added to your standalones using the standalone builder settings. If your application uses custom externals that you would like to handle independetly of the IDE then you can load them by creating a **helper**.
 
-### OpenApplication
+1. In the `app/helpers` folder create a folder named `externals`.
+2. Place all of the externals required by your application in the `externals` folder.
+3. Create a `helper.yml` file in the `externals` folder.
+4. Configure the `helper.yml` file to load the externals.
 
-The `OpenApplication` handler in `app` is where you open your visible UI stack. Startup and initialization is finished.
+Your folder structure should look something like this:
 
-### PreShutdownApplication
+* :open_file_folder: app
+  * :open_file_folder: helpers
+    - :open_file_folder: externals
+      - helper.yml
+      - my_external.bundle
+      - my_external.dll
+      - my_external.so
 
-`LevureFramework` sends `app` the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in `app` is where you perform any cleanup operations before shutdown.
+The `helper.yml` file should look something like the example below. Note that the `name` property is the value from the external that appears in the `externalPackages` property when the external is loaded.
 
-* [Learn about the app stack](app.livecodescript)
+```
+externals:
+  macos:
+    - filename: my_external.bundle
+      name: my_external
+  windows:
+    - filename: my_external.dll
+      name: my_external
+  linux:
+    - filename: my_external.so
+      name: my_external
+```
 
-## app.yml
-
-The `app.yml` file is a YAML text file where you specify all the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). To modify this file for your application, you will use the text editor of your choice.
-
-`LevureFramework` reads the settings in `app.yml` into an array when your application first starts up. `LevureFramework` then uses these settings when loading your application as well as when packaging your application for distribution.
-
-In `app.yml` you specify your application UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded. You can also specify any extensions and externals to be used and define settings for building and packaging your application distributions.
-
-You can also add your own arbitrary custom settings to the `app.yml` file. Any settings you add will be available via the `levureAppGet()` function.
-
-* [Learn about app.yml](app.yml)
+[Learn more](helpers) about `helpers` components
 
 <br>
 
-__NEXT:__ [Adding to an Application](Adding-to-an-Application)
+__NEXT:__ [Updating Levure](Updating-Levure)
