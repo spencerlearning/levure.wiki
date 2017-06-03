@@ -1,4 +1,4 @@
-The Levure framework is a system of three LiveCode stacks and one YAML text file. Each stack has a file name that you see in your application project folder and a stack name that is used when the stack is open in your application.
+A Levure application always employs four core files when it is running: three LiveCode stacks and a YAML text file named `app.yml`. Each core stack has a file name that you see in your application project folder and a stack name that is used when the stack is open in your application.
 
 | File Name | Stack Name |
 | -------- | ----------- |
@@ -7,7 +7,7 @@ The Levure framework is a system of three LiveCode stacks and one YAML text file
 | standalone.livecode | LevureStandalone |
 | app.yml |   |
 
-Let's look at each part of the system:
+Let's look at each one of these core files:
 
 ## LevureStandalone
 
