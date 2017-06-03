@@ -1,4 +1,4 @@
-Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application.
+Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application in [your app folder](Your-App-Folder).
 
 1. Edit and customize your `app.yml` text file.
 
