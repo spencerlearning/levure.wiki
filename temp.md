@@ -1,4 +1,15 @@
-Once you have created an application you can start adding content to it. The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
+Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application.
+
+1. Edit and customize your `app.yml` text file.
+
+2. Add your user interface (UI) stacks and associated behaviors into the `app/ui` folder.
+
+3. Customize your `app.livecodescript` script to load your UI stack(s) on application startup.
+
+4. Add your libraries, frontscripts, backscripts, behaviors, etc.
+
+
+ The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
 
 Note that currently if you add, remove, or move files or folders around you will need to restart the LiveCode IDE.
 
