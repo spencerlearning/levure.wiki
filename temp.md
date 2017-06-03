@@ -7,7 +7,7 @@ A Levure application always employs four core files when it is running: three Li
 | standalone.livecode | LevureStandalone |
 | app.yml |   |
 
-Let's look at each one of these core files:
+Let's look at each of these core files:
 
 ## LevureStandalone
 
