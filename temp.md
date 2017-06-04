@@ -1,6 +1,6 @@
 Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application in [your app folder](Your-App-Folder).
 
-The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder and the settings in `app.yml`. It is important to note that when you add, remove, or move files or folders around you will need to restart the LiveCode IDE and reload your application with `standalone.livecode` for the changes to take effect.
+The Levure framework automatically loads stacks for you based on where the stack files are stored in your `app` folder and the settings in `app.yml`. It is important to note that whenever you add, remove, or move files or folders around you will need to restart the LiveCode IDE and reload your application with `standalone.livecode` for the changes to take effect.
 
 
 ## Steps in building your application
