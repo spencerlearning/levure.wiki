@@ -147,4 +147,4 @@ TODO
 
 <br>
 
-__NEXT:__ [Packaging your application](packager)
+__NEXT:__ [Packaging Your Application](packager)
