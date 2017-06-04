@@ -144,7 +144,3 @@ TODO
 ## Add other assets
 
 TODO
-
-<br>
-
-__NEXT:__ [Updating Levure](Updating-Levure)
