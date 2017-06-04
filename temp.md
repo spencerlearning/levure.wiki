@@ -101,7 +101,7 @@ You can add frontscripts and backscripts by adding a stack or script only stack 
 
 TODO
 
-## Adding externals
+## Add externals
 
 Externals are often part of the LiveCode IDE and added to your standalones using the standalone builder settings. If your application uses custom externals that you would like to handle independetly of the IDE then you can load them by creating a **helper**.
 
