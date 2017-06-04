@@ -2,7 +2,8 @@ Once you have [created an application project](Creating-an-Application) with the
 
 ## Steps in building your application
 
-* [Configure application data folder in app.yml](application-data-folder)
+* [Specify application data folder in app.yml](application-data-folder)
+* [Specify preferences filename in app.yml](preferences-filename)
 * [Adding a user interface stack](#adding-a-user-interface-stack)
 * [Opening a stack when the application launches](#opening-a-stack-when-the-application-launches)
 * [Adding a library](#adding-a-library)
