@@ -4,11 +4,11 @@ The Levure framework automatically loads stacks for you based on where the stack
 
 ## Steps in building your application
 
-* [Set application data folder in app.yml](#set-application-data-folder-in-app.yml)
-* [Set preferences filename in app.yml](#set-preferences-filename-in-app.yml)
+* [Set application data folder in app.yml](#set-application-data-folder-in-appyml)
+* [Set preferences filename in app.yml](#set-preferences-filename-in-appyml)
 * [Add a user interface stack](#add-a-user-interface-stack)
 * [Open the user interface stack when application launches](#open-the-user-interfacee-stack-when-application-launches)
-* [Customize app.livecodescript](#customize-app.livecodescript)
+* [Customize app.livecodescript](#customize-applivecodescript)
 >
 * [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
 * [Add helpers](#add-helpers)
