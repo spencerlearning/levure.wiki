@@ -144,3 +144,7 @@ TODO
 ## Add other assets
 
 TODO
+
+<br>
+
+__NEXT:__ [Packaging your application](packager)
