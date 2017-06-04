@@ -2,22 +2,17 @@ Once you have [created an application project](Creating-an-Application) with the
 
 ## Steps in building your application
 
+* [Specify application name and version in app.yml](application-data-folder)
 * [Specify application data folder in app.yml](application-data-folder)
 * [Specify preferences filename in app.yml](preferences-filename)
-* [Adding a user interface stack](#adding-a-user-interface-stack)
-* [Opening a stack when the application launches](#opening-a-stack-when-the-application-launches)
-* [Adding a library](#adding-a-library)
-* [Adding frontscripts or backscripts](#adding-frontscripts-or-backscripts)
-* [Adding externals](#adding-externals)
+* [Add user interface stack](#add-user-interface-stacks)
+* [Open user interface stack when application launches](#opening-a-stack-when-the-application-launches)
+* [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
+* [Add helpers](#add-helpers)
+* [Add externals](#add-externals)
+* [Add extensions](#add-extensions)
+* [Add other assets](#add-assets)
 
-
-1. Edit and customize your `app.yml` text file.
-
-2. Add your user interface (UI) stacks and associated behaviors into the `app/ui` folder.
-
-3. Customize your `app.livecodescript` script to load your UI stack(s) on application startup.
-
-4. Add your libraries, frontscripts, backscripts, behaviors, etc.
 
 
  The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
