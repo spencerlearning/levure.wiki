@@ -2,10 +2,11 @@ Once you have [created an application project](Creating-an-Application) with the
 
 ## Steps in building your application
 
-* [Set application data folder in app.yml](set-basic-app.yml-values)
-* [Set preferences filename in app.yml](#application-data-folder)
-* [Add user interface stack](#add-user-interface-stacks)
-* [Open user interface stack when application launches](#opening-a-stack-when-the-application-launches)
+* [Set application data folder in app.yml](#set-application-data-folder-in-app.yml)
+* [Set preferences filename in app.yml](#set-preferences-filename-in-app.yml)
+* [Add user interface stack](#add-user-interface-stack)
+* [Open user interface stack when application launches](#open-user-interfacee-stack-when-application-launches)
+* [Customize app.livecodescript](#customize-app.livecodescript)
 >
 * [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
 * [Add helpers](#add-helpers)
@@ -13,12 +14,21 @@ Once you have [created an application project](Creating-an-Application) with the
 * [Add extensions](#add-extensions)
 * [Add other assets](#add-assets)
 
-## Set basic app.yml values
+## Set application data folder in app.yml
 
-A first step in building your application is to set some basic values in your `app.yml` file using a text editor.
+A common first step in building your application is to set the `application data folder` value in the `app.yml` file. This is required if you are using preferences in your application.
 
-* name and version number
-* application data folder
+* [Learn about setting the application data folder](application-data-folder)
+
+## Set application data folder in app.yml
+
+A common first step in building your application is to set the `application data folder` value in the `app.yml` file. This is required if you are using preferences in your application.
+
+* [Learn about setting the application data folder](application-data-folder)
+
+## Set preferences filename in app.yml
+
+After setting the `application data folder` you can set the `preferences filename` value in `app.yml`. If you leave this value blank your application will not support preferences.
 
 
  The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
