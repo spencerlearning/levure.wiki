@@ -34,7 +34,7 @@ User interface (UI) stacks are visible binary LiveCode stacks that your user int
 
 When you first create your application project with the Levure project creator, a sample UI stack is provided in the `sample_window` folder in the `app/ui` folder. Typically you will delete the `sample_window` folder and add your own UI stack folder(s) into the `ui` folder.
 
-* [Learn about adding a UI stack](ui)
+* [Learn about adding a user interface stack](ui)
 
 ## Open a user interface stack when application launches
 
@@ -50,7 +50,7 @@ end OpenApplication
 
 ## Customize app.livecodescript
 
-In addition to opening a user interface stack, you will typically edit and customize `app.livecodescript` to perform other actions during your application startup and shutdown. For example you might want to perform initialization operations during the stages of application startup and cleanup operations during application shutdown.
+In addition to opening a user interface stack, you will typically edit and customize `app.livecodescript` to perform other actions during your application startup and shutdown. For example you might want to perform initialization operations during the application startup and cleanup operations during application shutdown.
 
 * [Learn about customizing app.livecodescript](app.livecodescript)
 
