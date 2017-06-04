@@ -38,7 +38,7 @@ When you first create your application project with the Levure project creator, 
 
 ## Open a user interface stack when application launches
 
-To open a user interface (ui) stack when the application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
+To open a user interface stack when your application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
 
 Example:
 
