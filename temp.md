@@ -75,7 +75,9 @@ on OpenApplication
 end OpenApplication
 ````
 
-## Adding a library
+## Add libraries, behaviors, frontscripts and backscripts
+
+### Adding a library
 
 To add a library to the application add the stack or script only stack directly to the `app/libraries` folder. The next time you open your application in the IDE any stacks in the `app/libraries` folder will be put in use and all public handlers will be in the LiveCode message path.
 
@@ -85,7 +87,7 @@ To add a library to the application add the stack or script only stack directly 
 
 [Learn more](libraries) about `library` components
 
-## Adding frontscripts or backscripts
+### Adding frontscripts or backscripts
 
 You can add frontscripts and backscripts by adding a stack or script only stack to the `app/frontscripts` and `app/backscripts` folders respectively.
 
