@@ -7,7 +7,7 @@ The Levure framework automatically loads stacks for you based on where the stack
 * [Set application data folder in app.yml](#set-application-data-folder-in-appyml)
 * [Set preferences filename in app.yml](#set-preferences-filename-in-appyml)
 * [Add a user interface stack](#add-a-user-interface-stack)
-* [Open the user interface stack when application launches](#open-the-user-interfacee-stack-when-application-launches)
+* [Open a user interface stack when application launches](#open-a-user-interfacee-stack-when-application-launches)
 * [Customize app.livecodescript](#customize-applivecodescript)
 >
 * [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
@@ -63,9 +63,9 @@ While this is a bit of work to set up, you can now track changes made to your sc
 
 [Learn more](ui) about `ui` components
 
-## Open the user interface stack when application launches
+## Open a user interface stack when application launches
 
-To open a stack when the application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
+To open a user interface (ui) stack when the application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
 
 Example:
 
