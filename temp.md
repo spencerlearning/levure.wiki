@@ -2,9 +2,8 @@ Once you have [created an application project](Creating-an-Application) with the
 
 ## Steps in building your application
 
-* [Specify application name and version in app.yml](application-data-folder)
-* [Specify application data folder in app.yml](application-data-folder)
-* [Specify preferences filename in app.yml](preferences-filename)
+* [Set application data folder in app.yml](set-basic-app.yml-values)
+* [Set preferences filename in app.yml](#application-data-folder)
 * [Add user interface stack](#add-user-interface-stacks)
 * [Open user interface stack when application launches](#opening-a-stack-when-the-application-launches)
 >
@@ -14,6 +13,12 @@ Once you have [created an application project](Creating-an-Application) with the
 * [Add extensions](#add-extensions)
 * [Add other assets](#add-assets)
 
+## Set basic app.yml values
+
+A first step in building your application is to set some basic values in your `app.yml` file using a text editor.
+
+* name and version number
+* application data folder
 
 
  The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
