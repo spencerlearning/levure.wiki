@@ -6,8 +6,8 @@ The Levure framework automatically loads stacks for you based on where the stack
 
 * [Set application data folder in app.yml](#set-application-data-folder-in-app.yml)
 * [Set preferences filename in app.yml](#set-preferences-filename-in-app.yml)
-* [Add user interface stack](#add-user-interface-stack)
-* [Open user interface stack when application launches](#open-user-interfacee-stack-when-application-launches)
+* [Add a user interface stack](#add-a-user-interface-stack)
+* [Open the user interface stack when application launches](#open-the-user-interfacee-stack-when-application-launches)
 * [Customize app.livecodescript](#customize-app.livecodescript)
 >
 * [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
@@ -28,9 +28,7 @@ After setting the `application data folder` you can set the `preferences filenam
 
 * [Learn about setting the preferences filename](Helper-preferences#set-the-preferences-file-name)
 
-
-
-## Adding a user interface stack
+## Add a user interface stack
 
 The `ui` folder is where all stacks that can be displayed to the end user are stored. To add a user interface stack to your application do the following:
 
