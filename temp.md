@@ -14,7 +14,7 @@ The Levure framework automatically loads stacks for you based on where the stack
 * [Add helpers](#add-helpers)
 * [Add externals](#add-externals)
 * [Add extensions](#add-extensions)
-* [Add other assets](#add-assets)
+* [Add other assets](#add-other-assets)
 
 ## Set application data folder in app.yml
 
@@ -75,6 +75,10 @@ on OpenApplication
 end OpenApplication
 ````
 
+## Customize app.livecodescript
+
+TODO
+
 ## Add libraries, behaviors, frontscripts and backscripts
 
 ### Adding a library
@@ -92,6 +96,10 @@ To add a library to the application add the stack or script only stack directly 
 You can add frontscripts and backscripts by adding a stack or script only stack to the `app/frontscripts` and `app/backscripts` folders respectively.
 
 [Learn more](frontscripts-and-backscripts) about `frontscripts` and `backscripts` components
+
+## Add helpers
+
+TODO
 
 ## Adding externals
 
@@ -128,6 +136,14 @@ externals:
 ```
 
 [Learn more](helpers) about `helpers` components
+
+## Add extensions
+
+TODO
+
+## Add other assets
+
+TODO
 
 <br>
 
