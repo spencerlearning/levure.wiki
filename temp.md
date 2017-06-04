@@ -1,5 +1,8 @@
 Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application in [your app folder](Your-App-Folder).
 
+The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder and the settings in `app.yml`. It is important to note that when you add, remove, or move files or folders around you will need to restart the LiveCode IDE and reload your application with `standalone.livecode` for the changes to take effect.
+
+
 ## Steps in building your application
 
 * [Set application data folder in app.yml](#set-application-data-folder-in-app.yml)
@@ -20,22 +23,12 @@ A common first step in building your application is to set the `application data
 
 * [Learn about setting the application data folder](application-data-folder)
 
-## Set application data folder in app.yml
-
-A common first step in building your application is to set the `application data folder` value in the `app.yml` file. This is required if you are using preferences in your application.
-
-* [Learn about setting the application data folder](application-data-folder)
-
 ## Set preferences filename in app.yml
 
 After setting the `application data folder` you can set the `preferences filename` value in `app.yml`. If you leave this value blank your application will not support preferences.
 
-* [Learn about setting the application data folder](Helper-preferences#set-the-preferences-file-name)
+* [Learn about setting the preferences filename](Helper-preferences#set-the-preferences-file-name)
 
-
-The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
-
-Note that currently if you add, remove, or move files or folders around you will need to restart the LiveCode IDE.
 
 
 ## Adding a user interface stack
