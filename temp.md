@@ -50,7 +50,7 @@ end OpenApplication
 
 ## Customize app.livecodescript
 
-In addition to opening a user interface stack, you will typically edit and customize `app.livecodescript` to perform actions during your application startup and shutdown. For example you may want to perform initialization operations during the stages of application startup and cleanup operations during application shutdown.
+In addition to opening a user interface stack, you will typically edit and customize `app.livecodescript` to perform other actions during your application startup and shutdown. For example you might want to perform initialization operations during the stages of application startup and cleanup operations during application shutdown.
 
 * [Learn about customizing app.livecodescript](app.livecodescript)
 
