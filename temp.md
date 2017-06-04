@@ -30,9 +30,9 @@ After setting the `application data folder` you can set the `preferences filenam
 
 ## Add a user interface stack
 
-User interface (UI) stacks are traditional, visible, binary LiveCode stacks that your user interacts with when running your application. UI stacks and their associated behaviors are stored in the `ui` folder in your `app` folder.
+User interface (UI) stacks are visible binary LiveCode stacks that your user interacts with when running your application. Each UI stack and its associated behaviors is stored in its own folder within the `ui` folder in your `app` folder.
 
-When you first create your application project with the Levure project creator, a sample UI stack is provided in the folder `app/ui/sample_window`. Typically you will delete the `sample_window` folder and add your own UI stack(s) into the `ui` folder.
+When you first create your application project with the Levure project creator, a sample UI stack is provided in the `sample_window` folder in the `app/ui` folder. Typically you will delete the `sample_window` folder and add your own UI stack folder(s) into the `ui` folder.
 
 * [Learn about adding a UI stack](ui)
 
