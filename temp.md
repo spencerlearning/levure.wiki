@@ -7,6 +7,7 @@ Once you have [created an application project](Creating-an-Application) with the
 * [Specify preferences filename in app.yml](preferences-filename)
 * [Add user interface stack](#add-user-interface-stacks)
 * [Open user interface stack when application launches](#opening-a-stack-when-the-application-launches)
+>
 * [Add libraries, behaviors, frontscripts and backscripts](#adding-a-library)
 * [Add helpers](#add-helpers)
 * [Add externals](#add-externals)
