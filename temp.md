@@ -63,7 +63,7 @@ While this is a bit of work to set up, you can now track changes made to your sc
 
 [Learn more](ui) about `ui` components
 
-## Opening a stack when the application launches
+## Open the user interface stack when application launches
 
 To open a stack when the application launches add a `go stack ...` command to the `OpenApplication` handler in the `app/app.livecodescript` script only stack.
 
