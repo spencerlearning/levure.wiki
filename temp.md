@@ -60,6 +60,14 @@ In addition to opening a user interface stack, you will typically edit and custo
 
 ## Add libraries, behaviors, frontscripts and backscripts
 
+You add libraries, behaviors, frontscripts and backscripts to your application simply by adding the script-only or binary stacks to the corresponding folder in your `app` folder. Library stacks go in the `app/libraries` folder, behaviors go in `app/behaviors`, frontscripts go in `app/frontscripts`, and backscripts go in `app/backscripts`.
+
+The next time you open your application in the LiveCode IDE the stacks will be loaded correctly based on the folder they are in.
+
+* [Learn about adding libraries](libraries)
+* [Learn about adding behaviors](behaviors)
+* [Learn about adding frontscripts and backscripts](frontscripts-and-backscripts)
+
 ### Adding a library
 
 To add a library to the application add the stack or script only stack directly to the `app/libraries` folder. The next time you open your application in the IDE any stacks in the `app/libraries` folder will be put in use and all public handlers will be in the LiveCode message path.
