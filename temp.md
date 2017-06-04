@@ -30,8 +30,10 @@ A common first step in building your application is to set the `application data
 
 After setting the `application data folder` you can set the `preferences filename` value in `app.yml`. If you leave this value blank your application will not support preferences.
 
+* [Learn about setting the application data folder](Helper-preferences#set-the-preferences-file-name)
 
- The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
+
+The Levure framework will automatically load stacks for you based on where the stack files are stored in your `app` folder.
 
 Note that currently if you add, remove, or move files or folders around you will need to restart the LiveCode IDE.
 
