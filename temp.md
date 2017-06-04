@@ -1,5 +1,15 @@
 Once you have [created an application project](Creating-an-Application) with the Levure project creator you can start building your application in [your app folder](Your-App-Folder).
 
+## Steps in building your application
+
+* [Configure application data folder in app.yml](application-data-folder)
+* [Adding a user interface stack](#adding-a-user-interface-stack)
+* [Opening a stack when the application launches](#opening-a-stack-when-the-application-launches)
+* [Adding a library](#adding-a-library)
+* [Adding frontscripts or backscripts](#adding-frontscripts-or-backscripts)
+* [Adding externals](#adding-externals)
+
+
 1. Edit and customize your `app.yml` text file.
 
 2. Add your user interface (UI) stacks and associated behaviors into the `app/ui` folder.
@@ -13,13 +23,6 @@ Once you have [created an application project](Creating-an-Application) with the
 
 Note that currently if you add, remove, or move files or folders around you will need to restart the LiveCode IDE.
 
-## Contents
-
-* [Adding a user interface stack](#adding-a-user-interface-stack)
-* [Opening a stack when the application launches](#opening-a-stack-when-the-application-launches)
-* [Adding a library](#adding-a-library)
-* [Adding frontscripts or backscripts](#adding-frontscripts-or-backscripts)
-* [Adding externals](#adding-externals)
 
 ## Adding a user interface stack
 
