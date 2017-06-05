@@ -12,26 +12,26 @@ It has the following handlers for handling framework messages:
 
 
 
-## PreloadApplication
+### PreloadApplication
 
 The `PreloadApplication` handler is where you perform operations that need to happen before stacks, extensions, and externals in `app.yml` are loaded.
 
-## InitializeApplication
+### InitializeApplication
 
 The `InitializeApplication` handler is called after script-only stacks, extensions, and externals in `app.yml` are loaded. This is where you perform initialization operations before your UI stack is opened.
 
-## OpenApplication
+### OpenApplication
 
 The `OpenApplication` handler is called after `InitializeApplication`. This is where you open your UI stack. 
 
-## PreShutdownApplication
+### PreShutdownApplication
 
 The `PreShutdownApplication` handler is called before the application shuts down. This is where you perform any cleanup operations before shutdown.
 
-## ProcessURL
+### ProcessURL
 
 The first parameter of the `ProcessURL` handler is a line delimited list of urls that your app has been requested to process. Requires the `[[FRAMEWORK]]/helpers/files_and_urls` helper.
 
-## ProcessFiles
+### ProcessFiles
 
 The first parameter of the `ProcessFiles` handler is a line delimited list of files that your application supports and that you should process. Requires the `[[FRAMEWORK]]/helpers/files_and_urls` helper.
