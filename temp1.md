@@ -1,3 +1,5 @@
+## Adding a library
+
 To add a library to your application simply add the stack or script only stack to the `app/libraries` folder. The next time you open your application in the LiveCode IDE all stacks in the `app/libraries` folder will be put in use with `start using` and all public handlers will be in the message path.
 
 * :open_file_folder: app
