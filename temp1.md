@@ -51,25 +51,6 @@ The `app` stack receives messages from `LevureFramework` during application star
 
 * [Learn about the app stack](app.livecodescript)
 
-During startup, `LevureFramework` sends `app` a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your application initialization operations.
-
-### PreloadApplication
-
-The `PreloadApplication` handler in `app` is where you perform operations that need to happen before your application stacks specified in `app.yml` are loaded.
-
-### InitializeApplication
-
-The `InitializeApplication` handler in `app` is where you perform initialization operations that need to happen before your UI stack is opened. At this point all your application stacks specified in `app.yml`, except for your UI components, are loaded.
-
-### OpenApplication
-
-The `OpenApplication` handler in `app` is where you open your visible UI stack. Startup and initialization is finished.
-
-### PreShutdownApplication
-
-`LevureFramework` sends `app` the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in `app` is where you perform any cleanup operations before shutdown.
-
-
 ## app.yml
 
 The `app.yml` file is a YAML text file where you specify all the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). To modify this file for your application, you will use the text editor of your choice.
