@@ -1,7 +1,5 @@
 The `app.livecodescript` script-only stack file must be located directly alongside the `app.yml` file in [your app folder](Your-App-Folder). The stack must be named `app` in memory.
 
-The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application.
-
 The `app` stack receives messages from `LevureFramework` during application startup and shutdown and has a handler for each message. You will edit the handlers in the `app` script to control when your application initialization and cleanup operations are called.
 
 ## Handlers
