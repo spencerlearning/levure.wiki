@@ -6,7 +6,7 @@ To add a library to your application simply add the stack or script-only stack t
   - :open_file_folder: libraries
     - my_common_handlers.livecodescript
 
-If you add a subfolder to the `app/libraries` folder then any stacks in the subfolder will also be loaded as libraries when you open your application.
+If you add a subfolder to the `app/libraries` folder then all stacks and script-only stacks in the subfolder will also be loaded as libraries when you open your application.
 
 ## The libraries section in app.yml
 
