@@ -1,49 +1,26 @@
-## Adding a library
+The `standalone.livecode` file is in [your app folder](Your-App-Folder). This is is the binary "stub" stack you will build as an executable standalone using LiveCode. This is also the stack that will load all of your application files into the LiveCode IDE during an editing session.
 
-To add a library to your application simply add the stack or script-only stack to the `app/libraries` folder. The next time you open your application in the LiveCode IDE all stacks in the `app/libraries` folder will be put in use with `start using` and all public handlers will be in the message path.
+You configure the standalone settings of this stack and build the executable using the LiveCode development environment, as described [here](http://lessons.livecode.com/m/4603/l/44282-building-standalone-applications).
 
-* :open_file_folder: app
-  - :open_file_folder: libraries
-    - my_common_handlers.livecodescript
+To open your application for an editing session do the following:
 
-If you add a subfolder to the `app/libraries` folder then all stacks and script-only stacks in the subfolder will also be loaded as libraries when you open your application.
+1. Open the `standalone.livecode` stack in the IDE.
+2. With the **Browse** tool active, click on the **Open Application** button. The Levure framework will initialize and run the application in the IDE and you can begin editing your stacks.
 
-## The libraries section in app.yml
+The `standalone.livecode` stack does not have any scripts or user interface objects. It is a bare launcher stack whose purpose is to provide an executable that loads `levure/framework/levure.livecodescript` as its behavior. Once the framework is loaded it handles everything from there.
 
-The `libraries` section in your `app.yml` file specifies which stacks will be loaded as libraries. By default, `app.yml` is configured to load all stacks in the `libraries` folder and its subfolders as libraries:
+To properly load `levure/framework/levure.livecodescript` as a behavior, two properties must be set on the `standalone.livecode` stack:
 
-```
-# app.yml
+1. The `behavior` property must be set to `stack "levureFramework"`
 
-libraries:
-  - folder: ./libraries
-```
+2. The `stackFiles` property must be set to `levureFramework,../levure/framework/levure.livecodescript`
 
-If you wish, you can customize the `libraries` section to load library stacks from other folders or to override the default encryption setting for some of your libraries.
+   The above `stackfiles` setting assumes this folder structure:
 
-### Examples
-
-TODO: Give `app.yml` examples of:
-
-* Loading a shared libraries folder
-* Loading an individual shared library stack
-* Overriding encryption for a libraries folder or subfolder
-* Overriding encryption for an individual library stack
-
-```
-# app.yml
-...
-libraries:
-  - filename: [relative path to stack file within libraries folder]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
-  - folder: [relative path a folder with library stack files]
-    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
-    ...
-...
-```
-
-```
-libraries:
-  - filename: ../../shared/mylibrary.livecodescript
-  - folder: ./libraries
-```
+   * :open_file_folder: your_project_folder
+     - :open_file_folder: app
+       - standalone.livecode
+     - :file_folder: builds
+     - :open_file_folder: levure
+       - :open_file_folder: framework
+         - levure.livecodescript
