@@ -1,13 +1,8 @@
-The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application.
-
-The `app` stack receives messages from `LevureFramework` during application startup and shutdown and has a handler for each message. You will edit the handlers in the `app` script to control when your application initialization and cleanup operations are called.
-
-
-During startup, `LevureFramework` sends `app` a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your application initialization operations.
-
 The `app.livecodescript` script-only stack file must be located directly alongside the `app.yml` file in [your app folder](Your-App-Folder). The stack must be named `app` in memory.
 
-It has the following handlers for handling framework messages:
+The purpose of the `app` script-only stack is to allow you to control the startup and shutdown operations for your application.
+
+The `app` stack receives framework messages from `LevureFramework` during application startup and shutdown and has a handler for each message. You will edit the handlers in the `app` script to control when your application initialization and cleanup operations are called.
 
 ## Handlers
 
