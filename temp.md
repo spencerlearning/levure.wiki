@@ -9,8 +9,17 @@ The `app.livecodescript` script-only stack file must be located directly alongsi
 
 It has the following handlers for handling framework messages:
 
+## Handlers
 
-
+* [PreloadApplication](#PreloadApplication)
+* [PreloadApplication](#PreloadApplication)
+* [PreloadApplication](#PreloadApplication)
+* [PreloadApplication](#PreloadApplication)
+* InitializeApplication
+* OpenApplication
+* PreShutdownApplication
+* ProcessURL
+* ProcessFiles
 
 ### PreloadApplication
 
