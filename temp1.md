@@ -1,30 +1,34 @@
-The `ui` folder is where all stacks that can be displayed to the end user are stored. To add a user interface stack to your application do the following:
+To add a library to your application simply add the stack or script only stack to the `app/libraries` folder. The next time you open your application in the LiveCode IDE all stacks in the `app/libraries` folder will be put in use with `start using` and all public handlers will be in the LiveCode message path.
 
-1. Create a folder in the `ui` folder that describes the stack(s) you want to add.
-2. Create one or more stacks and place them in the folder you just created.
+* :open_file_folder: your_application_project_folder
+  - :open_file_folder: app
+    - :open_file_folder: libraries
+      - my_common_handlers.livecodescript
 
-The next time you open your application in the LiveCode IDE you can reference the stacks by name in order to open them. Here is an example of what the `ui` folder would look like with with a stack in it:
+If you add a subfolder to the `app/libraries` folder then any stacks in the subfolder will also be loaded as libraries when you open your application.
 
-* :open_file_folder: app
-  * :open_file_folder: ui
-    - :file_folder: document_editor
-      - document_editor.livecode
+## The libraries section in app.yml
 
-If you plan on using version control software or prefer to edit your LiveCode scripts in a text editor then there are some additional steps:
+Libraries can be loaded individually or in bulk. You specify which libraries to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
-1. Create a `behaviors` folder inside of the folder you created in step 1.
-2. Store the scripts used in the ui stacks in the `behaviors` folder as script only stacks. Use the extension `.livecodescript`. The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
-3. In the LiveCode IDE open the user interface stack and open the stack property inspector. Navigate to the **Stack Files** tab and add the script only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script only stacks when opening the user interface stack.
-4. Assign the script only stacks as the **behavior** of the appropriate controls in your user interface stack.
+Whenever you add or remove library stacks be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stacks at startup.
 
-Here is an example of what the end result looks like in the file system:
+```
+# app.yml
+...
+libraries:
+  - filename: [relative path to stack file within libraries folder]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+  - folder: [relative path a folder with library stack files]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+    ...
+...
+```
 
-* :open_file_folder: app
-  * :open_file_folder: ui
-    - :file_folder: document_editor
-      - document_editor.livecode
-      - :file_folder: behaviors
-        - card.livecodescript
-        - stack.livecodescript
+## Examples
 
-While this is a bit of work to set up, you can now track changes made to your scripts using version control software. In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
+```
+libraries:
+  - filename: ../../shared/mylibrary.livecodescript
+  - folder: ./libraries
+```
