@@ -8,9 +8,16 @@ If you add a subfolder to the `app/libraries` folder then any stacks in the subf
 
 ## The libraries section in app.yml
 
-Libraries can be loaded individually or in bulk. You specify which libraries to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
+The `libraries` section in your `app.yml` file specifies which stacks should should be loaded as libraries. By default, `app.yml` is configured to load all stacks in the `libraries` folder and its subfolders as libraries:
 
-Whenever you add or remove library stacks be sure to update the `libraries` section of `app.yml`. This enables the framework to properly load your library stacks at startup.
+```
+# app.yml
+
+libraries:
+  - folder: ./libraries
+```
+
+If you wish, you can customize the `libraries` section to load library stacks from other folders or to override the default encryption setting for some of your libraries.
 
 ```
 # app.yml
