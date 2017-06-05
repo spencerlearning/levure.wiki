@@ -49,6 +49,8 @@ The purpose of the `app` script-only stack is to allow you to control the startu
 
 The `app` stack receives messages from `LevureFramework` during application startup and shutdown and has a handler for each message. You will edit the handlers in the `app` script to control when your application initialization and cleanup operations are called.
 
+* [Learn about the app stack](app.livecodescript)
+
 During startup, `LevureFramework` sends `app` a series of messages. Each message is sent at a different stage of the startup, enabling you to control the timing of your application initialization operations.
 
 ### PreloadApplication
@@ -67,7 +69,6 @@ The `OpenApplication` handler in `app` is where you open your visible UI stack. 
 
 `LevureFramework` sends `app` the `PreShutdownApplication` message before the application shuts down. The `PreShutdownApplication` handler in `app` is where you perform any cleanup operations before shutdown.
 
-* [Learn about the app stack](app.livecodescript)
 
 ## app.yml
 
