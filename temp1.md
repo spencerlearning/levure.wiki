@@ -10,7 +10,7 @@ If you add a subfolder to the `app/libraries` folder then any stacks in the subf
 
 ## The libraries section in app.yml
 
-The `libraries` section in your `app.yml` file specifies which stacks should should be loaded as libraries. By default, `app.yml` is configured to load all stacks in the `libraries` folder and its subfolders as libraries:
+The `libraries` section in your `app.yml` file specifies which stacks will be loaded as libraries. By default, `app.yml` is configured to load all stacks in the `libraries` folder and its subfolders as libraries:
 
 ```
 # app.yml
