@@ -21,7 +21,7 @@ libraries:
 
 If you wish, you can customize the `libraries` section to load library stacks from other folders or to override the default encryption setting for some of your libraries.
 
-## Examples
+### Examples
 
 TODO: Give `app.yml` examples of:
 
