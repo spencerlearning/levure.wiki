@@ -21,6 +21,15 @@ libraries:
 
 If you wish, you can customize the `libraries` section to load library stacks from other folders or to override the default encryption setting for some of your libraries.
 
+## Examples
+
+TODO: Give `app.yml` examples of:
+
+* Loading a shared libraries folder
+* Loading an individual shared library stack
+* Overriding encryption for a libraries folder or subfolder
+* Overriding encryption for an individual library stack
+
 ```
 # app.yml
 ...
@@ -32,8 +41,6 @@ libraries:
     ...
 ...
 ```
-
-## Examples
 
 ```
 libraries:
