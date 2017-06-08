@@ -2,12 +2,6 @@ The `levure.livecodescript` script-only stack file provides the primary framewor
 
 You should not edit the `levure.livecodescript` file. You can keep it updated to latest version by [updating the levure folder](Updating-Levure) in your application project folder.
 
-* :open_file_folder: your_application_project_folder
-  - :file_folder: app
-  - :file_folder: builds
-  - :open_file_folder: levure
-    - :open_file_folder: framework
-      - levure.livecodescript
 
 When your application is started with the standalone, the `levure.livecodescript` file is opened and its `levureFramework` script is attached to the standalone stack or executable as a behavior. The `levureFramework` script is then placed into the message path with `start using` so the framework handlers are globally accessible throughout your application.
 
