@@ -5,9 +5,9 @@ You should not edit the `levure.livecodescript` file. You can keep it updated to
 The `levure.livecodescript` script plays a key role for your application in the following areas:
 
 * [Application startup](#application-startup)
-* While your application is running
-* Application shutdown
-* Packaging your application distribution builds
+* [While your application is running](#while-your-application-is-running)
+* [Application shutdown](#application-shutdown)
+* [Packaging your application distribution builds](#packaging-your-application-distribution-builds)
 
 ## Application startup
 
