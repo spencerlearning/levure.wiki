@@ -39,7 +39,7 @@ After startup, while your application is running, you can call the `levureFramew
 
 ## Application shutdown
 
-When your application is quitting, `levureFramework` handles the LiveCode `shutdown` message and dispatches the `PreShutdownApplication` message to the `app` stack where you can perform any cleanup operations.
+When your application quits, `levureFramework` handles the LiveCode `shutdown` message and dispatches the `PreShutdownApplication` message to the `app` stack where you can perform any cleanup operations.
 
 ## Packaging your application distribution builds
 
