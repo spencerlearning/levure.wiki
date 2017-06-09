@@ -35,7 +35,7 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 ## While your application is running
 
-After startup, while your application is running you can call the `levureFramework` handlers and functions defined in the [Levure API](Levure-API).
+After startup, while your application is running, you can call the `levureFramework` handlers and functions defined in the [Levure API](Levure-API).
 
 ## Application shutdown
 
