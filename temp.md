@@ -10,9 +10,9 @@ You must always start your application with the standalone to ensure all the sta
 
 ## Examining the sample application
 
-After you have created a new application project, before you make any changes to the `app` folder, you can run a minimal sample application with the standalone. When you open the `standalone.livecode` and click the _Open Application_ button then the Sample Window stack will open.
+After you create a new application project, before you make any changes to the `app` folder, you can run a minimal sample application with the standalone. When you open `standalone.livecode` and click the _Open Application_ button then the Sample Window stack will open.
 
-To see the stacks that make up a basic Levure application, open your LiveCode Project Browser (__Tools > Project Browser__) and view the open stacks. The list of open stacks should look something like this:
+To see the stacks that make up a basic Levure application, open your LiveCode Project Browser (__Tools > Project Browser__) and view the open stacks. The list of open stacks will look something like this:
 
 * app
 * Levure Sample Window Card Behavior
