@@ -27,13 +27,21 @@ When `LevureFramework` is first loaded it manages the startup of your applicatio
 
 6. Create application data folders as specified in `app.yml`.
 
-7. Dispatch `PreloadApplication` to the `app` stack.
+7. Dispatch `PreloadApplication` message to the `app` stack.
 
 8. Load remaining application assets as specified in `app.yml`. Extensions, libraries, backscripts, frontscripts are loaded into memory. UI stacks are added to list of stackFiles of the `app` stack.
 
-9. Dispatch `InitializeApplication` to `app` stack.
+9. Dispatch `InitializeApplication` message to `app` stack.
 
-10. Dispatch `OpenApplication` to `app` stack.
+10. Dispatch `OpenApplication` message to `app` stack.
 
+## While your application is running
 
+After startup, while your application is running you can call the `levureFramework` handlers and functions through the [Levure API](Levure-API).
+
+## Application shutdown
+
+When your application is quitting, `levureFramework` handles the LiveCode `shutdown` message and dispatches the `PreShutdownApplication` message to the `app` stack where you can perform any cleanup operations.
+
+## Packaging your application distribution builds
 
