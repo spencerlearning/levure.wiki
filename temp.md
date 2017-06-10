@@ -43,9 +43,9 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 ### 2. Create script-only stacks for UI stack scripts
 
-For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts would each go into separate script-only stacks.
+For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. The stack script, card scripts, group scripts, and other object scripts would each go into separate script-only stacks.
 
-Using our Document editor example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create  script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
+Using our Document editor example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
 
 * :open_file_folder: app
   * :open_file_folder: ui
