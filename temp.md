@@ -2,6 +2,13 @@ The `ui` folder in [your app folder](Your-App-Folder) is where you store the use
 
 UI stacks must be binary LiveCode stacks (`.livecode` extension) because they have visual objects that are displayed to the user. You must use the LiveCode IDE to edit the appearance of UI stacks. However, you can separate out the scripts for a UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
 
+## Contents
+
+* [Adding UI stacks](#adding-ui-stacks)
+* [Separating UI scripts into script-only behaviors](#separating-UI-scripts-into-script-only-behaviors)
+* LiveCode 9
+* The ui section in app.yml
+
 ## Adding UI stacks
 
 To add user interface stacks to your application do the following:
@@ -80,47 +87,10 @@ Now when the `document_editor.livecode` UI stack is opened in the application, t
 
 While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control software.
 
+## LiveCode 9
+
 In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
-
-When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
-
-The `ui` folder sits alongside the `app.yml` file in [your app folder](Your-App-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behavior scripts.
-
-## Contents
-* [What is a UI component?](#what-is-a-ui-component)
-* [Set up a UI component](#set-up-a-ui-component)
-* [Set behavior and stackScripts properties](#set-behavior-and-stackscripts-properties)
-* [Update ui section in app.yml](#update-ui-section-in-appyml)
-* [Examples](#examples)
-
-## What is a UI component?
-
-## Set up a UI component
-
-Let's set up a hypothetical UI component named `app_ui` which provides the user interface for an application. In the ui folder it might look something like this:
-
-* :open_file_folder: app
-  * :open_file_folder: ui
-    - :open_file_folder: app_ui
-      - app_ui_binary_stack.livecode
-      - :open_file_folder: behaviors
-        - app_ui_stack_behavior.livecodescript
-        - app_ui_card_behavior.livecodescript
-        - app_ui_group_behavior.livecodescript
-        - app_ui_button_behavior.livecodescript
-
-We see that the UI component is a folder named `app_ui`. In that folder is a binary stack named `app_ui_binary_stack.livecode` which contains the UI for the application without any scripts. Alongside the binary stack is a `behaviors` folder which contains all the scripts.
-
-When the binary stack is opened, we want all the behaviors to be automatically loaded and attached to their corresponding objects in the binary stack. For that to happen, we must set the `stackScripts` and `behaviors` properties in the binary stack.
-
-## Set behavior and stackScripts properties
-
-For the script-only stacks in the UI component's `behaviors` folder to load properly, there are two conditions:
-
-1. The `behavior` property must be set correctly in the binary stack and any of its objects that require scripts.
-
-2. The `stackFiles` property of the binary stack must be set to include references to all of the component's script-only behavior stacks.
 
 ## Update ui section in app.yml
 
