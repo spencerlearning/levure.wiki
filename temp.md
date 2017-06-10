@@ -6,7 +6,7 @@ UI stacks must be binary LiveCode stacks (`.livecode` extension) because they ha
 
 * [Adding UI stacks](#adding-ui-stacks)
 * [Separating UI scripts into script-only behaviors](#separating-ui-scripts-into-script-only-behaviors)
-* LiveCode 9
+* [Creating script-only Behaviors with LiveCode 9]
 * The ui section in app.yml
 
 ## Adding UI stacks
@@ -87,7 +87,7 @@ Now when the `document_editor.livecode` UI stack is opened in the application, t
 
 While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control.
 
-## LiveCode 9
+## Creating script-only Behaviors with LiveCode 9
 
 In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
