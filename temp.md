@@ -87,9 +87,11 @@ Now when the `document_editor.livecode` UI stack is opened in the application, t
 
 While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control.
 
-## Creating script-only Behaviors with LiveCode 9
+## Creating script-only behaviors with LiveCode 9
 
 In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
+
+* Screencast: [Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
 
 
 ## Update ui section in app.yml
