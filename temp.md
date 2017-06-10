@@ -1,6 +1,6 @@
-The `ui` folder in [your app folder](Your-App-Folder) is where you store the user interface stacks for your application along with their associated script-only behavior stacks.
+The `ui` folder in [your app folder](Your-App-Folder) is where you store the user interface (UI) stacks for your application along with their associated script-only behavior stacks.
 
-UI stacks must be binary Livecode stacks (`.livecode` extension) because they are displayed to the user. You must use the LiveCode IDE to edit the appearance of UI stacks. However, you can separate the scripts for a UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
+UI stacks must be binary LiveCode stacks (`.livecode` extension) because they have visual objects that are displayed to the user. You must use the LiveCode IDE to edit the appearance of UI stacks. However, you can separate out the scripts for a UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
 
 ## Adding UI stacks
 
@@ -8,7 +8,7 @@ To add user interface stacks to your application do the following:
 
 1. Create a folder in the `ui` folder that describes the UI stack(s) you want to add.
 
-2. Create one or more binary stacks (as opposed to script-only stacks) and place them in the folder you just created.
+2. Create one or more binary stacks (as opposed to script-only stacks) in the LiveCode IDE and place them in the folder you just created.
 
 The next time you open your application in the LiveCode IDE you can reference the UI stacks by stack name in order to open them.
 
@@ -26,6 +26,8 @@ go stack "Document Editor"
 ```
 
 ## Separating scripts into script-only behaviors
+
+The binary stack in a UI component typically contains few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
 If you plan on using version control or prefer to edit your LiveCode scripts in a text editor then you will need to separate the scripts for a UI stack into script-only behavior stacks.
 
@@ -63,10 +65,6 @@ The `ui` folder sits alongside the `app.yml` file in [your app folder](Your-App-
 * [Examples](#examples)
 
 ## What is a UI component?
-
-A UI (User Interface) component in Levure is a folder containing a LiveCode binary stack along with its associated script-only stack behaviors. Most Levure applications will have at least one UI component that serves as the user interface for the application.
-
-The binary stack in a UI component typically contains few or no scripts. Instead of having scripts embedded in the binary stack where they are inaccessible to version control, the scripts are separated out into script-only stacks and employed as behaviors. When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
 ## Set up a UI component
 
