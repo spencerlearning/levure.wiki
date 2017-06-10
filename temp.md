@@ -46,14 +46,19 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 ### 2. Create script-only stacks for UI stack scripts
 
-For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts each go into separate script-only stacks.
+For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts would each go into separate script-only stacks.
 
 It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. For example, you might choose to separate larger scripts like stack, card, and group scripts and leave very small scripts for buttons and other controls embedded in the binary stack.
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
 
-3. In the LiveCode IDE open the user interface stack and open the stack property inspector. Navigate to the __Stack Files__ tab and add the script-only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script-only stacks when opening the user interface stack.
-4. Assign the script-only stacks as the __behavior__ of the appropriate controls in your user interface stack.
+After creating your script-only stacks, the next step is to add references to the stacks to the `stackFiles` property of the UI stack. This makes the script-only stacks accessible to objects in the UI stack so the scripts can be loaded as behaviors of the objects.
+
+To add a script-only stack reference using the LiveCode IDE, open the UI stack and then open the stack property inspector. Navigate to the __Stack Files__ tab and add the script-only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script-only stacks when opening the user interface stack.
+
+### 4. Assign the script-only stacks as behaviors
+
+Assign the script-only stacks as the __behavior__ of the appropriate controls in your user interface stack.
 
 Here is an example of what the end result looks like in the file system:
 
