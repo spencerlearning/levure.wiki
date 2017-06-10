@@ -10,9 +10,9 @@ To add user interface stacks to your application do the following:
 
 2. Create one or more binary stacks (as opposed to script-only stacks) and place them in the folder you just created.
 
-The next time you open your application in the LiveCode IDE you can reference the stacks by stack name in order to open them.
+The next time you open your application in the LiveCode IDE you can reference the UI stacks by stack name in order to open them.
 
-For example, say you have a stack with file name `document_editor.livecode` and stack name `Document Editor`. The `ui` folder would look like this:
+For example, say you have a UI stack with file name `document_editor.livecode` and stack name `Document Editor`. The `ui` folder would look like this:
 
 * :open_file_folder: app
   * :open_file_folder: ui
