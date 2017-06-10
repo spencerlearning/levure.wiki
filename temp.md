@@ -21,17 +21,17 @@ go stack "Document Editor"
 If you plan on using version control software or prefer to edit your LiveCode scripts in a text editor then there are some additional steps:
 
 1. Create a `behaviors` folder inside of the folder you created in step 1.
-2. Store the scripts used in the ui stacks in the `behaviors` folder as script only stacks. Use the extension `.livecodescript`. The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
-3. In the LiveCode IDE open the user interface stack and open the stack property inspector. Navigate to the **Stack Files** tab and add the script only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script only stacks when opening the user interface stack.
-4. Assign the script only stacks as the **behavior** of the appropriate controls in your user interface stack.
+2. Store the scripts used in the ui stacks in the `behaviors` folder as script-only stacks using the extension `.livecodescript`. The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
+3. In the LiveCode IDE open the user interface stack and open the stack property inspector. Navigate to the __Stack Files__ tab and add the script-only stacks from the behaviors folder to the `stackfiles` property. This will allow the engine to load the script-only stacks when opening the user interface stack.
+4. Assign the script-only stacks as the __behavior__ of the appropriate controls in your user interface stack.
 
 Here is an example of what the end result looks like in the file system:
 
 * :open_file_folder: app
   * :open_file_folder: ui
-    - :file_folder: document_editor
+    - :open_file_folder: document_editor
       - document_editor.livecode
-      - :file_folder: behaviors
+      - :open_file_folder: behaviors
         - card.livecodescript
         - stack.livecodescript
 
