@@ -1,4 +1,6 @@
-The `ui` folder in [your app folder](Your-App-Folder) is where you store the user interface stacks for your application along with their associated script-only behavior stacks. UI stacks must be binary Livecode stacks (`.livecode` extension) because they are displayed to the user. However, you can separate the scripts for the UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
+The `ui` folder in [your app folder](Your-App-Folder) is where you store the user interface stacks for your application along with their associated script-only behavior stacks.
+
+UI stacks must be binary Livecode stacks (`.livecode` extension) because they are displayed to the user. However, you can separate the scripts for the UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
 
 ## Adding a UI stack
 
