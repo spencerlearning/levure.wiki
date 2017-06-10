@@ -89,10 +89,9 @@ While this is a bit of work to set up, you can now edit your scripts with a text
 
 ## Creating script-only behaviors with LiveCode 9
 
-In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
+In LiveCode 9 the behaviors interface in the property inspector adds features to help perform the above operations for you. In particular, the new features help with converting the scripts embedded in existing stacks into script-only behaviors.
 
-* Screencast: [Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
-
+* [Screencast: Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
 
 ## Update ui section in app.yml
 
