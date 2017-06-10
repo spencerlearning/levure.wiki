@@ -45,7 +45,7 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. The stack script, card scripts, group scripts, and other object scripts each go into separate script-only stacks.
 
-Using our Document editor example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
+For example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
 
 * :open_file_folder: app
   * :open_file_folder: ui
@@ -69,14 +69,14 @@ The final step is to assign each script-only stack as the behavior of its corres
 
 In the LiveCode IDE, you can use the property inspector for each object to set the behavior to the corresponding script-only stack.
 
-You can also set the behaviors through scripting. In our Document Editor example, say the stack name of the UI stack `document_editor.livecode` is "Document Editor", the stack name of `stack.livecodescript` is "Stack Script", and the stack name of `card.livecodescript` is "Card Script". We can set the behaviors like this:
+You can also set the behaviors through scripting. In our example, say the stack name of the UI stack `document_editor.livecode` is "Document Editor", the stack name of `stack.livecodescript` is "Stack Script", and the stack name of `card.livecodescript` is "Card Script". We can set the behaviors like this:
 
 ```
 set the behavior of stack "Document Editor" to stack "Stack Script"
 set the behavior of card 1 of stack "Document Editor" to stack "Card Script"
 ```
 
-Now when the `document_editor.livecode` UI stack is opened in the application, the stack and card scripts are automatically opened and attached as behaviors to their respective objects.
+Now when the `document_editor.livecode` UI stack is opened in the application, the stack and card scripts are automatically opened and attached as behaviors to the stack and card objects respectively.
 
 While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control software.
 
