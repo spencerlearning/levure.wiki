@@ -27,18 +27,26 @@ go stack "Document Editor"
 
 ## Separating UI scripts into script-only behaviors
 
-If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because any scripts embedded in them them are inaccessible outside the LiveCode IDE. The solution is to separate out the scripts for a UI stack into script-only behavior stacks.
+If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because any scripts embedded in them are inaccessible outside the LiveCode IDE. The solution is to separate out the scripts for a UI stack into script-only behavior stacks.
 
 The binary stack in a UI component typically contains few or no scripts.
 When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
-After you follow the instructions above to add a UI stack, to separate the scripts into script-only behaviors take these additional steps:
+After you follow the instructions above to add a UI stack, take these additional steps to separate the scripts into script-only behaviors :
 
-1. Create a `behaviors` folder inside of the folder you created for your UI stack, alongside the UI stack file.
+### Create a behaviors folder in the UI stack folder
 
-2. Store each script used in the UI stack as a script only-stack with the extension `.livecodescript` in the `behaviors` folder created in step 1. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts each go into separate script-only stacks.
+Create a `behaviors` folder inside of the folder you created for your UI stack, alongside the UI stack file.
 
-  You are not required to separate the scripts in a UI stack, you can leave some or all of the scripts embedded in the binary stack if you wish. For example, you might leave some very small scripts attached to buttons or other controls embedded in the UI stack and separate larger scripts attached to the stack, cards, or groups into script-only behaviors so they can be managed by version control and edited in a text editor.
+* :open_file_folder: app
+  * :open_file_folder: ui
+    - :open_file_folder: document_editor
+      - document_editor.livecode
+      - :file_folder: behaviors
+
+2. For each script used in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created in step 1. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts each go into separate script-only stacks.
+
+  You do not need to separate the scripts in a UI stack, you can leave some or all of the scripts embedded in the binary stack if you wish. For example, you might leave some very small scripts attached to buttons or other controls embedded in the UI stack and separate larger scripts attached to the stack, cards, or groups into script-only behaviors so they can be managed by version control and edited in a text editor.
 
 The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
 
