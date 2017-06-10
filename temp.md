@@ -25,7 +25,11 @@ And you can open and display the stack by putting this line in a script:
 go stack "Document Editor"
 ```
 
-If you plan on using version control software or prefer to edit your LiveCode scripts in a text editor then there are some additional steps:
+## Separating scripts into script-only behaviors
+
+If you plan on using version control or prefer to edit your LiveCode scripts in a text editor then you will need to separate the scripts for a UI stack into script-only behavior stacks.
+
+there are some additional steps:
 
 1. Create a `behaviors` folder inside of the folder you created in step 1.
 2. Store the scripts used in the ui stacks in the `behaviors` folder as script-only stacks using the extension `.livecodescript`. The exception to this would be the scripts you attach to buttons or other controls that only call handlers stored in the script only stacks.
