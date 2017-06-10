@@ -6,7 +6,7 @@ UI stacks must be binary Livecode stacks (`.livecode` extension) because they ar
 
 To add user interface stacks to your application do the following:
 
-1. Create a folder in the `ui` folder that describes the user interface stack(s) you want to add.
+1. Create a folder in the `ui` folder that describes the UI stack(s) you want to add.
 
 2. Create one or more binary stacks (as opposed to script-only stacks) and place them in the folder you just created.
 
