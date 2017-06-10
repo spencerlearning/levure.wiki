@@ -1,6 +1,11 @@
-The `ui` folder is where all stacks that can be displayed to the end user are stored. To add a user interface stack to your application do the following:
+The `ui` folder in [your app folder](Your-App-Folder) is where you store the user interface stacks for your application along with their associated script-only behavior stacks. UI stacks must be binary Livecode stacks (`.livecode` extension) because they are displayed to the user. However, you can separate the scripts for the UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
+
+## Adding a UI stack
+
+To add a UI stack to your application do the following:
 
 1. Create a folder in the `ui` folder that describes the user interface stack(s) you want to add.
+
 2. Create one or more binary stacks (as opposed to script-only stacks) and place them in the folder you just created.
 
 The next time you open your application in the LiveCode IDE you can reference the stacks by stack name in order to open them.
