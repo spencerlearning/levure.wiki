@@ -45,6 +45,16 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. For example, the stack script, card scripts, group scripts, and other object scripts would each go into separate script-only stacks.
 
+Using our Document editor example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create  script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
+
+* :open_file_folder: app
+  * :open_file_folder: ui
+    - :open_file_folder: document_editor
+      - document_editor.livecode
+      - :open_file_folder: behaviors
+        - card.livecodescript
+        - stack.livecodescript
+
 It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. For example, you might choose to separate larger scripts like stack, card, and group scripts and leave very small scripts for buttons and other controls embedded in the binary stack.
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
@@ -55,17 +65,9 @@ To add script-only stack references using the LiveCode IDE, open the UI stack an
 
 ### 4. Assign the script-only stacks as behaviors
 
-The final step is to assign each script-only stack as the behavior of its corresponding object in your UI stack.
+After adding the references to the `stackFiles` of the UI stack, the final step is to assign each script-only stack as the behavior of its corresponding object in your UI stack. Then when the UI binary stack is opened in your application, the scripts are automatically opened and attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
-Here is an example of what the end result looks like in the file system:
 
-* :open_file_folder: app
-  * :open_file_folder: ui
-    - :open_file_folder: document_editor
-      - document_editor.livecode
-      - :open_file_folder: behaviors
-        - card.livecodescript
-        - stack.livecodescript
 
 While this is a bit of work to set up, you can now track changes made to your scripts using version control software. In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
