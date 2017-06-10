@@ -10,7 +10,7 @@ To add user interface stacks to your application do the following:
 
 2. Create one or more standard binary stacks in the LiveCode IDE and place them in the folder you just created.
 
-The next time you open your application in the LiveCode IDE you can reference the UI stacks by stack name in order to open them.
+The next time you open your application in the LiveCode IDE you can reference the UI stacks by stack name to open and display them.
 
 For example, say you have a UI stack with file name `document_editor.livecode` and stack name `Document Editor`. The `ui` folder would look like this:
 
@@ -43,7 +43,7 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 ### 2. Create script-only stacks for UI stack scripts
 
-For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. The stack script, card scripts, group scripts, and other object scripts would each go into separate script-only stacks.
+For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. The stack script, card scripts, group scripts, and other object scripts each go into separate script-only stacks.
 
 Using our Document editor example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
 
@@ -55,7 +55,7 @@ Using our Document editor example, say we create a `document_editor.livecode` UI
         - card.livecodescript
         - stack.livecodescript
 
-It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. For example, you might choose to separate larger scripts like stack, card, and group scripts and leave very small scripts for buttons and other controls embedded in the binary stack.
+It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. You might choose to only separate larger scripts like stack, card, and group scripts and leave very small scripts for buttons and other controls embedded in the binary stack.
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
 
@@ -65,14 +65,24 @@ To add script-only stack references using the LiveCode IDE, open the UI stack an
 
 ### 4. Assign the script-only stacks as behaviors
 
-After adding the references to the `stackFiles` of the UI stack, the final step is to assign each script-only stack as the behavior of its corresponding object in your UI stack. Then when the UI binary stack is opened in your application, the scripts are automatically opened and attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
+The final step is to assign each script-only stack as the behavior of its corresponding object in the UI stack. 
+
+In the LiveCode IDE, you can use the property inspector for each object to set the behavior to the corresponding script-only stack.
+
+You can also set the behaviors through scripting. In our Document Editor example, say the stack name of the UI stack `document_editor.livecode` is "Document Editor", the stack name of `stack.livecodescript` is "Stack Script", and the stack name of `card.livecodescript` is "Card Script". We can set the behaviors like this:
+
+```
+set the behavior of stack "Document Editor" to stack "Stack Script"
+set the behavior of card 1 of stack "Document Editor" to stack "Card Script"
+```
+
+Now when the `document_editor.livecode` UI stack is opened in the application, the stack and card scripts are automatically opened and attached as behaviors to their respective objects.
+
+While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control software.
+
+In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
 
-
-While this is a bit of work to set up, you can now track changes made to your scripts using version control software. In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
-
-
-The binary stack in a UI component typically contains few or no scripts.
 When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
 The `ui` folder sits alongside the `app.yml` file in [your app folder](Your-App-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behavior scripts.
