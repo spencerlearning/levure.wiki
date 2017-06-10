@@ -2,9 +2,9 @@ The `ui` folder in [your app folder](Your-App-Folder) is where you store the use
 
 UI stacks must be binary Livecode stacks (`.livecode` extension) because they are displayed to the user. You must use the LiveCode IDE to edit the appearance of UI stacks. However, you can separate the scripts for a UI stack into script-only behavior stacks (`.livecodescript` extension) so they can be edited with a text editor and managed by version control.
 
-## Adding a UI stack
+## Adding UI stacks
 
-To add a UI stack to your application do the following:
+To add user interface stacks to your application do the following:
 
 1. Create a folder in the `ui` folder that describes the user interface stack(s) you want to add.
 
