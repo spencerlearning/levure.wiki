@@ -27,10 +27,7 @@ go stack "Document Editor"
 
 ## Separating UI scripts into script-only behaviors
 
-If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because any scripts embedded in them are inaccessible outside the LiveCode IDE. The solution is to separate out the scripts for a UI stack into script-only behavior stacks.
-
-The binary stack in a UI component typically contains few or no scripts.
-When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
+If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because their embedded scripts are inaccessible outside the LiveCode IDE. The solution is to separate out the scripts for a UI stack into script-only behavior stacks.
 
 After you follow the instructions above to add a UI stack, take these additional steps to separate the scripts into script-only behaviors :
 
@@ -72,6 +69,9 @@ Here is an example of what the end result looks like in the file system:
 
 While this is a bit of work to set up, you can now track changes made to your scripts using version control software. In LiveCode 9 the behaviors interface in the property inspector will have the ability to perform all of the above operations for you.
 
+
+The binary stack in a UI component typically contains few or no scripts.
+When the UI binary stack is opened, the scripts are attached to their corresponding objects (stack, cards, groups, buttons, etc.) as behaviors.
 
 The `ui` folder sits alongside the `app.yml` file in [your app folder](Your-App-Folder). The `ui` folder is where you store the LiveCode binary stacks for your user interface along with their behavior scripts.
 
