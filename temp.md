@@ -8,7 +8,7 @@ To load a Levure application in the LiveCode IDE, do the following:
 
 You must always start your application with the standalone to ensure all the stacks in your application are properly loaded.
 
-## Examining the sample application
+## Loading the sample application
 
 After you create a new application project, before you make any changes to the `app` folder, you can run a minimal sample application with the standalone. When you open `standalone.livecode` and click the _Open Application_ button, the Sample Window stack opens.
 
