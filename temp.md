@@ -62,7 +62,7 @@ For example, say we create a `document_editor.livecode` UI stack with no scripts
         - card.livecodescript
         - stack.livecodescript
 
-It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. You might choose to only separate larger scripts like stack, card, and group scripts and leave very small scripts for buttons and other controls embedded in the binary stack.
+It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason you are separating the scripts is to make them accessible to version control or a text editor. You might choose to only separate longer scripts like stack, card, and group scripts and leave short scripts for buttons and other controls embedded in the binary stack.
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
 
