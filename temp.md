@@ -5,7 +5,7 @@ UI stacks must be binary LiveCode stacks (`.livecode` extension) because they ha
 ## Contents
 
 * [Adding UI stacks](#adding-ui-stacks)
-* [Separating UI scripts into script-only behaviors](#separating-UI-scripts-into-script-only-behaviors)
+* [Separating UI scripts into script-only behaviors](#separating-ui-scripts-into-script-only-behaviors)
 * LiveCode 9
 * The ui section in app.yml
 
