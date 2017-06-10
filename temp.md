@@ -20,7 +20,7 @@ To see the stacks that make up a basic Levure application, open your LiveCode Pr
 * LevureSampleWindow
 * LevureStandalone
 
-The two Sample Window stacks pertain to the user interface and will be replaced by your stacks when you develop your application. The three remaining stacks are the core stacks found in every Levure application:
+The two Sample Window stacks pertain to the user interface and will be replaced by your own UI stacks when you develop your application. The three remaining stacks are the core stacks found in every Levure application:
 
 * app
 * LevureFramework
