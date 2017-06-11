@@ -134,14 +134,12 @@ The stack you target with `filename` will be added to the list of stack files fi
 
 ```
 # app.yml
-...
+
 ui:
   - filename: [relative path to a specific component folder or a stack file within components folder]
     encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
   - folder: [path to folder containing components]
     encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
-...
-```
 
-The third method allows you to target a single stack file to load. This is useful if you need to have a different encryption setting for a particular stack file.
+```
 
