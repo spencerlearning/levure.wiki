@@ -50,7 +50,7 @@ Create a `behaviors` folder inside of the folder you created for your UI stack, 
 
 ### 2. Create script-only stacks for UI stack scripts
 
-For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. The stack, card, group, and other object scripts each go into their own separate script-only stacks.
+For each script in the UI stack that you want to separate, create a script only-stack with the extension `.livecodescript` and store it in the `behaviors` folder created above. The script for each object in the UI stack goes into its own script-only stack. Stack, card, group, and other object scripts each go into separate script-only stacks.
 
 For example, say we create a `document_editor.livecode` UI stack with no scripts and store it in a `document_editor` folder in the `ui` folder. Next we create script-only stacks containing the stack script and card script and store them in a `behaviors` folder. Our `document_editor` folder now looks like this:
 
@@ -62,11 +62,11 @@ For example, say we create a `document_editor.livecode` UI stack with no scripts
         - card.livecodescript
         - stack.livecodescript
 
-It is up to you whether you separate some or all of the UI stack scripts into script-only stacks. The only reason for separating the scripts is to make them accessible to version control or a text editor. You might choose to only separate longer scripts like stack, card, and group scripts and leave short scripts for buttons and other controls embedded in the binary stack.
+It is up to you whether you separate all or some of the UI stack scripts into script-only stacks. The only reason for separating the scripts is to make them accessible to version control or a text editor. You might choose to only separate longer scripts like stack, card, and group scripts and leave short scripts for buttons and other controls embedded in the binary stack.
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
 
-After creating your script-only stacks, the next step is to add references to the stacks to the `stackFiles` property of the UI stack. This makes the script-only stacks accessible to objects in the UI stack so the scripts can be loaded as behaviors of the objects.
+After creating your script-only stacks, the next step is to add their stack references to the `stackFiles` property of the UI stack. This makes the script-only stacks accessible to objects in the UI stack and allows the scripts to be loaded as behaviors of the objects.
 
 To add script-only stack references using the LiveCode IDE, open the UI stack and then open the stack property inspector. Navigate to the __Stack Files__ tab and add the script-only stacks from the `behaviors` folder to the `stackfiles` property.
 
@@ -117,7 +117,7 @@ ui:
 
 ### Overriding encryption setting for UI stacks and folders
 
-Another reason you might modify the `ui` section in `app.yml` is to override the global encryption setting for specific UI stacks or folders of UI stacks. (The global encryption setting for your application is set by the `encrypt stacks` value in `app.yml`.)
+Another reason you might want to modify the `ui` section in `app.yml` is to override the global encryption setting for specific UI stacks or folders of UI stacks. (The global encryption setting for your application is set by the `encrypt stacks` value in `app.yml`.)
 
 For example, if your application is encrypted with a password but you have a UI stack that you don't want to be password protected then you could do this:
 
