@@ -1,4 +1,12 @@
-The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) file that describes the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder).
+The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) file that describes the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). You will edit this file using the text editor of your choice.
+
+## Contents
+
+* Overview
+* Formatting rules
+* Settings
+
+## Overview
 
 The `levure.livecodescript` (stack name `LevureFramework`) framework  uses the settings in `app.yml` when loading your application into the LiveCode IDE as well as when packaging your application for distribution.
 
@@ -6,9 +14,11 @@ In the `app.yml` file you can specify UI stacks, libraries, helpers, backscripts
 
 When your application is packaged into distribution builds, `app.yml` specifies the necessary resources that need to be brought together to build the final application.
 
+## Formatting rules
+
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
 
-## app.yml settings
+## Settings
 
 GENERAL
 * [name](#name)
@@ -25,7 +35,7 @@ GENERAL
 
 STACKS, HELPERS, AND EXTENSIONS
 
-## name
+### name
 
 TODO
 
@@ -33,7 +43,7 @@ TODO
 name:
 ```
 
-## version
+### version
 
 TODO
 
@@ -41,7 +51,7 @@ TODO
 version: x[.x[.x]]
 ```
 
-## build
+### build
 
 TODO
 
