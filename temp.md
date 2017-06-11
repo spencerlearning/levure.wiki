@@ -15,7 +15,7 @@ To add user interface stacks to your application do the following:
 
 1. Create a folder in the `ui` folder that describes the UI stack(s) you want to add.
 
-2. Create one or more standard binary stacks in the LiveCode IDE and place them in the folder you just created.
+2. Create one or more binary stacks (`.livecode` extension) in the LiveCode IDE and place them in the folder you just created.
 
 The next time you open your application in the LiveCode IDE you can reference the UI stacks by stack name to open and display them.
 
