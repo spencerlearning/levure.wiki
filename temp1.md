@@ -16,6 +16,7 @@ GENERAL
 * [build](#build)
 * [encrypt stacks](#encrypt-stacks)
 * [multiple instances](#multiple-instances)
+>
 * [relaunch in background](#relaunch-in-background)
 * [shutdown when all windows are closed](#shutdown-when-all-windows-are-closed)
 * [creator code](#creator-code)
