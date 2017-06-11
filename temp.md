@@ -104,7 +104,9 @@ ui:
   - folder: ./ui
 ```
 
-If you want to change this so that only one UI stack folder is loaded, for example only the `document_editor` folder, do this:
+### Loading a single UI stack folder
+
+You can modify the `ui` section in `app.yml` to only load one UI stack folder instead of all of them. For example, if you only want to load the UI stack(s) in the `ui/document_editor` folder, do this:
 
 ```
 # app.yml
@@ -112,6 +114,8 @@ If you want to change this so that only one UI stack folder is loaded, for examp
 ui:
   - folder: ./ui/document_editor
 ```
+
+### Overriding encryption setting for UI stacks and folders
 
 Another reason you might modify the `ui` section in `app.yml` is to override the global encryption setting for specific UI stacks or folders of UI stacks. (The global encryption setting for your application is set by the `encrypt stacks` value in `app.yml`.)
 
@@ -127,7 +131,6 @@ ui:
 ```
 
 The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the UI stack folders in the `ui` folder will be loaded. The framework will see that the `ui/document_editor/document_editor.livecode` stack file has already been loaded and will skip it when loading the stack files in the `ui` folder thus leaving it unencrypted.
-
 
 ```
 # app.yml
