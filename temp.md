@@ -89,7 +89,7 @@ While this is a bit of work to set up, you can now edit your scripts with a text
 
 ## Creating script-only behaviors with LiveCode 9
 
-In LiveCode 9 the behaviors section in the property inspector has features to help perform the above operations for you. In particular, the features help with the process of converting scripts already embedded in existing stacks into script-only behaviors.
+In LiveCode 9, the behaviors section in the property inspector has features to help perform the above operations for you. In particular, the features help with the process of converting scripts already embedded in existing stacks into script-only behaviors.
 
 * [Screencast: Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
 
