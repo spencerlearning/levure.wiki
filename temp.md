@@ -34,7 +34,7 @@ go stack "Document Editor"
 
 ## Separating UI scripts into script-only behaviors
 
-If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because their embedded scripts are inaccessible outside the LiveCode IDE. The solution is to separate out the scripts for a UI stack into script-only behavior stacks.
+If you are using version control or prefer to edit your scripts with a text editor, then binary UI stacks present a problem because their embedded scripts are inaccessible outside the LiveCode IDE. The solution is to separate the scripts for a UI stack into script-only behavior stacks.
 
 After you have followed the instructions above to add a UI stack, take these additional steps to separate the scripts into script-only behaviors :
 
