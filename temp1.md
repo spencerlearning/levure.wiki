@@ -8,10 +8,46 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
 
+## app.yml settings
+
+GENERAL
+* [name](#name)
+* [version](#version)
+* [build](#build)
+* [encrypt stacks](#encrypt-stacks)
+* [multiple instances](#multiple-instances)
+* [relaunch in background](#relaunch-in-background)
+* [shutdown when all windows are closed](#shutdown-when-all-windows-are-closed)
+* [creator code](#creator-code)
+* [application data folder](#application-data-folder)
+* [preferences filename](#preferences-filename)
+
+STACKS, HELPERS, AND EXTENSIONS
+
+## name
+
+TODO
+
 ```
-name:
+
+## version
+
+TODO
+
+```
 version: x[.x[.x]]
+```
+
+## build
+
+TODO
+
+```
 build: [x]
+```
+
+
+```
 encrypt stacks: true|false [If true then create an .env file alongside the app.yml file with PASSWORD=YOUR_PASSWORD_HERE in it. Don't commit the .env file to your version control repository.]
 multiple instances: true|false
 relaunch in background: true|false
