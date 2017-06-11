@@ -66,7 +66,7 @@ It is up to you whether you separate all or some of the UI stack scripts into sc
 
 ### 3. Add references to script-only stacks to stackFiles of UI stack
 
-After creating your script-only stacks, the next step is to add their stack references to the `stackFiles` property of the UI stack. This makes the script-only stacks accessible to objects in the UI stack and allows the scripts to be loaded as behaviors of the objects.
+After creating your script-only stacks, the next step is to add their references to the `stackFiles` property of the UI stack. This makes the script-only stacks accessible to objects in the UI stack and allows the scripts to be loaded as behaviors of the objects.
 
 To add script-only stack references using the LiveCode IDE, open the UI stack and then open the stack property inspector. Navigate to the __Stack Files__ tab and add the script-only stacks from the `behaviors` folder to the `stackfiles` property.
 
