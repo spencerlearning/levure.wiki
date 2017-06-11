@@ -18,7 +18,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
 
-## app.yml Settings
+## app.yml settings
 
 GENERAL
 * [name](#name)
