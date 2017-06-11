@@ -83,7 +83,7 @@ set the behavior of stack "Document Editor" to stack "Stack Script"
 set the behavior of card 1 of stack "Document Editor" to stack "Card Script"
 ```
 
-Now when the `document_editor.livecode` UI stack is opened in the application, the stack and card scripts are automatically opened and attached as behaviors to the stack and card objects respectively.
+Now when the `document_editor.livecode` UI stack is opened in the application, the stack and card scripts are automatically opened as behaviors of the stack and card objects.
 
 While this is a bit of work to set up, you can now edit your scripts with a text editor outside the LiveCode IDE and track changes to your scripts using version control.
 
