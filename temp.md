@@ -7,7 +7,7 @@ UI stacks must be binary LiveCode stacks (`.livecode` extension) because they ha
 * [Adding UI stacks](#adding-ui-stacks)
 * [Separating UI scripts into script-only behaviors](#separating-ui-scripts-into-script-only-behaviors)
 * [Creating script-only behaviors with LiveCode 9](#creating-script-only-behaviors-with-livecode-9)
-* The ui section in app.yml
+* [The ui section in app.yml](#the-ui-section-in-appyml)
 
 ## Adding UI stacks
 
@@ -93,7 +93,7 @@ In LiveCode 9 the behaviors section in the property inspector adds features to h
 
 * [Screencast: Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
 
-## Update ui section in app.yml
+## The ui section in app.yml
 
 By default the `app.yml` file is configured to automatically load all UI stacks stored in folders in the `ui` folder.
 
