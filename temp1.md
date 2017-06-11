@@ -1,10 +1,10 @@
-The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) file that describes the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). You will edit this file using the text editor of your choice.
+The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) file that defines the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder). You edit this file using the text editor of your choice.
 
 ## Contents
 
-* Overview
-* Formatting rules
-* Settings
+* [Overview](#overview)
+* [Formatting rules](#formatting-rules)
+* [Settings](#settings)
 
 ## Overview
 
