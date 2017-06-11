@@ -76,7 +76,7 @@ The final step is to assign each script-only stack as the behavior of its corres
 
 In the LiveCode IDE, you can use the property inspector for each object to set the behavior to the corresponding script-only stack.
 
-You can also set the behaviors through scripting. In our example, say the stack name of the UI stack `document_editor.livecode` is "Document Editor", the stack name of `stack.livecodescript` is "Stack Script", and the stack name of `card.livecodescript` is "Card Script". We can set the behaviors like this:
+You can also set the behaviors through scripting. In our example, say the stack name of the `document_editor.livecode` UI stack is "Document Editor", the stack name of `stack.livecodescript` is "Stack Script", and the stack name of `card.livecodescript` is "Card Script". We can set the behaviors like this:
 
 ```
 set the behavior of stack "Document Editor" to stack "Stack Script"
