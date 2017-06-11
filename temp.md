@@ -89,13 +89,23 @@ While this is a bit of work to set up, you can now edit your scripts with a text
 
 ## Creating script-only behaviors with LiveCode 9
 
-In LiveCode 9 the behaviors interface in the property inspector adds features to help perform the above operations for you. In particular, the new features help with converting the scripts embedded in existing stacks into script-only behaviors.
+In LiveCode 9 the behaviors section in the property inspector adds features to help perform the above operations for you. In particular, the new features help with converting the scripts embedded in existing stacks into script-only behaviors.
 
 * [Screencast: Creating Script Only Behaviors with LiveCode 9](https://www.youtube.com/watch?v=eyggLzIbeSU)
 
 ## Update ui section in app.yml
 
-The default `app.yml` file that is created for a new application will automatically load any `ui` components located in the `app/ui` folder. You will only need to update the `app.yml` file if you need to change the load order, the encryption setting, or if you have stored the `ui` component elsewhere. Here are some syntax examples:
+The default `app.yml` file that is created for a new application will automatically load any UI stacks stored in folders in the `app/ui` folder.
+
+```
+# app.yml
+...
+ui:
+  - folder: ./ui
+...
+```
+
+You will only need to update the `app.yml` file if you need to change the load order, the encryption setting, or if you have stored the `ui` component elsewhere. Here are some syntax examples:
 
 ```
 # app.yml
