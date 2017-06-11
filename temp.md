@@ -95,17 +95,39 @@ In LiveCode 9 the behaviors section in the property inspector adds features to h
 
 ## Update ui section in app.yml
 
-The default `app.yml` file that is created for a new application will automatically load any UI stacks stored in folders in the `app/ui` folder.
+By default the `app.yml` file is configured to automatically load all UI stacks stored in folders in the `ui` folder.
 
 ```
 # app.yml
-...
+
 ui:
   - folder: ./ui
-...
 ```
 
-You will only need to update the `app.yml` file if you need to change the load order, the encryption setting, or if you have stored the `ui` component elsewhere. Here are some syntax examples:
+If you want to change this so that only one UI stack folder is loaded, for example only the `document_editor` folder, do this:
+
+```
+# app.yml
+
+ui:
+  - folder: ./ui/document_editor
+```
+
+Another reason you might modify the `ui` section in `app.yml` is to override the global encryption setting for specific UI stacks or folders of UI stacks. (The global encryption setting for your application is set by the `encrypt stacks` value in `app.yml`.)
+
+For example, if your application is encrypted with a password but you have a UI stack that you don't want to be password protected then you could do this:
+
+```
+# app.yml
+
+ui:
+  - filename: ./ui/document_editor/document_editor.livecode
+    encrypt: false
+  - folder: ./ui
+```
+
+The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the UI stack folders in the `ui` folder will be loaded. The framework will see that the `ui/document_editor/document_editor.livecode` stack file has already been loaded and will skip it when loading the stack files in the `ui` folder thus leaving it unencrypted.
+
 
 ```
 # app.yml
@@ -118,45 +140,5 @@ ui:
 ...
 ```
 
-## Examples
-
-When a UI component is loaded, the UI binary stack is opened and the associated behavior scripts are opened and attached to their corresponding objects in the stack. The UI binary stack along with its behaviors is now in memory and available to your application.
-
-There are three ways to load UI components in `app.yml`. The first way is to specify a folder that contains UI component folders. The second way is to target a specific UI component folder. The third way is to target a specific binary stack file within a UI component folder.
-
-### Example 1
-
-If you specify a folder containing UI component folders, then all UI components in the folder will be loaded.
-
-To load all UI components in the `ui` folder, specify this in your `app.yml`:
-
-```
-ui:
-  - folder: ./ui
-```
-
-### Example 2
-
-The second method allows you to target a single UI component to load.
-
-For example, to load an `about` UI component, specify this in your `app.yml`:
-
-```
-ui:
-  - folder: ./ui/about
-```
-
-### Example 3
-
 The third method allows you to target a single stack file to load. This is useful if you need to have a different encryption setting for a particular stack file.
 
-For example, if your application is encrypted with a password but you have a UI component stack that shouldn't be password protected then you could do this:
-
-```
-ui:
-  - filename: ./ui/about/about.livecode
-    encrypt: false
-  - folder: ./ui
-```
-
-The stack you target with `filename` will be added to the list of stack files first along with the encryption setting. Then the folder of UI components will be loaded. The framework will see that the `ui/about/about.livecode` stack file has already been loaded and will skip it when loading the stack files in the `./ui` folder thus leaving it unencrypted.
