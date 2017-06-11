@@ -4,7 +4,7 @@ The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) file that def
 
 * [Overview](#overview)
 * [Formatting rules](#formatting-rules)
-* [Settings](#settings)
+* [app.yml settings](#appyml-settings)
 
 ## Overview
 
