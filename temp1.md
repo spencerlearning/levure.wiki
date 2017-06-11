@@ -61,6 +61,18 @@ TODO
 build: [x]
 ```
 
+### encrypt stacks
+
+You set `encrypt stacks` to true or false.
+
+```
+encrypt stacks: false
+```
+
+If you set `encrypt stacks` to true, then you will need to create an `.env` file alongside the `app.yml` file with PASSWORD=YOUR_PASSWORD_HERE in it. Don't commit the `.env` file to your version control repository.
+
+* [Learn about using encryption for your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
+
 
 ```
 encrypt stacks: true|false [If true then create an .env file alongside the app.yml file with PASSWORD=YOUR_PASSWORD_HERE in it. Don't commit the .env file to your version control repository.]
