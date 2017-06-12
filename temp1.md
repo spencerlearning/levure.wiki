@@ -23,7 +23,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 3. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
 
    ```
-   name: My  Application
+   name: My Application
    version: 1.0.0
    ```
 
