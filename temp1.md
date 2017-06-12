@@ -2,7 +2,7 @@
 
 * [Overview](#overview)
 * [Settings](#settings)
-* [app.yml settings](#appyml-settings)
+* [Formatting rules](#formatting-rules)
 
 ## Overview
 
