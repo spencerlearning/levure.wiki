@@ -83,10 +83,10 @@ STACKS, HELPERS, AND EXTENSIONS
 
 ## name
 
-TODO
+You set `name` to the name of your application.
 
 ```
-name:
+name: My Application
 ```
 
 ## version
@@ -113,7 +113,7 @@ You set `encrypt stacks` to true or false.
 encrypt stacks: false
 ```
 
-If you set `encrypt stacks` to true, then you will need to create an `.env` file alongside the `app.yml` file with PASSWORD=YOUR_PASSWORD_HERE in it. Don't commit the `.env` file to your version control repository.
+If you set `encrypt stacks` to true, then you will need to create an `.env` file alongside the `app.yml` file with PASSWORD=YOUR_PASSWORD_HERE in it. If you are using version control, don't commit the `.env` file to your version control repository.
 
 * [Learn about encrypting and unencrypting your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
 
@@ -135,7 +135,7 @@ You set `relaunch in background` to true or false.
 relaunch in background: false
 ```
 
-When the `relaunch` message is processed by the levure standalone, a `RelaunchApplication` message will be dispatched to the `app` stack. If your application requires any special logic for bringing windows forward then it should be handled here. If any command line parameters are passed to `relaunch` then the `ProcessCommandLineParameters` message will be dispatched to the `app` stack as well.
+When the `relaunch` message is sent to the standalone and processed by the framework, a `RelaunchApplication` message will be dispatched to the `app` stack. If your application requires any special logic for bringing windows forward then it should be handled here. If any command line parameters are passed to `relaunch` then the `ProcessCommandLineParameters` message will be dispatched to the `app` stack as well.
 
 ## shutdown when all windows are closed
 
