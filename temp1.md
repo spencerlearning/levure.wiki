@@ -26,7 +26,7 @@ You specify the default values by entering them as setting: value pairs
 
 # This is a comment.
 
-name: # This is another comment
+name: My Application # This is another comment
 ```
 
 2. You can add blank lines. Make sure there are no spaces at the front of the blank line.
