@@ -1,54 +1,30 @@
-The `libraries` folder in [your app folder](Your-App-Folder) is where you store the library stacks for your application. Library stacks can be script-only stacks or binary stacks.
+The `behaviors` folder sits alongside the `app.yml` file in [your app folder](Your-App-Folder). It holds script-only stack files that will be opened on application startup so they are loaded in memory and available globally for use as behaviors.
 
-## Contents
+After a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior which makes it possible to chain behaviors.
 
-* [Adding libraries](#adding-libraries)
-* [The libraries section in app.yml](#the-libraries-section-in-appyml)
+Behaviors can be loaded individually or in bulk. You specify which behaviors to load in `app.yml`. If you specify a folder then every file in that folder and any subfolders should be a script-only LiveCode stack. The folder will load recursively so any subfolders will be loaded as well.
 
-## Adding libraries
+## Update behaviors section in app.yml
 
-To add a library to your application simply add the stack or script-only stack to the `libraries` folder. The next time you [load your application](Loading-an-Application-in-the-LiveCode-IDE) in the LiveCode IDE all stacks in the `libraries` folder will be put in use with `start using` and all public handlers will be in the message path.
-
-* :open_file_folder: app
-  - :open_file_folder: libraries
-    - my_common_handlers.livecodescript
-
-If you add a subfolder to the `libraries` folder then all stacks and script-only stacks in the subfolder will also be loaded as libraries when you open your application.
-
-## The libraries section in app.yml
-
-The `libraries` section in your `app.yml` file specifies which stacks will be loaded as libraries. By default, `app.yml` is configured to load all stacks in the `libraries` folder and its subfolders as libraries:
+Whenever you add or remove behavior stacks be sure to update the `behaviors` section of `app.yml`. This enables the framework to properly load your behavior stacks at startup.
 
 ```
 # app.yml
-
-libraries:
-  - folder: ./libraries
+...
+behaviors:
+  - filename: [relative path to stack file within behaviors folder]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for this stack.
+  - folder: [relative path a folder with behavior stack files]
+    encrypt: Optional parameter that can override the `encrypt stacks` setting for all stacks in the folder.
+  ...
+...
 ```
 
-If you wish, you can customize the `libraries` section to load library stacks from other folders or to override the default encryption setting for some of your libraries.
-
-### Examples
-
-TODO: Give `app.yml` examples of:
-
-* Loading a shared libraries folder
-* Loading an individual shared library stack
-
-  ```
-  libraries:
-    - filename: ../../shared/mylibrary.livecodescript
-    - folder: ./libraries
-  ```
-* Overriding encryption for a libraries folder or subfolder
-* Overriding encryption for an individual library stack
+## Examples
 
 ```
-# app.yml
-
-libraries:
-  - filename: [relative path to stack file within libraries folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path to a folder containing library stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
+behaviors:
+  - filename: ./behaviors/my_unencrypted_behavior.livecodescript
+    encrypt: false
+  - folder: ./behaviors
 ```
