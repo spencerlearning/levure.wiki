@@ -47,7 +47,11 @@ When your application is packaged into distribution builds, `app.yml` specifies 
      - filename: "[[FRAMEWORK]]/helpers/preferences"
    ```
 
-6. Normally you will not use quotes around your settings values. The exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located. The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by LiveCode function `revEnvironmentCustomizationPath()` on your computer.
+6. Normally you will not use quotes around your settings values. The exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables.
+
+The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
+
+The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by LiveCode function `revEnvironmentCustomizationPath()` on your computer.
 
 ## app.yml settings
 
