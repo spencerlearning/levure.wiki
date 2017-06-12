@@ -72,7 +72,7 @@ GENERAL
 * [preferences filename](#preferences-filename)
 
 STACKS, HELPERS, AND EXTENSIONS
-* [ui](ui)
+* [ui](ui#the-ui-section-in-appyml)
 * [libraries](libraries)
 * [behaviors](behaviors)
 * [frontscripts](frontscripts-and-backscripts)
