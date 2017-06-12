@@ -183,11 +183,6 @@ preferences filename:
     macos: [com.mycompany.myapplication]
     windows: [MyApplication Preferences or com.mycompany.myapplication]
     linux: [MyApplication Preferences or com.mycompany.myapplication]
-ui:
-  - filename: [relative path to a specific `ui` folder or a stack file within `ui` folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [path to folder containing `ui` components]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
 libraries:
   - filename: [relative path to stack file within libraries folder]
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
