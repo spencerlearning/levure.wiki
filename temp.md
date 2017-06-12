@@ -33,14 +33,13 @@ If you wish, you can customize the `libraries` section to load library stacks fr
 TODO: Give `app.yml` examples of:
 
 * Loading a shared libraries folder
+* Loading an individual shared library stack
 
   ```
   libraries:
     - filename: ../../shared/mylibrary.livecodescript
     - folder: ./libraries
   ```
-
-* Loading an individual shared library stack
 * Overriding encryption for a libraries folder or subfolder
 * Overriding encryption for an individual library stack
 
