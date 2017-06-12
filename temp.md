@@ -2,10 +2,10 @@ The `libraries` folder in [your app folder](Your-App-Folder) is where you store 
 
 ## Contents
 
-* [Adding a library](#adding-a-library)
+* [Adding libraries](#adding-libraries)
 * [The libraries section in app.yml](#the-libraries-section-in-appyml)
 
-## Adding a library
+## Adding libraries
 
 To add a library to your application simply add the stack or script-only stack to the `libraries` folder. The next time you [load your application](Loading-an-Application-in-the-LiveCode-IDE) in the LiveCode IDE all stacks in the `libraries` folder will be put in use with `start using` and all public handlers will be in the message path.
 
