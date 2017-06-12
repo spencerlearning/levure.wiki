@@ -46,7 +46,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
      - filename: "[[FRAMEWORK]]/helpers/preferences"
    ```
 
-6. Although you normally will not use quotes around your settings values, the exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. You see this in the `helpers` example above.
+6. Although you will normally not use quotes around your settings values, the exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. You see this in the `helpers` example above.
 
    The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
 
