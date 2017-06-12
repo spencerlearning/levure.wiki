@@ -23,10 +23,10 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 3. You enter the value for a setting by typing one space after the colon and then the setting value.
 
-```
-name: My  Application
-version: 1.0.0
-```
+   ```
+   name: My  Application
+   version: 1.0.0
+   ```
 
 4. You can add comments using the hash mark (#) either at the front or end of a line. You can add also add blank lines. Make sure there are no spaces at the front of the blank lines.
 
