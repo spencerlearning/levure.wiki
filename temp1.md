@@ -21,7 +21,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 2. Make sure you use the same number of spaces for each indentation level. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indent a different level. The best way to avoid problems is to stay consistent with the indentation used in the default `app.yml` file.
 
-3. You enter the value for a setting by typing one space after the colon and then the setting value.
+3. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
 
    ```
    name: My  Application
@@ -47,7 +47,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
      - filename: "[[FRAMEWORK]]/helpers/preferences"
    ```
 
-6. Normally you will not use quotes around your settings values. The exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables.
+6. Although you normally you will not use quotes around your settings values, the exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. You see this in the `helpers` example above.
 
    The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
 
