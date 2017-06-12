@@ -91,15 +91,15 @@ name: My Application
 
 ## version
 
-TODO
+You set `version` to the version number of your application. The version format is `x[.x[.x]]`
 
 ```
-version: x[.x[.x]]
+version: 1.0.0
 ```
 
 ## build
 
-TODO
+You set `build` to the build number of your application.
 
 ```
 build: [x]
