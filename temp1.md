@@ -30,24 +30,24 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 4. You can add comments using the hash mark (#) either at the front or end of a line. You can add also add blank lines. Make sure there are no spaces at the front of the blank lines.
 
-```
-# app.yml
-
-# This is a comment.
-
-name: My  Application # This is another comment
-version: 1.0.0
-```
+   ```
+   # app.yml
+   
+   # This is a comment.
+   
+   name: My  Application # This is another comment
+   version: 1.0.0
+   ```
 
 5. In some cases there is a category and a list of settings. List members are denoted by a leading hyphen.
 
-```
-helpers:
-  - folder: ./helpers
-  - filename: "[[FRAMEWORK]]/helpers/preferences"
-```
+   ```
+   helpers:
+     - folder: ./helpers
+     - filename: "[[FRAMEWORK]]/helpers/preferences"
+   ```
 
-6. Normally you will not use quotes around your settings values. The exception is when you use the [[FRAMEWORK]] or [[USER EXTENSIONS]] variables. The [[FRAMEWORK]] variable references the folder where the `levureFramework.livecodescript` file is located. The [[USER EXTENSIONS]] variable references the LiveCode User Extensions folder returned by LiveCode function `revEnvironmentCustomizationPath()` on your computer.
+6. Normally you will not use quotes around your settings values. The exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located. The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by LiveCode function `revEnvironmentCustomizationPath()` on your computer.
 
 ## app.yml settings
 
