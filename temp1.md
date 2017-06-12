@@ -1,5 +1,3 @@
-The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) text file where you specify the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder).
-
 ## Contents
 
 * [Overview](#overview)
@@ -8,6 +6,7 @@ The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) text file whe
 
 ## Overview
 
+The `app.yml` file is a [YAML](https://en.wikipedia.org/wiki/YAML) text file where you specify the configuration settings for your application. This file sits alongside the `standalone.livecode` and `app.livecodescript` stack files in [your app folder](Your-App-Folder).
 
 The `levure.livecodescript` (stack name `LevureFramework`) framework  uses the settings in `app.yml` when loading your application into the LiveCode IDE as well as when packaging your application for distribution.
 
@@ -69,6 +68,12 @@ GENERAL
 * [preferences filename](#preferences-filename)
 
 STACKS, HELPERS, AND EXTENSIONS
+* [ui](ui)
+* [libraries](libraries)
+* [behaviors](behaviors)
+* [frontscripts](frontscripts-and-backscripts)
+* [helpers](helpers)
+* [extensions](extensions)
 
 <br>
 
@@ -149,21 +154,16 @@ In the `application data folder` section you set your `user` and `shared` applic
 
 * [Learn about setting up your application data folder](How-do-I-configure-my-application-data-storage-locations%3F)
 
+## preferences filename
+
+* [Learn about setting up your preferences](preferences)
+
+## copy files
+
+* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-folders-in-my-application-builds%3F)
+
 
 ```
-application data folder:
-  user:
-    default: [relative path to your app data folder within the standard user data folder on the computer]
-    macos: [you can optionally customize the folder on a per-platform basis]
-    windows:
-    linux:
-    ios:
-    android:
-  shared:
-    default: [relative path to your app data folder within the standard shared data folder on the computer]
-    macos: [you can optionally customize the folder on a per-platform basis]
-    windows:
-    linux:
 preferences filename:
   user:
     default: [optional default user preferences file name]
@@ -200,22 +200,24 @@ backscripts:
   - folder: [relative path a folder with backscript stack files]
     encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
-helpers:
-  - filename: [relative path to folder containing helper]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with helper folders]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
 behaviors:
   - filename: [relative path to stack file within behaviors folder]
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   - folder: [relative path a folder with behavior stack files]
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
   ...
+helpers:
+  - filename: [relative path to folder containing helper]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
+  - folder: [relative path a folder with helper folders]
+    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
+  ...
 extensions:
   - filename: [relative path to .lcm extension file]
   - folder: [relative path to folder containing .lcm extensions]
   ...
+
+# PACKAGING
 build folder: [relative path to your distribution builds folder. default is ../builds]
 build profiles:
   all profiles:
@@ -243,14 +245,3 @@ build profiles:
   beta:
   release:
 ```
-
-<br>
-
-
-## preferences filename
-
-* [Learn about setting up your preferences](preferences)
-
-## copy files
-
-* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-folders-in-my-application-builds%3F)
