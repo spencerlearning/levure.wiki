@@ -2,7 +2,7 @@ The `behaviors` folder in [your app folder](Your-App-Folder) is where you store 
 
 When a behavior stack is loaded into memory the `LoadBehavior` message is dispatched to it. This enables a script-only stack to set its own behavior which makes it possible to chain behaviors.
 
-Note that script-only behavior stacks tied to specific objects in your user interface (UI) stacks do not go in this `behaviors` folder. They will go into `behaviors` folders within the UI stack folders in the `ui` folder, as documented [here](ui).
+Note that script-only behavior stacks tied to specific objects in your user interface (UI) stacks do not go into this `behaviors` folder. They will go into `behaviors` folders within the UI stack folders in the `ui` folder, as documented [here](ui).
 
 ## Contents
 
