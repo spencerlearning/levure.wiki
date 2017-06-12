@@ -34,7 +34,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
    
    # This is a comment.
    
-   name: My  Application # This is another comment
+   name: My Application # This is another comment
    version: 1.0.0
    ```
 
