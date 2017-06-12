@@ -102,7 +102,7 @@ version: 1.0.0
 You set `build` to the build number of your application.
 
 ```
-build: [x]
+build: 5
 ```
 
 ## encrypt stacks
