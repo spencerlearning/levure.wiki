@@ -1,8 +1,8 @@
 ## Contents
 
 * [Overview](#overview)
+* [Formatting](#formatting)
 * [Settings](#settings)
-* [Formatting rules](#formatting-rules)
 
 ## Overview
 
@@ -13,6 +13,44 @@ The `levure.livecodescript` (stack name `LevureFramework`) framework  uses the s
 In the `app.yml` file you can specify UI stacks, libraries, helpers, backscripts, and frontscripts to be loaded from any location on your computer, even the LiveCode User Extensions folder.
 
 When your application is packaged into distribution builds, `app.yml` specifies the necessary resources that need to be brought together to build the final application.
+
+## Formatting
+
+1. All indentation is with spaces. Do not use tabs.
+
+2. Make sure you use the same number of spaces for each indentation level. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indent a different level. The best way to avoid problems is to stay consistent with the indentation used in the default `app.yml` file.
+
+3. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
+
+   ```
+   name: My  Application
+   version: 1.0.0
+   ```
+
+4. You can add comments using the hash mark (#) either at the front or end of a line. You can add also add blank lines. Make sure there are no spaces at the front of the blank lines.
+
+   ```
+   # app.yml
+   
+   # This is a comment.
+   
+   name: My  Application # This is another comment
+   version: 1.0.0
+   ```
+
+5. In some cases there is a category and a list of settings. List members are denoted by a leading hyphen.
+
+   ```
+   helpers:
+     - folder: ./helpers
+     - filename: "[[FRAMEWORK]]/helpers/preferences"
+   ```
+
+6. Although you normally will not use quotes around your settings values, the exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. You see this in the `helpers` example above.
+
+   The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
+
+   The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by the LiveCode function `revEnvironmentCustomizationPath()`.
 
 ## Settings
 
@@ -211,41 +249,3 @@ build profiles:
   beta:
   release:
 ```
-
-## Formatting rules
-
-1. All indentation is with spaces. Do not use tabs.
-
-2. Make sure you use the same number of spaces for each indentation level. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indent a different level. The best way to avoid problems is to stay consistent with the indentation used in the default `app.yml` file.
-
-3. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
-
-   ```
-   name: My  Application
-   version: 1.0.0
-   ```
-
-4. You can add comments using the hash mark (#) either at the front or end of a line. You can add also add blank lines. Make sure there are no spaces at the front of the blank lines.
-
-   ```
-   # app.yml
-   
-   # This is a comment.
-   
-   name: My  Application # This is another comment
-   version: 1.0.0
-   ```
-
-5. In some cases there is a category and a list of settings. List members are denoted by a leading hyphen.
-
-   ```
-   helpers:
-     - folder: ./helpers
-     - filename: "[[FRAMEWORK]]/helpers/preferences"
-   ```
-
-6. Although you normally will not use quotes around your settings values, the exception is when you use the `[[FRAMEWORK]]` or `[[USER EXTENSIONS]]` variables. You see this in the `helpers` example above.
-
-   The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
-
-   The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by the LiveCode function `revEnvironmentCustomizationPath()`.
