@@ -51,7 +51,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
    The `[[FRAMEWORK]]` variable references the folder where the `levureFramework.livecodescript` file is located.
 
-   The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by the LiveCode function `revEnvironmentCustomizationPath()` on your computer.
+   The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by the LiveCode function `revEnvironmentCustomizationPath()`.
 
 ## app.yml settings
 
