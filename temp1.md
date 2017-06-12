@@ -19,9 +19,17 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 You specify the default values by entering them as setting: value pairs
 
-1. You can add comments using the hash mark (#).
+1. You can add comments using the hash mark (#) either at the front or end of a line.
 
-2. You can add blank lines.
+```
+# app.yml
+
+# This is a comment.
+
+name: # This is another comment
+```
+
+2. You can add blank lines. Make sure there are no spaces at the front of the blank line.
 
 
 IMPORTANT: Make sure you use the same number of spaces for each indentation level in the YAML file. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indicate indentation in a different level.
