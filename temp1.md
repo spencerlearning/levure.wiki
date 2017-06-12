@@ -160,6 +160,8 @@ In the `application data folder` section you set your `user` and `shared` applic
 
 ## preferences filename
 
+In the `preferences filename` section you set your `user` and `shared` preferences file names.
+
 * [Learn about setting up your preferences](preferences)
 
 ## copy files
