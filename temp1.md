@@ -170,20 +170,6 @@ In the `preferences filename` section you set your `user` and `shared` preferenc
 
 
 ```
-preferences filename:
-  user:
-    default: [optional default user preferences file name]
-    macos: [com.mycompany.myapplication]
-    windows: [MyApplication Preferences or com.mycompany.myapplication]
-    linux: [MyApplication Preferences or com.mycompany.myapplication]
-    ios: [com.mycompany.myapplication]
-    android: [com.mycompany.myapplication]
-  shared:
-    default: [optional default shared preferences file name]
-    macos: [com.mycompany.myapplication]
-    windows: [MyApplication Preferences or com.mycompany.myapplication]
-    linux: [MyApplication Preferences or com.mycompany.myapplication]
-
 # PACKAGING
 build folder: [relative path to your distribution builds folder. default is ../builds]
 build profiles:
