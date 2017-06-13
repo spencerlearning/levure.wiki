@@ -76,7 +76,7 @@ STACKS, HELPERS, AND EXTENSIONS
 * [libraries](libraries)
 * [behaviors](behaviors)
 * [frontscripts](frontscripts-and-backscripts)
-* [helpers](helpers)
+* [helpers](helpers#customizing-the-helpers-section-of-the-appyml-file)
 * [extensions](extensions)
 
 <br>
@@ -183,11 +183,6 @@ preferences filename:
     macos: [com.mycompany.myapplication]
     windows: [MyApplication Preferences or com.mycompany.myapplication]
     linux: [MyApplication Preferences or com.mycompany.myapplication]
-helpers:
-  - filename: [relative path to folder containing helper]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with helper folders]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
 
 # PACKAGING
 build folder: [relative path to your distribution builds folder. default is ../builds]
