@@ -1,3 +1,19 @@
+```
+preferences filename:
+  user:
+    default: [optional default user preferences file name]
+    macos: [com.mycompany.myapplication]
+    windows: [MyApplication Preferences or com.mycompany.myapplication]
+    linux: [MyApplication Preferences or com.mycompany.myapplication]
+    ios: [com.mycompany.myapplication]
+    android: [com.mycompany.myapplication]
+  shared:
+    default: [optional default shared preferences file name]
+    macos: [com.mycompany.myapplication]
+    windows: [MyApplication Preferences or com.mycompany.myapplication]
+    linux: [MyApplication Preferences or com.mycompany.myapplication]
+```
+
 Levure provides your LiveCode application with a preferences management system.
 
 On Macintosh OS X an external is used so you can set preferences using the OS X APIs. On Windows, Linux, iOS, and Android preferences are stored in a file containing data serialized using arrayEncode.
