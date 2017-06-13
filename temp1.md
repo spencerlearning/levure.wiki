@@ -2,7 +2,8 @@
 
 * [Overview](#overview)
 * [Formatting](#formatting)
-* [Settings](#settings)
+* [Levure settings](#levure-settings)
+* [Custom settings](#custom-settings)
 
 ## Overview
 
@@ -50,11 +51,11 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
    The `[[USER EXTENSIONS]]` variable references the LiveCode User Extensions folder returned by the LiveCode function `revEnvironmentCustomizationPath()`.
 
-## Settings
+## Levure settings
 
 Here is the list of settings that Levure looks for in the `app.yml` file. You will use a text editor to enter your settings values.
 
-You can also add your own arbitrary custom settings to the `app.yml` file. Any settings you add will be available via the `levureAppGet()` function.
+You can also add your own [custom settings](custom-settings) to the `app.yml` file. Any settings you add will be available via the `levureAppGet()` function.
 
 GENERAL
 * [name](#name)
@@ -144,8 +145,6 @@ In the `preferences filename` section you set your `user` and `shared` preferenc
 
 * [Learn about setting up your preferences](preferences)
 
-folders-in-my-application-builds%3F)
-
 ## build folder
 
 You set `build folder` to the path to your distribution builds folder relative to your `app` folder. The default is `../builds`, which puts the folder next to your `app` and `levure` folders in your application project folder.
@@ -153,3 +152,9 @@ You set `build folder` to the path to your distribution builds folder relative t
 ```
 build folder: ../builds
 ```
+
+## Custom settings
+
+The settings defined in the `app.yml` file can be expanded beyond those listed above. For example, Helpers that you include with your application may use the `app.yml` file to store configuration information. You can also add properties specific to your application to the `app.yml` file. You can access the properties by using the `levureAppGet(pProp)` function. 
+
+Note that if you try to access a property using `levureAppGet()` and that property is not defined in the `app.yml` file then an error will be thrown.
