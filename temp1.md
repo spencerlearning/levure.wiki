@@ -183,30 +183,6 @@ preferences filename:
     macos: [com.mycompany.myapplication]
     windows: [MyApplication Preferences or com.mycompany.myapplication]
     linux: [MyApplication Preferences or com.mycompany.myapplication]
-libraries:
-  - filename: [relative path to stack file within libraries folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with library stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
-frontscripts:
-  - filename: [relative path to stack file within frontscripts folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with frontscript stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
-backscripts:
-  - filename: [relative path to stack file within backscript folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with backscript stack files]
-    encrypt: true|false [optional that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
-behaviors:
-  - filename: [relative path to stack file within behaviors folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path a folder with behavior stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
 helpers:
   - filename: [relative path to folder containing helper]
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
