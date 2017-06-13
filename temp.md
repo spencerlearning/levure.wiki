@@ -22,7 +22,7 @@ If you add a subfolder to the `frontscripts` or `backscripts` folder then all st
 
 ## The frontscripts and backscripts sections in app.yml
 
-The `frontscripts` and `backscripts` sections in your `app.yml` file specifies which stacks will be loaded as frontscripts and backscripts. By default, `app.yml` is configured to load all stacks in the `frontscripts` and `backscripts` folders and their subfolders:
+The `frontscripts` and `backscripts` sections in your `app.yml` file specify which stacks will be loaded as frontscripts and backscripts. By default, `app.yml` is configured to load all stacks in the `frontscripts` and `backscripts` folders and their subfolders:
 
 ```
 # app.yml
