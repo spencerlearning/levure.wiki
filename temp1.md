@@ -81,7 +81,7 @@ STACKS, HELPERS, AND EXTENSIONS
 
 PACKAGING
 * [build folder](#build-folder)
-* build profiles
+* [build profiles](#packager#the-build-profiles-section-in-appyml)
 
 <br>
 
@@ -176,37 +176,4 @@ You set `build folder` to the path to your distribution builds folder relative t
  
 ```
 build folder: ../builds
-``
-
-## copy files
-
-* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-
-
-```
-# PACKAGING
-build profiles:
-  all profiles:
-    post build script: [relative path to LiveCode file that will be run post build]
-    certificates:
-      macos:
-        name: [name of certificate to sign OS X applications with]
-    copy files:
-      all platforms:
-        - filename: [relative path to file or folder that should be copied to build folder]
-          destination: [relative destination folder without build folder]
-        ...
-      macos:
-        ...
-      windows:
-        ...
-      linux:
-        ...
-      ios:
-        ...
-      android:
-        ...
-    root auto update url: [URL where updates to your application can be found]
-  development:
-  beta:
-  release:
 ```
