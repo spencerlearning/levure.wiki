@@ -188,11 +188,6 @@ helpers:
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
   - folder: [relative path a folder with helper folders]
     encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-  ...
-extensions:
-  - filename: [relative path to .lcm extension file]
-  - folder: [relative path to folder containing .lcm extensions]
-  ...
 
 # PACKAGING
 build folder: [relative path to your distribution builds folder. default is ../builds]
