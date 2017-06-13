@@ -16,11 +16,9 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 ## Formatting
 
-1. All indentation is with spaces. Do not use tabs.
+1. Make sure you use 2 spaces for each indentation level in the YAML file. Do not use tabs.
 
-2. Make sure you use the same number of spaces for each indentation level. The current YAML parser is rather limited and may not load your configuration file correctly if you use two spaces to indent one level but three spaces to indent a different level. The best way to avoid problems is to stay consistent with the indentation used in the default `app.yml` file.
-
-3. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
+2. You enter the value for a setting by typing one space after the colon and then the setting value. Normally you will not use quotes around your settings values.
 
    ```
    name: My Application
@@ -66,7 +64,6 @@ GENERAL
 * [multiple instances](#multiple-instances)
 >
 * [relaunch in background](#relaunch-in-background)
-* [shutdown when all windows are closed](#shutdown-when-all-windows-are-closed)
 * [creator code](#creator-code)
 * [application data folder](#application-data-folder)
 * [preferences filename](#preferences-filename)
@@ -140,14 +137,6 @@ relaunch in background: false
 ```
 
 When the `relaunch` message is sent to the standalone and processed by the framework, a `RelaunchApplication` message will be dispatched to the `app` stack. If your application requires any special logic for bringing windows forward then it should be handled here. If any command line parameters are passed to `relaunch` then the `ProcessCommandLineParameters` message will be dispatched to the `app` stack as well.
-
-## shutdown when all windows are closed
-
-You set `shutdown when all windows are closed` to true or false.
-
-```
-shutdown when all windows are closed: false
-```
 
 ## creator code
 
