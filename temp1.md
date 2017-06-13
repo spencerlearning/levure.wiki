@@ -61,9 +61,9 @@ GENERAL
 * [version](#version)
 * [build](#build)
 * [encrypt stacks](#encrypt-stacks)
-* [multiple instances](#multiple-instances)
+* [multiple instances](#multiple-instances--relaunch-in-background-windows-only)
 >
-* [relaunch in background](#relaunch-in-background)
+* [relaunch in background](#multiple-instances--relaunch-in-background-windows-only)
 * [creator code](#creator-code)
 * [application data folder](#application-data-folder)
 * [preferences filename](#preferences-filename)
