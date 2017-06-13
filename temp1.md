@@ -52,7 +52,7 @@ When your application is packaged into distribution builds, `app.yml` specifies 
 
 ## Settings
 
-Here is the list of settings in the default `app.yml` file. You will use a text editor to enter your settings values.
+Here is the list of settings that Levure looks for in the `app.yml` file. You will use a text editor to enter your settings values.
 
 You can also add your own arbitrary custom settings to the `app.yml` file. Any settings you add will be available via the `levureAppGet()` function.
 
@@ -118,29 +118,16 @@ If you set `encrypt stacks` to true, then you will need to create an `.env` file
 
 * [Learn about encrypting and unencrypting your application stacks](How-do-I-use-password-protection-for-my-application-stacks%3F)
 
-## multiple instances
+## multiple instances / relaunch in background (Windows only)
 
-You set `multiple instances` to true or false. Set it to `true` if you want your application to support multiple instances when it is relaunched.
-
-```
-multiple instances: false
-```
-
-If `multiple instances` is `false` and you don't want the defaultStack to come forward when the user relaunches the application then set `relaunch in background` to true.
-
-## relaunch in background
-
-You set `relaunch in background` to true or false.
-
-```
-relaunch in background: false
-```
+Set `multiple instances` to `true` if you want your application to support multiple instances when it is relaunched. If `multiple instances` is `false` and you don't want the defaultStack to come forward when the user relaunches the application then set `relaunch in background` to true.
 
 When the `relaunch` message is sent to the standalone and processed by the framework, a `RelaunchApplication` message will be dispatched to the `app` stack. If your application requires any special logic for bringing windows forward then it should be handled here. If any command line parameters are passed to `relaunch` then the `ProcessCommandLineParameters` message will be dispatched to the `app` stack as well.
 
 ## creator code
 
 If you have a creator code for your application registered with Apple, set it here. Otherwise leave it blank.
+
 ```
 creator code:
 ```
