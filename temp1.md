@@ -79,6 +79,10 @@ STACKS, HELPERS, AND EXTENSIONS
 * [helpers](helpers#customizing-the-helpers-section-of-the-appyml-file)
 * [extensions](extensions)
 
+PACKAGING
+* [build folder](#build-folder)
+* build profiles
+
 <br>
 
 ## name
@@ -164,14 +168,22 @@ In the `preferences filename` section you set your `user` and `shared` preferenc
 
 * [Learn about setting up your preferences](preferences)
 
+folders-in-my-application-builds%3F)
+
+## build folder
+
+You set `build folder` to the path to your distribution builds folder relative to your `app` folder. The default is `../builds`, which puts the folder next to your `app` and `levure` folders in your application project folder.
+ 
+```
+build folder: ../builds
+``
+
 ## copy files
 
-* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-folders-in-my-application-builds%3F)
-
+* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-
 
 ```
 # PACKAGING
-build folder: [relative path to your distribution builds folder. default is ../builds]
 build profiles:
   all profiles:
     post build script: [relative path to LiveCode file that will be run post build]
