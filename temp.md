@@ -1,43 +1,68 @@
-You can configure LiveCode Builder (LCB) library and widget extensions used by the application in `app.yml`. When configuring an extension you can point to both the filename and the source file for the extension. If you provide the source file then the framework can compile all of your extensions for you and place them in the specified location.
+The `levure/packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-In the following example the `filename` points to the actual extension module. The `source` points to the source file used to create the module. If you call `levureBuildExtensions` then the `animated_progress_dots.lcm` file will be recreated using the source file.
+* :open_file_folder: your_project_folder
+  - :open_file_folder: app
+      - app.yml
+  - :file_folder: builds
+  - :open_file_folder: levure
+    - :open_file_folder: packager
+      - packager.livecodescript
 
-```
-extensions:
-  - filename: extensions/animated_progress_dots.lcm
-    source: ../extensions_source/animated_progress_dots.lcb
-```
+## Packaging an Application
 
-If your extensions rely on any other modules then put the `.lci` files for the other modules in the same directory as the source file or in an `lci` subfolder.
-
-If you have your extensions installed in your IDE user extensions folder and include those extensions when building your standalone then you don't have to worry about building the extensions with `levureBuildExtensions`. For someone who may be trying to run your application on a different computer without your same IDE setup this tool can build the modules and get them up and running right away.
-
-## Targeting files in the LiveCode user extensions folder.
-
-You can use the `[[USER_EXTENSIONS]]` variable in a any path to use the value returned by `revEnvironmentCustomizationPath()` in the IDE. This allows you to store commonly used resources in your LiveCode User Extension folder.
-
-### Example:
+Levure will package up an application for distribution. To package your application for a specific build profile call the following handler:
 
 ```
-helpers:
-  - [[USER_EXTENSIONS]]/Helpers"
+levurePackageApplication pBuildProfile
 ```
 
-## file extensions example
+- Creates a folder named after the build profile in the `builds folder`.
+- Within that folder a folder is created using the version and build number.
+- The packaged applications will be placed in folders for each platform you build your application for.
+- Any files in your `copy files` settings will be copied over. Variable replacement will be performed on any files.
+- If you are building on OS X and have configured a `certificate name` then the app will be signed.
+- If you are building for a profile named "mas" or "Mac App Store" then the app will be signed, zipped up, and prepared for upload to the Mac App Store.
+
+## The build profiles section in app.yml
 
 ```
-file extensions:
-  JPEG Files: jpg,jpeg
+build profiles:
+  all profiles:
+    post build script: [relative path to LiveCode file that will be run post build]
+    certificates:
+      macos:
+        name: [name of certificate to sign OS X applications with]
+    copy files:
+      all platforms:
+        - filename: [relative path to file or folder that should be copied to build folder]
+          destination: [relative destination folder without build folder]
+        ...
+      macos:
+        ...
+      windows:
+        ...
+      linux:
+        ...
+      ios:
+        ...
+      android:
+        ...
+    root auto update url: [URL where updates to your application can be found]
+  development:
+  beta:
+  release:
 ```
 
-## file extension groups example
+### copy files
 
-```
-Media Files:
-    - name: All Supported Files
-      extensions: png,gif,bmp,txt
-    - name: Text Files
-      extensions: txt
-    - name: Image Files
-      extensions: png,gif,bmp
-```
+* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-
+
+## Building executables for testing
+
+The framework supports building stub executables that can be used to launch your app in a standalone environment for testing. By using the stub executables for testing, you can be working on your application in the IDE and instantly test your work running in a standalone.
+
+To build the stub executables open your standalone stack and call the function `levureBuildStandalonesForTesting` from the message box. The LiveCode standalone builder will be used to build standalones based on your settings. MacOS X, Windows, and Linux standalone files will be moved to a `test` folder inside of the `build folder` that you have configured in `app.yml`.
+
+## Version information
+
+There are two properties you will deal with for versioning: `version` and `build`. `version` is in the [major].[minor].[revision] format. This is what you would display to users. `build` is an integer that you should increment each time you build your application. The build number is used to uniquely identify your application for the Sparkle update framework as well as identify each package in a 'release train' that you submit to the Mac App Store when preparing to release a version to the public. You can start the build number at 1 and then increment by one each time you package your application and send it to someone.
