@@ -1,75 +1,43 @@
-The `frontscripts` and `backscripts` folders in [your app folder](Your-App-Folder) are where you store frontscript and backscript script-only stacks for your application.
+You can configure LiveCode Builder (LCB) library and widget extensions used by the application in `app.yml`. When configuring an extension you can point to both the filename and the source file for the extension. If you provide the source file then the framework can compile all of your extensions for you and place them in the specified location.
 
-* Scripts in `frontscripts` are loaded using `insert script of <stack> into front`.
-* Scripts in `backscripts` are loaded using `insert script of <stack> into back`.
-
-## Contents
-
-* [Adding frontscripts and backscripts](#adding-frontscripts-and-backscripts)
-* [The frontscripts and backscripts sections in app.yml](#the-frontscripts-and-backscripts-sections-in-appyml)
-
-## Adding frontscripts and backscripts
-
-To add a frontscript or backscript to your application simply add the script-only stack to the `frontscripts` or `backscripts` folder. The next time you [load your application](Loading-an-Application-in-the-LiveCode-IDE) in the LiveCode IDE all stacks in the `frontscripts` folder will be loaded using `insert script of <stack> into front` and all stacks in the `backscripts` folder will be loaded using `insert script of <stack> into back`.
-
-* :open_file_folder: app
-  - :open_file_folder: frontscripts
-    - my_frontscript.livecodescript
-  - :open_file_folder: backscripts
-    - my_backscript.livecodescript
-
-If you add a subfolder to the `frontscripts` or `backscripts` folder then all stacks in the subfolder will also be loaded as frontscripts or backscripts when you open your application.
-
-## The frontscripts and backscripts sections in app.yml
-
-The `frontscripts` and `backscripts` sections in your `app.yml` file specify which stacks will be loaded as frontscripts and backscripts. By default, `app.yml` is configured to load all stacks in the `frontscripts` and `backscripts` folders and their subfolders:
+In the following example the `filename` points to the actual extension module. The `source` points to the source file used to create the module. If you call `levureBuildExtensions` then the `animated_progress_dots.lcm` file will be recreated using the source file.
 
 ```
-# app.yml
-
-frontscripts:
-  - folder: ./frontscripts
-backscripts:
-  - folder: ./backscripts
+extensions:
+  - filename: extensions/animated_progress_dots.lcm
+    source: ../extensions_source/animated_progress_dots.lcb
 ```
 
-If you wish, you can customize the `frontscripts` and `backscripts` sections to load stacks from other folders or to override the default encryption setting for some of your stacks.
+If your extensions rely on any other modules then put the `.lci` files for the other modules in the same directory as the source file or in an `lci` subfolder.
 
-### Examples
+If you have your extensions installed in your IDE user extensions folder and include those extensions when building your standalone then you don't have to worry about building the extensions with `levureBuildExtensions`. For someone who may be trying to run your application on a different computer without your same IDE setup this tool can build the modules and get them up and running right away.
 
-TODO: Give `app.yml` examples of:
+## Targeting files in the LiveCode user extensions folder.
 
-* Loading a shared frontscripts folder
+You can use the `[[USER_EXTENSIONS]]` variable in a any path to use the value returned by `revEnvironmentCustomizationPath()` in the IDE. This allows you to store commonly used resources in your LiveCode User Extension folder.
 
-* Loading an individual shared frontscript stack
-
-  ```
-  frontscripts:
-    - filename: ../../shared/my_frontscript.livecodescript
-    - folder: ./frontscripts
-  ```
-* Overriding encryption for a frontscripts folder or subfolder
-
-* Overriding encryption for an individual frontscript stack
-
-  ```
-  behaviors:
-    - filename: ./frontscripts/my_unencrypted_frontscript.livecodescript
-      encrypt: false
-    - folder: ./frontscripts
-  ```
+### Example:
 
 ```
-# app.yml
+helpers:
+  - [[USER_EXTENSIONS]]/Helpers"
+```
 
-frontscripts:
-  - filename: [relative path to stack file within frontscripts folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path to a folder containing frontscript stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
-backscripts:
-  - filename: [relative path to stack file within backscript folder]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for this stack]
-  - folder: [relative path to a folder containing backscript stack files]
-    encrypt: true|false [optional parameter that can override the `encrypt stacks` setting for all stacks in the folder]
+## file extensions example
+
+```
+file extensions:
+  JPEG Files: jpg,jpeg
+```
+
+## file extension groups example
+
+```
+Media Files:
+    - name: All Supported Files
+      extensions: png,gif,bmp,txt
+    - name: Text Files
+      extensions: txt
+    - name: Image Files
+      extensions: png,gif,bmp
 ```
