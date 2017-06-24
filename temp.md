@@ -1,68 +1,49 @@
-The `levure/packager` folder contains the `packager.livecodescript` stack. This script uses your application's `app.yml` configuration file to bring together all the necessary resources to package and build the final application ready for distribution.
 
-* :open_file_folder: your_project_folder
-  - :open_file_folder: app
-      - app.yml
-  - :file_folder: builds
-  - :open_file_folder: levure
-    - :open_file_folder: packager
-      - packager.livecodescript
 
-## Packaging an Application
+Testing on an Android device
 
-Levure will package up an application for distribution. To package your application for a specific build profile call the following handler:
+One way to test your Levure application on an Android device is to build the APK file with the packager and then install the APK file onto your device using `adb` in the Android platform tools.
 
-```
-levurePackageApplication pBuildProfile
-```
+Here are the steps:
 
-- Creates a folder named after the build profile in the `builds folder`.
-- Within that folder a folder is created using the version and build number.
-- The packaged applications will be placed in folders for each platform you build your application for.
-- Any files in your `copy files` settings will be copied over. Variable replacement will be performed on any files.
-- If you are building on OS X and have configured a `certificate name` then the app will be signed.
-- If you are building for a profile named "mas" or "Mac App Store" then the app will be signed, zipped up, and prepared for upload to the Mac App Store.
+1. Plug your USB debugging enabled Android device into your computer.
 
-## The build profiles section in app.yml
+2. Open the `standalone.livecode` stack in a new instance of LiveCode. Do not click the "Open Application" button, we only want the standalone.
 
-```
-build profiles:
-  all profiles:
-    post build script: [relative path to LiveCode file that will be run post build]
-    certificates:
-      macos:
-        name: [name of certificate to sign OS X applications with]
-    copy files:
-      all platforms:
-        - filename: [relative path to file or folder that should be copied to build folder]
-          destination: [relative destination folder without build folder]
-        ...
-      macos:
-        ...
-      windows:
-        ...
-      linux:
-        ...
-      ios:
-        ...
-      android:
-        ...
-    root auto update url: [URL where updates to your application can be found]
-  development:
-  beta:
-  release:
-```
+3. Make sure General, Inclusions, and Android panes in the Standalone Application Settings for `LevureStandalone` are filled in and Android is checked.
 
-### copy files
+4. In the Message box, run the following:
 
-* [Learn about including additional files and folders in your application builds](How-do-I-include-additional-files-and-
+   ```
+   levurePackageApplication "[build profile]"
+   ```
 
-## Building executables for testing
+   Where [build profile] is "beta", "release", or some other build profile you have defined in `app.yml`.
 
-The framework supports building stub executables that can be used to launch your app in a standalone environment for testing. By using the stub executables for testing, you can be working on your application in the IDE and instantly test your work running in a standalone.
+   Levure will build an an Android APK file in your `builds` folder.
 
-To build the stub executables open your standalone stack and call the function `levureBuildStandalonesForTesting` from the message box. The LiveCode standalone builder will be used to build standalones based on your settings. MacOS X, Windows, and Linux standalone files will be moved to a `test` folder inside of the `build folder` that you have configured in `app.yml`.
+5. Locate where the Android SDK root is located on your computer. This is the folder referenced in Livecode > Preferences > Mobile Support > Android SDK. Open the command line terminal on your computer and change directories into the `platform-tools` folder in the SDK root:
 
-## Version information
+   ```
+   cd [path to Android SDK root]/platform-tools
+   ```
 
-There are two properties you will deal with for versioning: `version` and `build`. `version` is in the [major].[minor].[revision] format. This is what you would display to users. `build` is an integer that you should increment each time you build your application. The build number is used to uniquely identify your application for the Sparkle update framework as well as identify each package in a 'release train' that you submit to the Mac App Store when preparing to release a version to the public. You can start the build number at 1 and then increment by one each time you package your application and send it to someone.
+   In the `platform-tools` folder there should be an `adb` executable. This is what you will use to install the `.apk` file in your `builds` folder onto your Android device.
+
+6. In your terminal enter:
+
+   ```
+   ./adb install [path to the APK file in your builds folder]
+   ```
+
+   This will install your APK file as an application on your Android device ready for testing.
+
+7. To uninstall your application, enter:
+
+   ```
+   ./adb uninstall [application identifier]
+   ```
+
+   Where [application identifier] is the Identifier you entered in the Android pane in the Standalone Settings.
+
+Once you have entered your standalone settings and determined the file paths, this method is quick and easy. You build your Android application APK from `standalone.livecode` with one Levure command and then execute one line in your terminal to install the APK to your device.
