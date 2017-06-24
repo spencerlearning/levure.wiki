@@ -2,7 +2,7 @@
 
 Testing on an Android device
 
-One way to test your Levure application on an Android device is to build the APK file with the packager and then install the APK file onto your device using `adb` in the Android platform tools.
+One way to test your application on an Android device is to build the APK file with the Levure packager and then install the APK file onto your device using `adb` in the Android platform tools.
 
 Here are the steps:
 
