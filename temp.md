@@ -18,7 +18,7 @@ Here are the steps:
    levurePackageApplication "[build profile]"
    ```
 
-   Where [build profile] is "beta", "release", or some other build profile you defined in `app.yml`.
+   Where [build profile] is "beta", "release", or some other build profile defined in `app.yml`.
 
    Levure will build an an Android APK file in your `builds` folder.
 
