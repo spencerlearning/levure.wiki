@@ -9,7 +9,7 @@ To sum up, when packaging the application build the name is taken from the IDE S
 
 The `name` setting in `app.yml` is not used in packaging the application build. It is an optional setting that does  not override any of the IDE Standalone Settings. You might use it to define a name you will use in your application's About section (retrieving it with `levureAppGet`). You might also think of it as a title or heading for the `app.yml`.
 
-There are only two cases where settings in the `app.yml` override the IDE Standalone Settings:
+There are only two cases where the `app.yml` settings override the IDE Standalone Settings:
 
 1. The `version` and `build` numbers should override standalone settings on all platforms. This allows you to update version and build in one place (the `app.yml`) instead of having to go into standalone settings and update each platform.
 
