@@ -1,11 +1,11 @@
 
-So to sum up, when packaging the application build the name is taken from the IDE Standalone Settings as follows:
+To sum up, when packaging the application build the name is taken from the IDE Standalone Settings as follows:
 
-* Windows, MacOS, Linux: The executable/bundle name is from __General > Standalone Name__.
+* Windows, MacOS: The executable/bundle name is from __General > Standalone Name__.
 
-* iOS: The name displayed under the application icon on the device is from __iOS > Display Name__.
+* iOS: The name displayed under the application icon is from __iOS > Display Name__.
 
-* Android: The name displayed under the application icon on the device is from __Android > Label__.
+* Android: The name displayed under the application icon is from __Android > Label__.
 
 The `name` setting in `app.yml` is not used in packaging the application build. It is an optional setting that does  not override any of the IDE Standalone Settings. You might use it to define a name you will use in your application's About section (retrieving it with `levureAppGet`). You might also think of it as a title or heading for the `app.yml`.
 
