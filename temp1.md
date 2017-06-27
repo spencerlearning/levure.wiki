@@ -11,7 +11,7 @@ The `name` setting in `app.yml` is not used in packaging the application build. 
 
 There are only two cases where the `app.yml` settings override the IDE Standalone Settings:
 
-1. The `version` and `build` numbers should override standalone settings on all platforms. This allows you to update version and build in one place (the `app.yml`) instead of having to go into standalone settings and update each platform.
+1. The `version` and `build` numbers should override standalone settings on all platforms. This allows you to update version and build in one place (the `app.yml`) instead of having to go into standalone settings and update each platform pane.
 
    Right now Levure is not updating `version` and `build` on iOS and Android. However that will change soon.  
 
