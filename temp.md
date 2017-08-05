@@ -2,7 +2,8 @@ I recently made the jump from LC 8.1.3 to 8.1.6 and am now getting an error when
 
 
 
-However if the standalone settings are changed, such as changing the app id, the packager will again build successfully the first time and then fail on subsequent builds.
+However if the standalone settings are changed, such as changing the iOS Internal 
+App ID, the packager will again build successfully the first time and then fail on subsequent builds.
 
 Here is an example:
 
