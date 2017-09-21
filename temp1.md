@@ -9,7 +9,7 @@ On Android, apps are isolated and sandboxed similar to iOS so there are no share
 
 _Does the folder & prefs file persist when the app closes?_
 
-Yes. Regarding preferences, Levure automatically saves the preferences file right before shutdown. Levure does not automatically save preferences whenever you set or change a preference, it only saves before shutdown. You can force preferences to be saved at any time using [prefsSave](https://github.com/trevordevore/levure/wiki/helper-preferences#prefsSave).
+Yes. Regarding preferences, Levure automatically saves the preferences file right before shutdown. Levure does _not_ automatically save preferences whenever you set or change a preference, it only saves before shutdown. You can force preferences to be saved at any time using [prefsSave](https://github.com/trevordevore/levure/wiki/helper-preferences#prefsSave).
 
 _levureApplicationDataFolder() returned /data/user/0/org.uom.adft/files/Application Support/adfu1 where org.uom.adft was the app bundle name & adfu was the application data folder I specified in app.yml. Is that an alias to the path you mentioned above?_
 
