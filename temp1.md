@@ -19,7 +19,7 @@ In practice, you will use `specialFolderPath("documents")` to get the path to th
 
 _I've tested this and verified that preferences are saved between app sessions. I'd still like to find the folder on the Android filesystem so I can remove it as an easy way of resetting preferences outside the app. It doesn't appear on file browsers I have although I'm still a bit unsure of the path with aliases etc._
 
-You can remove the preferences file in Levure with LiveCode scripting like this:
+You can remove the preferences file in Levure using [prefsGetPreferenceFile("user")] (https://github.com/trevordevore/levure/wiki/helper-preferences#prefsGetPreferenceFile) like this:
 
 ```
 delete file prefsGetPreferenceFile("user")
