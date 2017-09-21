@@ -10,7 +10,7 @@ application data folder:
     android: myAppName
 ```
 
-Your application data folder will be `~/Documents/Application Support/myAppName`.
+Your application data folder will be `~/Documents/Application Support/myAppName`, where `~` is used to represent your app root.
 
 **Do not use the bundle identifier** (com.mycompany.myapplication) for the Android `application data folder` setting. This may cause an error. You cannot leave the setting blank, so use anything but the bundle identifier (I will be changing the example in the Wiki).
 
