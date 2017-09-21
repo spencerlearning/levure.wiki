@@ -1,4 +1,4 @@
-On Android, Levure automatically creates an Application Support folder in the Documents folder for the app. The application data folder for your app is created within the Application Support folder using the name defined by your `application data folder` setting in the `app.yml` file.
+On Android, Levure automatically creates an `Application Support` folder in the `Documents` folder for the app. The application data folder for your app is created within the Application Support folder using the name defined by your `application data folder` setting in the `app.yml` file.
 
 So if your `app.yml` setting looks like this:
 
