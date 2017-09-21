@@ -1,20 +1,19 @@
+@jim1001: On Android, Levure automatically creates an `Application Support` folder in the Documents folder for the app. The application data folder for your app is created within the `Application Support` folder using the name defined by your `application data folder` setting in the `app.yml` file.
 
-To sum up, when packaging the application build the name is taken from the IDE Standalone Settings as follows:
+So if your `app.yml` setting looks like this:
 
-* Windows, MacOS: The executable/bundle name is from __General > Standalone Name__.
+```
+# app.yml
 
-* iOS: The name displayed under the application icon is from __iOS > Display Name__.
+application data folder:
+  user:
+    android: myAppName
+```
 
-* Android: The name displayed under the application icon is from __Android > Label__.
+Your application data folder will be `~/Documents/Application Support/myAppName`.
 
-The `name` setting in `app.yml` is not used in packaging the application build. It is an optional setting that does  not override any of the IDE Standalone Settings. You might use it to define a name you will use in your application's About section (retrieving it with `levureAppGet`). You might also think of it as a title or heading for the `app.yml`.
+**Do not use the bundle identifier** (com.mycompany.myapplication) for the Android `application data folder` setting. This may cause an error. You cannot leave the setting blank, so use anything but the bundle identifier (I will be changing the example in the Wiki).
 
-There are only two cases where the `app.yml` settings override the IDE Standalone Settings:
+When writing your app, you will always get the path to the application data folder with [levureApplicationDataFolder](https://github.com/trevordevore/levure/wiki/Levure-API#levureApplicationDataFolder) so once it is set up you don't need remember the details.
 
-1. The `version` and `build` numbers should override standalone settings on all platforms. This allows you to update version and build in one place (the `app.yml`) instead of having to go into standalone settings and update each platform pane.
-
-   Right now Levure is not updating `version` and `build` on iOS and Android. However that will change soon.  
-
-2. The `copy files` settings in `app.yml` override __Copy Files__ in IDE Standalone Settings. You should not use the __Copy Files__ pane at all, the only panes used in the IDE settings are __General__, __Inclusions__, and the platforms.
-
-Is this correct?
+Are you able to get it working on Android now?
