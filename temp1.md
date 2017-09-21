@@ -1,7 +1,7 @@
 
 Jim,
 
-Here are som answers to your questions:
+Here are some answers to your questions:
 
 _Why there can be a user folder but not a shared one for Android?_
 
