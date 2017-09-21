@@ -25,8 +25,6 @@ You can remove the preferences file in Levure using the [prefsGetPreferenceFile]
 delete file prefsGetPreferenceFile("user")
 ```
 
-Documentation for the Levure preferences commands and functions is [here](https://github.com/trevordevore/levure/wiki/helper-preferences#api).
-
 _I was also having a problem using prefsSave of the Preferences helper. I was calling it from command PreShutdownApplication of app.livecodescript since I thought this was called automatically when the app is closed. Am I mistaken? It doesn’t seem to be executed when I close the app._
 
 Levure calls `prefsSave` automatically right before shutdown, so you shouldn't need to call it again in `preShutDownApplication`.
